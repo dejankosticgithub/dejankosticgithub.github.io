@@ -373,6 +373,7 @@ a:hover { text-decoration: underline; }
     var links = '';
     if (p.pdf) links += '<a class="dp-btn dp-pdf" href="' + esc(D.base + p.pdf) + '" target="_blank" rel="noopener">' + ICON_PDF + 'PDF</a>';
     if (p.u) links += '<a class="dp-btn" href="' + esc(p.u) + '" target="_blank" rel="noopener">' + ICON_EXT + esc(p.ul) + '</a>';
+    if (p.doi && !(p.u && /doi\.org\//i.test(p.u))) links += '<a class="dp-btn" href="https://doi.org/' + esc(p.doi) + '" target="_blank" rel="noopener">' + ICON_EXT + 'DOI</a>';
     if (p.ab) links += '<button type="button" class="dp-btn" data-panel="ab" aria-expanded="' + state.open + '">Abstract</button>';
     links += '<button type="button" class="dp-btn" data-panel="bib" aria-expanded="false">BibTeX</button>';
     links += '<a class="dp-btn" href="#p-' + p.id + '" title="Link to this paper">#</a>';

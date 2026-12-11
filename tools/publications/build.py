@@ -38,17 +38,28 @@ def protect(title):
     return re.sub(r"(?<![{\w])([A-Za-z0-9.+\-]*[A-Z][A-Za-z0-9.+\-]*[A-Z0-9][A-Za-z0-9.+\-]*|[A-Z](?=\b))",
                   lambda m: '{'+m.group(1)+'}', title)
 MON = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec']
+# Publisher details verified against Crossref (see crossref.json; regenerate with the check script)
+CR = json.load(open(os.path.join(HERE, 'crossref.json'), encoding='utf-8')) if os.path.exists(os.path.join(HERE, 'crossref.json')) else {}
+
 def bibtex(p):
+    c = CR.get(p['id'], {})
     kind = {'journal':'article','chapter':'incollection'}.get(p['type'], 'inproceedings')
+    if c.get('journal'): kind = 'article'          # e.g. CoNEXT papers published in Proc. ACM Netw.
     f = [('author', ' and '.join(tex(a) for a in p['authors'])),
          ('title', tex(protect(p['title'])))]
     vf = tex(p['venue_full'])
-    if kind == 'article': f.append(('journal', vf))
+    if c.get('journal'): f.append(('journal', tex(c['journal'])))
+    elif kind == 'article': f.append(('journal', vf))
     elif kind == 'incollection': f.append(('booktitle', vf))
     else: f.append(('booktitle', vf if vf.lower().startswith('proceedings') else 'Proceedings of the ' + vf))
+    if c.get('volume'): f.append(('volume', c['volume']))
+    if c.get('issue'): f.append(('number', c['issue']))
+    if c.get('pages'): f.append(('pages', c['pages'].replace('-', '--')))
     f.append(('year', str(p['year'])))
-    if p['month']: f.append(('month', MON[p['month']-1]))
-    if p['url'] and 'doi.org/' in p['url']: f.append(('doi', p['url'].split('doi.org/')[1]))
+    m = c.get('month') or p['month']
+    if m: f.append(('month', MON[m-1]))
+    doi = c.get('doi') or (p['url'].split('doi.org/')[1] if p['url'] and 'doi.org/' in p['url'] else None)
+    if doi: f.append(('doi', doi))
     elif p['url']: f.append(('url', p['url']))
     if p.get('note'): f.append(('note', p['note']))
     w = max(len(k) for k, _ in f)
@@ -68,6 +79,7 @@ for p in P:
                      m=p['month'] or 0, ty=p['type'], ar=p['area'], pdf=p['pdf'],
                      u=p['url'], ul=link_label(p['url']) if p['url'] else None,
                      aw=p['award'], n=p.get('note'), ab=ABS.get(p['id']), bib=bibtex(p),
+                     doi=CR.get(p['id'], {}).get('doi'),
                      sel=sel, fig=FIGS.get(p['id'])))
 rows.sort(key=lambda r: (-r['y'], -r['m']))
 

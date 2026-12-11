@@ -25,7 +25,7 @@ def add(id, type, area, venue, year, month, title, authors, venue_full, pdf=None
 
 G = "Gerald Q. Maguire Jr."
 # ---------------- Journals / chapters ----------------
-add("perezramirez2025tmlcn","journal",A_HEALTH,"IEEE TMLCN",2025,None,
+add("perezramirez2025tmlcn","journal",A_HEALTH,"IEEE TMLCN",2026,None,
     "Robust Generalization of Graph Neural Networks for Scheduling Backscatter Communications at Scale",
     "Daniel F. Pérez-Ramírez; Nicolas Tsiftes; Carlos Pérez-Penichet; Dejan Kostić; Thiemo Voigt; Magnus Boman",
     "IEEE Transactions on Machine Learning in Communications and Networking (TMLCN)",
@@ -49,13 +49,13 @@ add("verardo2023cfd","chapter",A_MLSYS,"LNAI",2023,None,
     f"Giacomo Verardo; Daniel Barreira; Marco Chiesa; Dejan Kostić; {G}",
     "Trustworthy Federated Learning, Lecture Notes in Artificial Intelligence, vol. 13448, pp. 85–100, Springer",
     pdf="cfd-lnai23.pdf")
-add("barbette2021cheetah","journal",A_NET,"IEEE/ACM ToN",2021,None,
+add("barbette2021cheetah","journal",A_NET,"IEEE/ACM ToN",2022,2,
     "Cheetah: A High-Speed Programmable Load-Balancer Framework with Guaranteed Per-Connection-Consistency",
     f"Tom Barbette; Erfan Wu; Dejan Kostić; {G}; Panagiotis Papadimitratos; Marco Chiesa",
     "IEEE/ACM Transactions on Networking", pdf="cheetah-ton21.pdf")
 add("katsikas2021metron","journal",A_NET,"ACM TOCS",2021,7,
     "Metron: High Performance NFV Service Chaining Even in the Presence of Blackboxes",
-    f"Georgios P. Katsikas; Tom Barbette; Dejan Kostić; Rebecca Steinert; {G}",
+    f"Georgios P. Katsikas; Tom Barbette; Dejan Kostić; {G}; Rebecca Steinert",
     "ACM Transactions on Computer Systems (TOCS)", pdf="metron-tocs21.pdf")
 add("reda2020portranger","journal",A_STOR,"SIGCOMM CCR",2020,4,
     "Path Persistence in the Cloud: A Study of the Effects of Inter-Region Traffic Engineering in a Large Cloud Provider's Network",
@@ -108,8 +108,7 @@ add("kostic2008bullet","journal",A_P2P,"ACM TOCS",2008,2,
 add("salomonsson2026smt","workshop",A_AI,"VeriCodeGen @ NeurIPS",2026,12,
     "Identifying What the Solver Needs: LLMs and the Missing Proof Hints in SMT Verification",
     "Knut Salomonsson; Changjie Wang; Hamed Nemati; Dejan Kostić; Marco Chiesa",
-    "NeurIPS Workshop on AI for Verifiable Coding (VeriCodeGen)", url="https://openreview.net/forum?id=pDEW0n2YVV",
-    note="To appear")
+    "NeurIPS Workshop on AI for Verifiable Coding (VeriCodeGen)", url="https://openreview.net/forum?id=pDEW0n2YVV")
 add("siavashi2026hopper","conference",A_MLSYS,"IISWC",2026,9,
     "Dissecting GPU Utilization for LLM Inference on Nvidia Hopper",
     f"Mohammad Siavashi; {G}; Dejan Kostić; Marco Chiesa",
@@ -418,5 +417,5 @@ add("braynard2002opus","conference",A_P2P,"OPENARCH",2002,6,
     "5th International Conference on Open Architectures and Network Programming (OPENARCH)", pdf="opus-openarch02.pdf")
 add("vahdat2002self","workshop",A_P2P,"IPTPS",2002,3,
     "Self-Organizing Subsets: From Each According to His Abilities, To Each According to His Needs",
-    "Amin Vahdat; Jeffrey Chase; Rebecca Braynard; Dejan Kostić; Adolfo Rodriguez",
+    "Amin Vahdat; Jeffrey Chase; Rebecca Braynard; Dejan Kostić; Patrick Reynolds; Adolfo Rodriguez",
     "1st International Workshop on Peer-to-Peer Systems (IPTPS)", pdf="self-iptps02.pdf")
