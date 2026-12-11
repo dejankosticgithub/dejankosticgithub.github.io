@@ -1,0 +1,2 @@
+{ "name": "publications-map", "private": true, "type": "module",
+  "dependencies": { "@huggingface/transformers": "^3.8.1", "umap-js": "^1.4.0" } }

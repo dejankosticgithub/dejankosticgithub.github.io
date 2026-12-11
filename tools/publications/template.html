@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publications – Dejan Kostić</title>
+<meta name="description" content="All publications of Dejan Kostić, with PDFs, abstracts and BibTeX, searchable by area, venue and year.">
+<style>
+:root {
+  --bg:#ffffff; --fg:#1a1d21; --fg-muted:#5a6472; --rule:#e2e6ec; --acc:#004791;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#0f1216; --fg:#e8ecf1; --fg-muted:#9aa7b8; --rule:#262f3b; --acc:#6aa9f0; }
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font: 400 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+}
+a { color: var(--acc); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.nav {
+  position: sticky; top: 0; z-index: 50;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: saturate(180%) blur(12px); border-bottom: 1px solid var(--rule);
+}
+.nav-inner { max-width: 1100px; margin: 0 auto; padding: 8px 24px; display: flex; align-items: center; gap: 20px; min-height: 60px; flex-wrap: wrap; }
+.nav-brand { font-weight: 700; color: var(--fg); }
+.nav-brand:hover { color: var(--acc); text-decoration: none; }
+.nav-links { display: flex; gap: 16px; margin-left: auto; flex-wrap: wrap; }
+.nav-links a { color: var(--fg-muted); font-size: .9rem; font-weight: 500; }
+.nav-links a:hover { color: var(--acc); text-decoration: none; }
+.page { max-width: 1100px; margin: 0 auto; padding: 48px 24px 80px; }
+.foot { max-width: 1100px; margin: 0 auto; padding: 24px; border-top: 1px solid var(--rule); color: var(--fg-muted); font-size: .85rem; }
+</style>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner">
+  <a class="nav-brand" href="__HOME__">Dejan Kostić</a>
+  <div class="nav-links">
+    <a href="__HOME__#mainpublications">Selected work</a>
+    <a href="__HOME__#research">Projects</a>
+    <a href="__HOME__#students">Students</a>
+    <a href="__HOME__#contact">Contact</a>
+  </div>
+</div></nav>
+<main class="page">
+<!--WIDGET-->
+<div id="dkpubs">
+<style>
+#dkpubs {
+  --p-bg:#ffffff; --p-bg-alt:#f6f7f9; --p-card:#ffffff;
+  --p-fg:#1a1d21; --p-muted:#5a6472; --p-rule:#e2e6ec;
+  --p-acc:#004791; --p-acc-soft:#e7eef7; --p-acc2:#00879a; --p-on-acc:#ffffff;
+  --p-gold:#8f6200; --p-gold-soft:#fdf3dc;
+  --p-shadow:0 1px 2px rgba(16,24,40,.06), 0 8px 24px rgba(16,24,40,.06);
+  color: var(--p-fg); font-size: 16px; line-height: 1.6;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+/*DARK*/
+@media (prefers-color-scheme: dark) {
+  #dkpubs {
+    --p-bg:#0f1216; --p-bg-alt:#141920; --p-card:#171d25;
+    --p-fg:#e8ecf1; --p-muted:#9aa7b8; --p-rule:#262f3b;
+    --p-acc:#6aa9f0; --p-acc-soft:#16283f; --p-acc2:#3fd0df; --p-on-acc:#0f1216;
+    --p-gold:#e8bc5c; --p-gold-soft:#33280f;
+    --p-shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 28px rgba(0,0,0,.35);
+  }
+}
+#dkpubs *, #dkpubs *::before, #dkpubs *::after { box-sizing: border-box; }
+#dkpubs a { color: var(--p-acc); text-decoration: none; }
+#dkpubs a:hover { text-decoration: underline; }
+#dkpubs h2, #dkpubs h3 { font-family: inherit; letter-spacing: -.02em; line-height: 1.25; color: var(--p-fg); }
+#dkpubs .dp-eyebrow { display: inline-block; font-size: .74rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; color: var(--p-acc); margin-bottom: .5em; }
+#dkpubs .dp-title { font-size: clamp(1.7rem, 3.4vw, 2.3rem); margin: 0 0 .3em; font-weight: 700; }
+#dkpubs .dp-lede { color: var(--p-muted); margin: 0 0 1.6em; max-width: 70ch; }
+#dkpubs .dp-lede b { color: var(--p-fg); font-weight: 600; }
+
+/* controls */
+#dkpubs .dp-controls { background: var(--p-bg-alt); border: 1px solid var(--p-rule); border-radius: 14px; padding: 18px 20px 14px; margin-bottom: 28px; }
+#dkpubs .dp-search { display: flex; gap: 10px; align-items: center; margin-bottom: 12px; }
+#dkpubs .dp-search input {
+  flex: 1; min-width: 0; font: inherit; font-size: .98rem; color: var(--p-fg); background: var(--p-card);
+  border: 1px solid var(--p-rule); border-radius: 10px; padding: 10px 14px; outline: none;
+}
+#dkpubs .dp-search input:focus { border-color: var(--p-acc); box-shadow: 0 0 0 3px var(--p-acc-soft); }
+#dkpubs .dp-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 6px; padding: 6px 0; border-top: 1px solid var(--p-rule); }
+#dkpubs .dp-row:first-of-type { border-top: 0; }
+#dkpubs .dp-row-label { flex: 0 0 74px; font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--p-muted); }
+#dkpubs .dp-chips { flex: 1; display: flex; flex-wrap: wrap; gap: 6px; }
+#dkpubs .dp-chip {
+  font: inherit; font-size: .82rem; font-weight: 600; line-height: 1.3; cursor: pointer;
+  padding: 4px 11px; border-radius: 999px; border: 1px solid var(--p-rule); background: var(--p-card); color: var(--p-fg);
+}
+#dkpubs .dp-chip:hover { border-color: var(--p-acc); color: var(--p-acc); }
+#dkpubs .dp-chip[aria-pressed="true"] { background: var(--p-acc); border-color: var(--p-acc); color: var(--p-on-acc); }
+#dkpubs .dp-chip .dp-n { font-weight: 500; opacity: .65; margin-left: 4px; font-variant-numeric: tabular-nums; }
+#dkpubs .dp-chip[disabled] { opacity: .35; cursor: default; }
+#dkpubs .dp-status { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: space-between; margin: 0 0 8px; font-size: .9rem; color: var(--p-muted); }
+#dkpubs .dp-status b { color: var(--p-fg); }
+#dkpubs .dp-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+#dkpubs .dp-seg { display: inline-flex; border: 1px solid var(--p-rule); border-radius: 8px; overflow: hidden; }
+#dkpubs .dp-seg button { font: inherit; font-size: .8rem; font-weight: 600; padding: 4px 10px; border: 0; background: var(--p-card); color: var(--p-muted); cursor: pointer; }
+#dkpubs .dp-seg button + button { border-left: 1px solid var(--p-rule); }
+#dkpubs .dp-seg button[aria-pressed="true"] { background: var(--p-acc-soft); color: var(--p-acc); }
+#dkpubs .dp-linkbtn { font: inherit; font-size: .8rem; font-weight: 600; background: none; border: 0; padding: 4px 2px; color: var(--p-acc); cursor: pointer; }
+#dkpubs .dp-linkbtn:hover { text-decoration: underline; }
+
+/* jump list */
+#dkpubs .dp-jump { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .85rem; margin: 0 0 18px; padding: 0; list-style: none; }
+#dkpubs .dp-jump a { color: var(--p-muted); }
+#dkpubs .dp-jump a:hover { color: var(--p-acc); }
+
+/* groups */
+#dkpubs .dp-group { margin: 0 0 30px; }
+#dkpubs .dp-group > h2 {
+  display: flex; align-items: baseline; gap: 10px; font-size: 1.25rem; margin: 0 0 4px; padding: 10px 0 8px;
+  border-bottom: 2px solid var(--p-fg); scroll-margin-top: 80px;
+}
+#dkpubs .dp-group > h2 .dp-gn { font-size: .8rem; font-weight: 600; color: var(--p-muted); letter-spacing: 0; }
+
+/* entry */
+#dkpubs .dp-pub { display: grid; grid-template-columns: 1fr auto; gap: 0 22px; padding: 16px 0 14px; border-bottom: 1px solid var(--p-rule); scroll-margin-top: 80px; }
+#dkpubs .dp-pub:target, #dkpubs .dp-pub.dp-flash { animation: dpflash 2.2s ease-out; }
+@keyframes dpflash { 0%, 30% { background: var(--p-acc-soft); } 100% { background: transparent; } }
+#dkpubs .dp-main { min-width: 0; }
+#dkpubs .dp-meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: .78rem; margin-bottom: 4px; }
+#dkpubs .dp-venue { font-weight: 700; color: var(--p-acc); letter-spacing: .02em; }
+#dkpubs .dp-dot { color: var(--p-muted); }
+#dkpubs .dp-year, #dkpubs .dp-type { color: var(--p-muted); font-weight: 600; }
+#dkpubs .dp-badge { font-size: .72rem; font-weight: 700; padding: 1px 8px; border-radius: 999px; letter-spacing: .01em; }
+#dkpubs .dp-award { background: var(--p-gold-soft); color: var(--p-gold); border: 1px solid color-mix(in srgb, var(--p-gold) 35%, transparent); }
+#dkpubs .dp-sel { background: var(--p-acc-soft); color: var(--p-acc); }
+#dkpubs .dp-note { background: var(--p-bg-alt); color: var(--p-muted); border: 1px solid var(--p-rule); }
+#dkpubs .dp-pub h3 { font-size: 1.06rem; font-weight: 650; margin: 0 0 4px; }
+#dkpubs .dp-pub h3 a { color: var(--p-fg); }
+#dkpubs .dp-pub h3 a:hover { color: var(--p-acc); }
+#dkpubs .dp-authors { margin: 0 0 2px; font-size: .92rem; color: var(--p-fg); }
+#dkpubs .dp-authors b { font-weight: 700; }
+#dkpubs .dp-vf { margin: 0 0 8px; font-size: .86rem; color: var(--p-muted); font-style: italic; }
+#dkpubs .dp-links { display: flex; flex-wrap: wrap; gap: 6px; }
+#dkpubs .dp-btn {
+  display: inline-flex; align-items: center; gap: 5px; font: inherit; font-size: .78rem; font-weight: 600; line-height: 1.2; cursor: pointer;
+  padding: 4px 10px; border-radius: 6px; border: 1px solid var(--p-rule); background: var(--p-card); color: var(--p-fg);
+}
+#dkpubs a.dp-btn:hover, #dkpubs button.dp-btn:hover { border-color: var(--p-acc); color: var(--p-acc); text-decoration: none; }
+#dkpubs .dp-btn.dp-pdf { background: var(--p-acc); border-color: var(--p-acc); color: var(--p-on-acc); }
+#dkpubs .dp-btn.dp-pdf:hover { filter: brightness(1.1); color: var(--p-on-acc); }
+#dkpubs .dp-btn[aria-expanded="true"] { background: var(--p-acc-soft); border-color: var(--p-acc); color: var(--p-acc); }
+#dkpubs .dp-btn svg { width: 12px; height: 12px; fill: currentColor; }
+#dkpubs .dp-panel { margin: 10px 0 2px; padding: 12px 14px; border-radius: 8px; background: var(--p-bg-alt); border: 1px solid var(--p-rule); font-size: .9rem; position: relative; }
+#dkpubs .dp-panel p { margin: 0; }
+#dkpubs .dp-panel pre { margin: 0; white-space: pre-wrap; word-break: break-word; font: 12.5px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--p-fg); padding-right: 64px; }
+#dkpubs .dp-copy { position: absolute; top: 8px; right: 8px; }
+#dkpubs .dp-fig { width: 170px; align-self: start; margin-top: 4px; }
+#dkpubs .dp-fig img { display: block; width: 100%; height: 96px; object-fit: cover; object-position: center; border-radius: 8px; border: 1px solid var(--p-rule); background: #fff; }
+#dkpubs .dp-empty { padding: 40px 0; text-align: center; color: var(--p-muted); }
+#dkpubs mark { background: color-mix(in srgb, var(--p-acc2) 28%, transparent); color: inherit; border-radius: 2px; padding: 0 1px; }
+/* 3D map */
+#dkpubs .dp-map { margin: 0 0 30px; }
+#dkpubs .dp-map-grid { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 16px; }
+#dkpubs .dp-stage {
+  position: relative; height: 540px; border-radius: 14px; overflow: hidden; border: 1px solid var(--p-rule);
+  background: radial-gradient(ellipse at 50% 45%, var(--p-card) 0%, var(--p-bg-alt) 75%); touch-action: none;
+}
+#dkpubs .dp-stage canvas { display: block; width: 100%; height: 100%; cursor: grab; }
+#dkpubs .dp-stage canvas.dp-dragging { cursor: grabbing; }
+#dkpubs .dp-stage canvas.dp-pointing { cursor: pointer; }
+#dkpubs .dp-stage-ui { position: absolute; top: 10px; right: 10px; display: flex; gap: 6px; }
+#dkpubs .dp-iconbtn {
+  width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--p-rule); background: var(--p-card); color: var(--p-muted);
+  font: 600 14px/1 system-ui, sans-serif; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; padding: 0;
+}
+#dkpubs .dp-iconbtn:hover { color: var(--p-acc); border-color: var(--p-acc); }
+#dkpubs .dp-hint { position: absolute; left: 14px; bottom: 10px; font-size: .75rem; color: var(--p-muted); pointer-events: none; }
+#dkpubs .dp-tip {
+  position: absolute; z-index: 2; max-width: 340px; pointer-events: none; padding: 10px 12px; border-radius: 10px;
+  background: var(--p-card); border: 1px solid var(--p-rule); box-shadow: var(--p-shadow); font-size: .8rem; line-height: 1.45; color: var(--p-fg);
+}
+#dkpubs .dp-tip .dp-tip-area { display: flex; align-items: center; gap: 6px; font-size: .7rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--p-muted); }
+#dkpubs .dp-tip b { display: block; margin: 3px 0 4px; font-size: .86rem; line-height: 1.3; }
+#dkpubs .dp-tip q { color: var(--p-muted); quotes: "“" "”"; }
+#dkpubs .dp-sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; flex: none; }
+#dkpubs .dp-ask { background: var(--p-bg-alt); border: 1px solid var(--p-rule); border-radius: 14px; padding: 16px 16px 12px; height: 540px; overflow-y: auto; }
+#dkpubs .dp-ask h3 { margin: 0 0 2px; font-size: 1.02rem; }
+#dkpubs .dp-ask-note { margin: 0 0 10px; font-size: .8rem; color: var(--p-muted); }
+#dkpubs .dp-ask-note.dp-small { font-size: .72rem; margin: 6px 0 8px; }
+#dkpubs .dp-qs { display: flex; flex-wrap: wrap; gap: 5px; }
+#dkpubs .dp-q {
+  font: inherit; font-size: .76rem; text-align: left; line-height: 1.3; cursor: pointer; padding: 4px 10px; border-radius: 999px;
+  border: 1px solid var(--p-rule); background: var(--p-card); color: var(--p-fg);
+}
+#dkpubs .dp-q:hover { border-color: var(--p-acc); color: var(--p-acc); }
+#dkpubs .dp-q[aria-pressed="true"] { border-color: var(--p-acc); background: var(--p-acc-soft); color: var(--p-acc); font-weight: 600; }
+#dkpubs .dp-askform { display: flex; gap: 6px; margin-top: 10px; }
+#dkpubs .dp-askform input { flex: 1; min-width: 0; font: inherit; font-size: .84rem; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--p-rule); background: var(--p-card); color: var(--p-fg); outline: none; }
+#dkpubs .dp-askform input:focus { border-color: var(--p-acc); }
+#dkpubs #dp-answers { margin-top: 2px; }
+#dkpubs .dp-ans-head { display: flex; justify-content: space-between; align-items: baseline; font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--p-muted); margin: 4px 0 4px; }
+#dkpubs .dp-ans { display: block; width: 100%; text-align: left; font: inherit; cursor: pointer; background: none; border: 0; border-top: 1px solid var(--p-rule); padding: 7px 2px; color: var(--p-fg); }
+#dkpubs .dp-ans:hover .dp-ans-t { color: var(--p-acc); text-decoration: underline; }
+#dkpubs .dp-ans-t { display: flex; gap: 6px; align-items: baseline; font-size: .82rem; font-weight: 650; line-height: 1.3; }
+#dkpubs .dp-ans-t .dp-sw { position: relative; top: 1px; }
+#dkpubs .dp-ans-m { display: block; font-size: .72rem; color: var(--p-muted); margin: 1px 0 0 16px; }
+#dkpubs .dp-legend { display: flex; flex-wrap: wrap; gap: 4px 6px; margin: 12px 0 4px; }
+#dkpubs .dp-leg {
+  display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: .78rem; font-weight: 600; cursor: pointer;
+  padding: 3px 10px 3px 8px; border-radius: 999px; border: 1px solid transparent; background: none; color: var(--p-fg);
+}
+#dkpubs .dp-leg:hover { border-color: var(--p-rule); }
+#dkpubs .dp-leg[aria-pressed="true"] { border-color: var(--p-acc); background: var(--p-acc-soft); }
+#dkpubs .dp-leg.dp-off { opacity: .4; }
+#dkpubs .dp-mapcap { font-size: .78rem; color: var(--p-muted); margin: 2px 0 0; max-width: 90ch; }
+@media (max-width: 900px) {
+  #dkpubs .dp-map-grid { grid-template-columns: 1fr; }
+  #dkpubs .dp-stage { height: 420px; }
+  #dkpubs .dp-ask { height: auto; }
+}
+@media (max-width: 720px) {
+  #dkpubs .dp-pub { grid-template-columns: 1fr; }
+  #dkpubs .dp-fig { display: none; }
+  #dkpubs .dp-row-label { flex-basis: 100%; }
+}
+</style>
+
+<span class="dp-eyebrow">Complete record</span>
+<h2 class="dp-title">Publications</h2>
+<p class="dp-lede" id="dp-lede"></p>
+
+<section class="dp-map" id="dp-map" hidden>
+  <div class="dp-map-grid">
+    <div class="dp-stage" id="dp-stage">
+      <canvas id="dp-canvas" role="img" aria-label="Interactive 3D map of passages from all papers, colored by research area. The list below has the same papers."></canvas>
+      <div class="dp-tip" id="dp-tip" hidden></div>
+      <div class="dp-stage-ui">
+        <button type="button" class="dp-iconbtn" id="dp-zin" title="Zoom in" aria-label="Zoom in">+</button>
+        <button type="button" class="dp-iconbtn" id="dp-zout" title="Zoom out" aria-label="Zoom out">−</button>
+        <button type="button" class="dp-iconbtn" id="dp-spin" title="Pause rotation" aria-label="Pause rotation" aria-pressed="true">❚❚</button>
+        <button type="button" class="dp-iconbtn" id="dp-reset-view" title="Reset view" aria-label="Reset view">⟲</button>
+      </div>
+      <span class="dp-hint">Drag to rotate · hover to read · click a point to open its paper</span>
+    </div>
+    <aside class="dp-ask">
+      <h3>Ask it something</h3>
+      <p class="dp-ask-note">Pick a question to light up the passages closest to it in meaning.</p>
+      <div class="dp-qs" id="dp-qs"></div>
+      <form class="dp-askform" id="dp-askform">
+        <input id="dp-askq" type="text" placeholder="Or ask your own question…" aria-label="Ask your own question" autocomplete="off">
+        <button type="submit" class="dp-btn dp-pdf">Ask</button>
+      </form>
+      <p class="dp-ask-note dp-small" id="dp-askstatus">Your own questions run a small embedding model (about 23&nbsp;MB) in your browser. Nothing is sent to a server.</p>
+      <div id="dp-answers"></div>
+    </aside>
+  </div>
+  <div class="dp-legend" id="dp-legend"></div>
+  <p class="dp-mapcap" id="dp-mapcap"></p>
+</section>
+
+<div class="dp-controls">
+  <div class="dp-search">
+    <input id="dp-q" type="search" placeholder="Search titles, authors, venues, abstracts…  e.g. “RDMA”, “Canini”, “NSDI 2022”" aria-label="Search publications" autocomplete="off">
+  </div>
+  <div class="dp-row"><span class="dp-row-label">Area</span><div class="dp-chips" data-group="area"></div></div>
+  <div class="dp-row"><span class="dp-row-label">Type</span><div class="dp-chips" data-group="type"></div></div>
+  <div class="dp-row"><span class="dp-row-label">Venue</span><div class="dp-chips" data-group="venue"></div></div>
+  <div class="dp-row"><span class="dp-row-label">Year</span><div class="dp-chips" data-group="year"></div></div>
+  <div class="dp-row"><span class="dp-row-label">Only</span><div class="dp-chips" data-group="flags"></div></div>
+</div>
+
+<div class="dp-status">
+  <span id="dp-count"></span>
+  <span class="dp-actions">
+    <span class="dp-seg" role="group" aria-label="Group by">
+      <button type="button" data-view="year">By year</button><button type="button" data-view="area">By area</button><button type="button" data-view="flat">Flat list</button>
+    </span>
+    <button type="button" class="dp-linkbtn" id="dp-expand">Show all abstracts</button>
+    <button type="button" class="dp-linkbtn" id="dp-biball">Download BibTeX</button>
+    <button type="button" class="dp-linkbtn" id="dp-reset" hidden>Clear filters</button>
+  </span>
+</div>
+<ul class="dp-jump" id="dp-jump"></ul>
+<div id="dp-list" aria-live="polite"></div>
+
+<script>
+(function () {
+  var D = __DATA__;
+  var root = document.getElementById('dkpubs');
+  var $ = function (s) { return root.querySelector(s); };
+  var PUBS = D.pubs, AREA = {}; D.areas.forEach(function (a) { AREA[a[0]] = a[1]; });
+  var TYPE = { conference: 'Conference', journal: 'Journal', workshop: 'Workshop', chapter: 'Book chapter' };
+  var TYPE_ORDER = ['conference', 'journal', 'workshop', 'chapter'];
+  var YEARS = [['2026', 2026, 2026], ['2025', 2025, 2025], ['2024', 2024, 2024], ['2023', 2023, 2023], ['2022', 2022, 2022],
+               ['2021', 2021, 2021], ['2020', 2020, 2020], ['2015–19', 2015, 2019], ['2010–14', 2010, 2014], ['2002–09', 2002, 2009]];
+  var FLAGS = [['sel', 'Selected'], ['aw', 'Award'], ['pdf', 'Has PDF'], ['first', 'First/last author']];
+  var state = { q: '', area: null, type: null, venue: null, year: null, flags: {}, view: 'year', open: false };
+
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function fold(s) { return String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ı/g, 'i').toLowerCase(); }
+  function isMe(a) { return fold(a) === fold(D.me); }
+  PUBS.forEach(function (p) {
+    p.hay = fold([p.t, p.a.join(', '), p.v, p.vf, p.y, TYPE[p.ty], AREA[p.ar], p.aw || '', p.ab || ''].join(' | '));
+    p.first = isMe(p.a[0]) || isMe(p.a[p.a.length - 1]);
+  });
+
+  // ----- facet chips -----
+  function count(fn) { return PUBS.filter(fn).length; }
+  var venues = {}; PUBS.forEach(function (p) { venues[p.v] = (venues[p.v] || 0) + 1; });
+  var topVenues = Object.keys(venues).filter(function (v) { return venues[v] >= 3; })
+    .sort(function (a, b) { return venues[b] - venues[a] || a.localeCompare(b); });
+  var groups = {
+    area: D.areas.map(function (a) { return [a[0], a[1], count(function (p) { return p.ar === a[0]; })]; }),
+    type: TYPE_ORDER.map(function (t) { return [t, TYPE[t], count(function (p) { return p.ty === t; })]; }),
+    venue: topVenues.map(function (v) { return [v, v, venues[v]]; }),
+    year: YEARS.map(function (y) { return [y[0], y[0], count(function (p) { return p.y >= y[1] && p.y <= y[2]; })]; }),
+    flags: FLAGS.map(function (f) { return [f[0], f[1], count(function (p) { return !!p[f[0]]; })]; })
+  };
+  Object.keys(groups).forEach(function (g) {
+    var box = root.querySelector('[data-group="' + g + '"]');
+    box.innerHTML = groups[g].map(function (c) {
+      return '<button type="button" class="dp-chip" data-g="' + g + '" data-v="' + esc(c[0]) + '" aria-pressed="false">' +
+        esc(c[1]) + '<span class="dp-n">' + c[2] + '</span></button>';
+    }).join('');
+  });
+  root.addEventListener('click', function (e) {
+    var c = e.target.closest('.dp-chip'); if (!c) return;
+    var g = c.dataset.g, v = c.dataset.v;
+    if (g === 'flags') state.flags[v] = !state.flags[v];
+    else state[g] = state[g] === v ? null : v;
+    render(true);
+  });
+
+  // ----- filtering -----
+  function match(p, skip) {
+    if (skip !== 'area' && state.area && p.ar !== state.area) return false;
+    if (skip !== 'type' && state.type && p.ty !== state.type) return false;
+    if (skip !== 'venue' && state.venue && p.v !== state.venue) return false;
+    if (skip !== 'year' && state.year) {
+      var y = YEARS.filter(function (r) { return r[0] === state.year; })[0];
+      if (p.y < y[1] || p.y > y[2]) return false;
+    }
+    for (var f in state.flags) if (state.flags[f] && skip !== 'flags:' + f && !p[f]) return false;
+    if (state.q) {
+      var toks = fold(state.q).split(/\s+/).filter(Boolean);
+      for (var i = 0; i < toks.length; i++) if (p.hay.indexOf(toks[i]) < 0) return false;
+    }
+    return true;
+  }
+  function hl(s) {
+    s = esc(s);
+    if (!state.q) return s;
+    var toks = state.q.trim().split(/\s+/).filter(function (t) { return t.length > 1; }).map(function (t) { return t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); });
+    if (!toks.length) return s;
+    try { return s.replace(new RegExp('(' + toks.join('|') + ')', 'gi'), '<mark>$1</mark>'); } catch (e) { return s; }
+  }
+
+  // ----- rendering -----
+  var ICON_PDF = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1h5l4 4v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zm5 1v3h3L9 2zM5 8v1h6V8H5zm0 2v1h6v-1H5zm0 2v1h4v-1H5z"/></svg>';
+  var ICON_EXT = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9 2h5v5h-1.5V4.6L7.6 9.5 6.5 8.4l4.9-4.9H9V2zM3 4h4v1.5H4.5v6h6V9H12v4H3V4z"/></svg>';
+  function entry(p) {
+    var href = p.pdf ? D.base + p.pdf : p.u;
+    var authors = p.a.map(function (a) { return isMe(a) ? '<b>' + hl(a) + '</b>' : hl(a); }).join(', ');
+    var meta = '<span class="dp-venue">' + hl(p.v) + '</span><span class="dp-dot">·</span><span class="dp-year">' + p.y + '</span>' +
+      '<span class="dp-dot">·</span><span class="dp-type">' + TYPE[p.ty] + '</span>' +
+      (p.aw ? ' <span class="dp-badge dp-award">★ ' + esc(p.aw) + '</span>' : '') +
+      (p.n ? ' <span class="dp-badge dp-note">' + esc(p.n) + '</span>' : '') +
+      (p.sel ? ' <span class="dp-badge dp-sel">Selected</span>' : '');
+    var links = '';
+    if (p.pdf) links += '<a class="dp-btn dp-pdf" href="' + esc(D.base + p.pdf) + '" target="_blank" rel="noopener">' + ICON_PDF + 'PDF</a>';
+    if (p.u) links += '<a class="dp-btn" href="' + esc(p.u) + '" target="_blank" rel="noopener">' + ICON_EXT + esc(p.ul) + '</a>';
+    if (p.ab) links += '<button type="button" class="dp-btn" data-panel="ab" aria-expanded="' + state.open + '">Abstract</button>';
+    links += '<button type="button" class="dp-btn" data-panel="bib" aria-expanded="false">BibTeX</button>';
+    links += '<a class="dp-btn" href="#p-' + p.id + '" title="Link to this paper">#</a>';
+    var fig = p.fig ? '<a class="dp-fig" href="' + esc(href) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="' +
+      esc(D.figbase + p.fig + '.png') + '" alt="" loading="lazy"></a>' : '';
+    return '<article class="dp-pub" id="p-' + p.id + '" data-id="' + p.id + '"><div class="dp-main">' +
+      '<div class="dp-meta">' + meta + '</div>' +
+      '<h3><a href="' + esc(href) + '" target="_blank" rel="noopener">' + hl(p.t) + '</a></h3>' +
+      '<p class="dp-authors">' + authors + '</p>' +
+      '<p class="dp-vf">' + hl(p.vf) + (p.m ? ', ' + ['January','February','March','April','May','June','July','August','September','October','November','December'][p.m - 1] : '') + ' ' + p.y + '.</p>' +
+      '<div class="dp-links">' + links + '</div>' +
+      (p.ab ? '<div class="dp-panel" data-for="ab"' + (state.open ? '' : ' hidden') + '><p>' + hl(p.ab) + '</p></div>' : '') +
+      '<div class="dp-panel" data-for="bib" hidden><pre>' + esc(p.bib) + '</pre><button type="button" class="dp-btn dp-copy">Copy</button></div>' +
+      '</div>' + fig + '</article>';
+  }
+  var visible = [];
+  function render(fromUser) {
+    visible = PUBS.filter(function (p) { return match(p); });
+    // chip states + live counts given the other filters
+    root.querySelectorAll('.dp-chip').forEach(function (c) {
+      var g = c.dataset.g, v = c.dataset.v, on = g === 'flags' ? !!state.flags[v] : state[g] === v;
+      c.setAttribute('aria-pressed', on);
+      var n = PUBS.filter(function (p) {
+        if (!match(p, g === 'flags' ? 'flags:' + v : g)) return false;
+        if (g === 'area') return p.ar === v;
+        if (g === 'type') return p.ty === v;
+        if (g === 'venue') return p.v === v;
+        if (g === 'year') { var y = YEARS.filter(function (r) { return r[0] === v; })[0]; return p.y >= y[1] && p.y <= y[2]; }
+        return !!p[v];
+      }).length;
+      c.querySelector('.dp-n').textContent = n;
+      c.disabled = !n && !on;
+    });
+    root.querySelectorAll('[data-view]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.view === state.view); });
+    var filtered = state.q || state.area || state.type || state.venue || state.year || Object.keys(state.flags).some(function (k) { return state.flags[k]; });
+    $('#dp-reset').hidden = !filtered;
+    $('#dp-count').innerHTML = '<b>' + visible.length + '</b> of ' + PUBS.length + ' publications';
+
+    var groupsOut = [];
+    if (state.view === 'area') {
+      D.areas.forEach(function (a) {
+        var items = visible.filter(function (p) { return p.ar === a[0]; });
+        if (items.length) groupsOut.push(['area-' + a[0], a[1], items]);
+      });
+    } else if (state.view === 'year') {
+      var ys = []; visible.forEach(function (p) { if (ys.indexOf(p.y) < 0) ys.push(p.y); });
+      ys.forEach(function (y) { groupsOut.push(['year-' + y, String(y), visible.filter(function (p) { return p.y === y; })]); });
+    } else groupsOut.push([null, null, visible]);
+
+    $('#dp-jump').innerHTML = groupsOut.length > 1 ? groupsOut.map(function (g) {
+      return '<li><a href="#dp-' + g[0] + '">' + esc(g[1]) + ' <span style="opacity:.6">' + g[2].length + '</span></a></li>';
+    }).join('') : '';
+    $('#dp-list').innerHTML = visible.length ? groupsOut.map(function (g) {
+      return '<section class="dp-group">' + (g[0] ? '<h2 id="dp-' + g[0] + '">' + esc(g[1]) + '<span class="dp-gn">' + g[2].length + (g[2].length === 1 ? ' paper' : ' papers') + '</span></h2>' : '') +
+        g[2].map(entry).join('') + '</section>';
+    }).join('') : '<p class="dp-empty">No publications match these filters.</p>';
+    $('#dp-expand').textContent = state.open ? 'Hide abstracts' : 'Show all abstracts';
+  }
+
+  // ----- interactions -----
+  var timer;
+  $('#dp-q').addEventListener('input', function (e) { clearTimeout(timer); timer = setTimeout(function () { state.q = e.target.value.trim(); render(true); }, 120); });
+  root.querySelectorAll('[data-view]').forEach(function (b) { b.addEventListener('click', function () { state.view = b.dataset.view; render(); }); });
+  $('#dp-reset').addEventListener('click', function () {
+    state.q = ''; state.area = state.type = state.venue = state.year = null; state.flags = {}; $('#dp-q').value = ''; render();
+  });
+  $('#dp-expand').addEventListener('click', function () { state.open = !state.open; render(); });
+  $('#dp-biball').addEventListener('click', function () {
+    var txt = visible.map(function (p) { return p.bib; }).join('\n\n') + '\n';
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([txt], { type: 'application/x-bibtex' }));
+    a.download = 'kostic-publications.bib'; document.body.appendChild(a); a.click(); a.remove();
+  });
+  $('#dp-list').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-panel]');
+    if (b) {
+      var panel = b.closest('.dp-pub').querySelector('[data-for="' + b.dataset.panel + '"]');
+      var open = panel.hidden; panel.hidden = !open; b.setAttribute('aria-expanded', open);
+      return;
+    }
+    var c = e.target.closest('.dp-copy');
+    if (c) {
+      var pre = c.parentNode.querySelector('pre');
+      var done = function () { c.textContent = 'Copied'; setTimeout(function () { c.textContent = 'Copy'; }, 1400); };
+      if (navigator.clipboard) navigator.clipboard.writeText(pre.textContent).then(done, function () { sel(pre); });
+      else sel(pre);
+    }
+  });
+  function sel(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+
+  // ----- header stats -----
+  var yrs = PUBS.map(function (p) { return p.y; });
+  var byType = function (t) { return count(function (p) { return p.ty === t; }); };
+  $('#dp-lede').innerHTML = '<b>' + PUBS.length + ' publications</b> from ' + Math.min.apply(null, yrs) + ' to ' + Math.max.apply(null, yrs) + ': ' +
+    byType('conference') + ' conference papers, ' + byType('journal') + ' journal articles, ' + byType('workshop') + ' workshop papers and ' +
+    byType('chapter') + ' book chapters. ' + count(function (p) { return p.aw; }) + ' received awards. ' +
+    'Each entry links to the paper and has its abstract and BibTeX.';
+
+  // deep link to a paper: #p-<id>
+  function openHash() {
+    var m = location.hash.match(/^#p-(.+)$/); if (!m) return;
+    if (!document.getElementById('p-' + m[1])) { state.q = ''; state.area = state.type = state.venue = state.year = null; state.flags = {}; render(); }
+    var el = document.getElementById('p-' + m[1]); if (!el) return;
+    el.classList.remove('dp-flash'); void el.offsetWidth; el.classList.add('dp-flash');
+    el.scrollIntoView({ block: 'start' });
+  }
+  // =====================================================================
+  // 3D passage map
+  // =====================================================================
+  var MAP = null;
+  function goToPaper(id) {
+    if (location.hash === '#p-' + id) openHash(); else location.hash = '#p-' + id;
+  }
+  function initMap() {
+    if (!D.map || !document.createElement('canvas').getContext) return;
+    if (D.map.data) { buildMap(D.map.data); return; }      // map data inlined in the page
+    if (!window.fetch) return;
+    fetch(D.map.url).then(function (r) { if (!r.ok) throw r.status; return r.json(); }).then(buildMap).catch(function () {});
+  }
+  function buildMap(M) {
+    var sec = $('#dp-map'), stage = $('#dp-stage'), cv = $('#dp-canvas'), ctx = cv.getContext('2d'), tip = $('#dp-tip');
+    sec.hidden = false;
+    var idx = {}; PUBS.forEach(function (p, i) { idx[p.id] = i; });
+    var AREAS = D.areas.map(function (a) { return a[0]; });
+    var N = M.pid.length, X = new Float32Array(N), Y = new Float32Array(N), Z = new Float32Array(N);
+    var PAP = new Int16Array(N), COL = new Uint8Array(N);
+    for (var i = 0; i < N; i++) {
+      X[i] = M.xyz[i][0]; Y[i] = M.xyz[i][1]; Z[i] = M.xyz[i][2];
+      PAP[i] = idx[M.pid[i]]; COL[i] = AREAS.indexOf(PUBS[PAP[i]].ar);
+    }
+    var mqDark = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
+    function pal() { return (D.map.dark && mqDark && mqDark.matches) ? D.map.colors.dark : D.map.colors.light; }
+    var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var V = { yaw: 0.7, pitch: -0.3, zoom: 1 }, T = null;          // view + animation target
+    var spin = !reduce, drag = null, hoverI = -1, hoverP = -1, hits = null, live = {}, needs = true, onscreen = true;
+    var SX = new Float32Array(N), SY = new Float32Array(N), DEP = new Float32Array(N), RAD = new Float32Array(N), ACT = new Uint8Array(N);
+    var order = new Uint32Array(N); for (i = 0; i < N; i++) order[i] = i;
+    var W = 0, H = 0, dpr = 1;
+    function size() {
+      var r = stage.getBoundingClientRect(); dpr = Math.min(window.devicePixelRatio || 1, 2);
+      W = r.width; H = r.height; cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); needs = true;
+    }
+    size();
+    if (window.ResizeObserver) new ResizeObserver(size).observe(stage); else window.addEventListener('resize', size);
+    if (window.IntersectionObserver) new IntersectionObserver(function (e) { onscreen = e[0].isIntersecting; if (onscreen) loop(); }).observe(stage);
+
+    function sync() {   // which papers survive the list filters
+      live = {}; visible.forEach(function (p) { live[idx[p.id]] = 1; });
+      root.querySelectorAll('.dp-leg').forEach(function (b) {
+        b.setAttribute('aria-pressed', state.area === b.dataset.area);
+        b.classList.toggle('dp-off', !!state.area && state.area !== b.dataset.area);
+      });
+      needs = true;
+    }
+    function draw() {
+      var P2 = pal(), cy = Math.cos(V.yaw), sy = Math.sin(V.yaw), cp = Math.cos(V.pitch), sp = Math.sin(V.pitch);
+      var s = Math.min(W, H) * 0.45 * V.zoom, cx = W / 2, cyy = H / 2, i, k;
+      for (i = 0; i < N; i++) {
+        var x1 = X[i] * cy - Z[i] * sy, z1 = X[i] * sy + Z[i] * cy;
+        var y1 = Y[i] * cp - z1 * sp, z2 = Y[i] * sp + z1 * cp;
+        var f = 3.4 / (3.4 - z2);
+        SX[i] = cx + x1 * s * f; SY[i] = cyy - y1 * s * f; DEP[i] = z2;
+        var on = !!live[PAP[i]] && (!hits || hits[i] !== undefined);
+        ACT[i] = on ? 1 : 0;
+        RAD[i] = (1.15 + 1.35 * f) * (hits && hits[i] !== undefined ? 1.45 : 1) * (hoverP === PAP[i] ? 1.5 : 1);
+      }
+      order.sort(function (a, b) { return DEP[a] - DEP[b]; });
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+      for (var pass = 0; pass < 2; pass++) {
+        for (k = 0; k < N; k++) {
+          i = order[k];
+          if (ACT[i] !== pass) continue;
+          var a;
+          if (!ACT[i]) a = 0.10;
+          else if (hoverP >= 0) a = hoverP === PAP[i] ? 1 : 0.22;
+          else a = 0.45 + 0.5 * Math.max(0, Math.min(1, (DEP[i] + 1) / 2));
+          ctx.globalAlpha = a;
+          ctx.fillStyle = ACT[i] ? P2[COL[i]] : P2[9];
+          ctx.beginPath(); ctx.arc(SX[i], SY[i], RAD[i], 0, 6.2832); ctx.fill();
+        }
+      }
+      ctx.globalAlpha = 1;
+      if (hoverI >= 0) {
+        ctx.lineWidth = 2; ctx.strokeStyle = P2[10];
+        ctx.beginPath(); ctx.arc(SX[hoverI], SY[hoverI], RAD[hoverI] + 3, 0, 6.2832); ctx.stroke();
+      }
+    }
+    var raf = 0;
+    function loop() {
+      if (raf) return;
+      raf = requestAnimationFrame(function step() {
+        raf = 0;
+        if (!onscreen) return;
+        var moving = false;
+        if (T) {
+          var d = 0;
+          ['yaw', 'pitch', 'zoom'].forEach(function (k) { var dv = (T[k] - V[k]) * 0.09; V[k] += dv; d += Math.abs(dv); });
+          moving = true; if (d < 1e-4) T = null;
+        } else if (spin && !drag && hoverI < 0) { V.yaw += 0.0018; moving = true; }
+        if (moving || needs) { draw(); needs = false; }
+        loop();
+      });
+    }
+
+    // ----- picking + tooltip -----
+    function pick(mx, my) {
+      var best = -1, bd = 0, r2 = 144;
+      for (var i = 0; i < N; i++) {
+        if (!ACT[i]) continue;
+        var dx = SX[i] - mx, dy = SY[i] - my, dd = dx * dx + dy * dy;
+        if (dd < r2 && (best < 0 || DEP[i] > bd)) { best = i; bd = DEP[i]; }
+      }
+      return best;
+    }
+    function showTip(i, mx, my) {
+      var p = PUBS[PAP[i]];
+      tip.innerHTML = '<span class="dp-tip-area"><span class="dp-sw" style="background:' + pal()[COL[i]] + '"></span>' + esc(AREA[p.ar]) + '</span>' +
+        '<b>' + esc(p.t) + '</b>' + '<span style="color:var(--p-muted)">' + esc(p.v) + ' ' + p.y + '</span><br><q>' + esc(M.snip[i]) + '</q>';
+      tip.hidden = false;
+      var tw = tip.offsetWidth, th = tip.offsetHeight;
+      var x = mx + 16, y = my + 16;
+      if (x + tw > W - 8) x = mx - tw - 16;
+      if (y + th > H - 8) y = Math.max(8, my - th - 16);
+      tip.style.left = Math.max(8, x) + 'px'; tip.style.top = y + 'px';
+    }
+    function hover(i, mx, my) {
+      if (i !== hoverI) { hoverI = i; hoverP = i >= 0 ? PAP[i] : -1; needs = true; loop(); }
+      cv.classList.toggle('dp-pointing', i >= 0);
+      if (i >= 0) showTip(i, mx, my); else tip.hidden = true;
+    }
+    function local(e) { var r = cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; }
+    var pointers = {}, pinch = 0;
+    cv.addEventListener('pointerdown', function (e) {
+      pointers[e.pointerId] = local(e); cv.setPointerCapture(e.pointerId);
+      var ids = Object.keys(pointers);
+      if (ids.length === 2) { var a = pointers[ids[0]], b = pointers[ids[1]]; pinch = Math.hypot(a[0] - b[0], a[1] - b[1]); }
+      drag = { x: e.clientX, y: e.clientY, moved: 0 }; T = null;
+    });
+    cv.addEventListener('pointermove', function (e) {
+      var m = local(e);
+      if (pointers[e.pointerId]) pointers[e.pointerId] = m;
+      var ids = Object.keys(pointers);
+      if (ids.length === 2 && pinch) {
+        var a = pointers[ids[0]], b = pointers[ids[1]], d = Math.hypot(a[0] - b[0], a[1] - b[1]);
+        V.zoom = Math.max(0.6, Math.min(5, V.zoom * d / pinch)); pinch = d; needs = true; loop(); return;
+      }
+      if (drag && pointers[e.pointerId]) {
+        var dx = e.clientX - drag.x, dy = e.clientY - drag.y; drag.x = e.clientX; drag.y = e.clientY; drag.moved += Math.abs(dx) + Math.abs(dy);
+        if (drag.moved > 4) {
+          cv.classList.add('dp-dragging'); hover(-1);
+          V.yaw += dx * 0.008; V.pitch = Math.max(-1.45, Math.min(1.45, V.pitch + dy * 0.008)); needs = true; loop();
+        }
+        return;
+      }
+      hover(pick(m[0], m[1]), m[0], m[1]);
+    });
+    function up(e) {
+      var wasClick = drag && drag.moved <= 4 && Object.keys(pointers).length === 1;
+      delete pointers[e.pointerId]; pinch = 0; cv.classList.remove('dp-dragging');
+      if (wasClick) {
+        var m = local(e), i = pick(m[0], m[1]);
+        if (i >= 0) {
+          if (e.pointerType === 'touch' && hoverI !== i) hover(i, m[0], m[1]);   // first tap previews
+          else goToPaper(PUBS[PAP[i]].id);
+        } else hover(-1);
+      }
+      if (!Object.keys(pointers).length) drag = null;
+    }
+    cv.addEventListener('pointerup', up);
+    cv.addEventListener('pointercancel', up);
+    cv.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse' && !drag) hover(-1); });
+    cv.addEventListener('wheel', function (e) {          // zoom only with ctrl/⌘ so the page still scrolls
+      if (!e.ctrlKey && !e.metaKey) return;
+      e.preventDefault(); V.zoom = Math.max(0.6, Math.min(5, V.zoom * Math.exp(-e.deltaY * 0.002))); needs = true; loop();
+    }, { passive: false });
+    function zoomBy(f) { T = { yaw: V.yaw, pitch: V.pitch, zoom: Math.max(0.6, Math.min(5, (T ? T.zoom : V.zoom) * f)) }; loop(); }
+    $('#dp-zin').addEventListener('click', function () { zoomBy(1.35); });
+    $('#dp-zout').addEventListener('click', function () { zoomBy(1 / 1.35); });
+    var spinBtn = $('#dp-spin');
+    function setSpin(on) { spin = on; spinBtn.setAttribute('aria-pressed', on); spinBtn.textContent = on ? '❚❚' : '▶'; spinBtn.title = on ? 'Pause rotation' : 'Rotate'; loop(); }
+    setSpin(spin);
+    spinBtn.addEventListener('click', function () { setSpin(!spin); });
+    $('#dp-reset-view').addEventListener('click', function () { clearHits(); T = { yaw: V.yaw + 0.0001, pitch: -0.3, zoom: 1 }; loop(); });
+    if (mqDark && mqDark.addEventListener) mqDark.addEventListener('change', function () { needs = true; loop(); legend(); });
+
+    // ----- legend (click = filter the list too) -----
+    function legend() {
+      var P2 = pal(), papers = {};
+      for (var i = 0; i < N; i++) papers[PAP[i]] = 1;
+      $('#dp-legend').innerHTML = D.areas.map(function (a, k) {
+        var n = Object.keys(papers).filter(function (j) { return PUBS[j].ar === a[0]; }).length;
+        return '<button type="button" class="dp-leg" data-area="' + a[0] + '" aria-pressed="false"><span class="dp-sw" style="background:' + P2[k] + '"></span>' + esc(a[1]) + '</button>';
+      }).join('');
+      sync();
+    }
+    $('#dp-legend').addEventListener('click', function (e) {
+      var b = e.target.closest('.dp-leg'); if (!b) return;
+      state.area = state.area === b.dataset.area ? null : b.dataset.area; render(true);
+    });
+
+    // ----- questions -----
+    function face(list) {        // turn the camera toward the centroid of the hits
+      var x = 0, y = 0, z = 0; list.forEach(function (h) { x += X[h[0]]; y += Y[h[0]]; z += Z[h[0]]; });
+      x /= list.length; y /= list.length; z /= list.length;
+      var yaw = Math.atan2(x, z), z1 = x * Math.sin(yaw) + z * Math.cos(yaw), pitch = Math.atan2(y, z1);
+      yaw += Math.round((V.yaw - yaw) / 6.2832) * 6.2832;
+      T = { yaw: yaw, pitch: Math.max(-1.2, Math.min(1.2, pitch)), zoom: 1.25 };
+      setSpin(false);
+    }
+    function showHits(list, label) {
+      hits = {}; list.forEach(function (h) { hits[h[0]] = h[1]; });
+      face(list); needs = true; loop();
+      var best = [], seen = {};
+      list.forEach(function (h) { var p = PAP[h[0]]; if (!seen[p]) { seen[p] = 1; best.push(h); } });
+      var P2 = pal();
+      $('#dp-answers').innerHTML = '<div class="dp-ans-head"><span>Closest papers</span><button type="button" class="dp-linkbtn" id="dp-clearq">Clear</button></div>' +
+        best.slice(0, 8).map(function (h) {
+          var p = PUBS[PAP[h[0]]];
+          return '<button type="button" class="dp-ans" data-id="' + p.id + '"><span class="dp-ans-t"><span class="dp-sw" style="background:' + P2[COL[h[0]]] + '"></span>' +
+            esc(p.t) + '</span><span class="dp-ans-m">' + esc(p.v) + ' ' + p.y + '</span></button>';
+        }).join('');
+      var aside = root.querySelector('.dp-ask'), ans = $('#dp-answers');
+      if (aside.scrollHeight > aside.clientHeight) aside.scrollTo({ top: ans.offsetTop - aside.offsetTop - 8, behavior: 'smooth' });
+    }
+    function clearHits() {
+      hits = null; needs = true; loop(); $('#dp-answers').innerHTML = '';
+      root.querySelectorAll('.dp-q').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+    }
+    $('#dp-qs').innerHTML = M.questions.map(function (q, k) {
+      return '<button type="button" class="dp-q" data-k="' + k + '" aria-pressed="false">' + esc(q.q) + '</button>';
+    }).join('');
+    $('#dp-qs').addEventListener('click', function (e) {
+      var b = e.target.closest('.dp-q'); if (!b) return;
+      if (b.getAttribute('aria-pressed') === 'true') { clearHits(); return; }
+      root.querySelectorAll('.dp-q').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+      showHits(M.questions[+b.dataset.k].hits);
+    });
+    $('#dp-answers').addEventListener('click', function (e) {
+      if (e.target.closest('#dp-clearq')) { clearHits(); return; }
+      var b = e.target.closest('.dp-ans'); if (b) goToPaper(b.dataset.id);
+    });
+    $('#dp-answers').addEventListener('mouseover', function (e) {
+      var b = e.target.closest('.dp-ans'); var p = b ? idx[b.dataset.id] : -1;
+      if (p !== hoverP) { hoverP = p; needs = true; loop(); }
+    });
+    $('#dp-answers').addEventListener('mouseleave', function () { hoverP = -1; needs = true; loop(); });
+
+    // live questions: same embedding model as the map, run in the browser
+    var modelP = null, embP = null, status = $('#dp-askstatus'), status0 = status.innerHTML;
+    function model() {
+      if (!modelP) modelP = import(D.map.tjs).then(function (m) {
+        m.env.allowLocalModels = false;
+        return m.pipeline('feature-extraction', M.model, { dtype: 'q8' });
+      });
+      return modelP;
+    }
+    function emb() {
+      if (!embP) embP = fetch(D.map.emb).then(function (r) { if (!r.ok) throw r.status; return r.arrayBuffer(); }).then(function (b) { return new Int8Array(b); });
+      return embP;
+    }
+    $('#dp-askform').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var q = $('#dp-askq').value.trim(); if (!q) return;
+      root.querySelectorAll('.dp-q').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+      status.textContent = modelP ? 'Searching…' : 'Loading the embedding model (once, about 23 MB)…';
+      Promise.all([model(), emb()]).then(function (r) {
+        status.textContent = 'Searching…';
+        return r[0](q, { pooling: 'mean', normalize: true }).then(function (t) { return [t.data, r[1]]; });
+      }).then(function (r) {
+        var v = r[0], E = r[1], d = M.dim, sc = [];
+        for (var i = 0; i < N; i++) { var s = 0, o = i * d; for (var k = 0; k < d; k++) s += v[k] * E[o + k]; sc.push([i, s / M.scale]); }
+        sc.sort(function (a, b) { return b[1] - a[1]; });
+        showHits(sc.slice(0, 60));
+        status.innerHTML = status0;
+      }).catch(function () {
+        modelP = null;
+        status.textContent = 'The model could not load in this browser, so the list below is filtered by your words instead.';
+        state.q = q; $('#dp-q').value = q; render(true);
+      });
+    });
+
+    legend();
+    $('#dp-mapcap').innerHTML = 'Each dot is a passage of about 150 words. The map has ' + N.toLocaleString('en') + ' passages from ' +
+      Object.keys(PAP.reduce(function (o, p) { o[p] = 1; return o; }, {})).length + ' papers. Passages were embedded with ' +
+      '<a href="https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2" target="_blank" rel="noopener">all-MiniLM-L6-v2</a> ' +
+      'and projected to 3D with UMAP, so nearby dots discuss similar ideas. Color shows the research area of the paper. ' +
+      'Filtering the list below also dims the map.';
+    MAP = { sync: sync };
+    loop();
+  }
+
+  var _render = render;
+  render = function (u) { _render(u); if (MAP) MAP.sync(); };
+  render();
+  window.addEventListener('hashchange', openHash);
+  openHash();
+  initMap();
+})();
+</script>
+</div>
+<!--/WIDGET-->
+</main>
+<footer class="foot">
+  Dejan Kostić · KTH Royal Institute of Technology · <a href="__HOME__">Home</a>
+</footer>
+</body>
+</html>
