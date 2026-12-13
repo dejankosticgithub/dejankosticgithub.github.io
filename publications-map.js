@@ -288,7 +288,5 @@ function DKMapView(root, M, O) {
   DKMapView(root, D.M, { papers: D.papers, areas: D.areas, colors: D.colors, dark: true, tjs: D.tjs, emb: D.emb,
     goTo: function (id) { location.href = 'publications.html#p-' + id; },
     fallback: function (q) { location.href = 'publications.html?q=' + encodeURIComponent(q); },
-    capNote: '<a href="publications.html">Browse all publications</a>, with abstracts and BibTeX. ' +
-      'This view was inspired by the way Prof. Marco Canini presents ' +
-      '<a href="https://sands.kaust.edu.sa/" target="_blank" rel="noopener">his group\'s work</a>.' });
+    capNote: '<a href="publications.html">Browse all publications</a>, with abstracts and BibTeX.' });
 })();
