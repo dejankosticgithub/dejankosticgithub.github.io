@@ -489,14 +489,29 @@ a:hover { text-decoration: underline; }
   }
   function initMap() {
     if (!D.map || !document.createElement('canvas').getContext) return;
-    MAP = DKMapView(root, D.map.data, {
+    if (D.map.data) return startMap(D.map.data);
+    // homepage: the map lives in its own section and its data loads when it nears the screen
+    var mroot = document.getElementById('dkpubs-map'), done = false; if (!mroot) return;
+    function go() {
+      if (done) return; done = true;
+      var s = document.createElement('script'); s.src = D.map.src; s.async = true;
+      s.onload = function () { if (window.DKPUBS_MAP) startMap(window.DKPUBS_MAP); };
+      document.body.appendChild(s);
+    }
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { io.disconnect(); go(); } }, { rootMargin: '600px' });
+      io.observe(mroot);
+    } else go();
+  }
+  function startMap(data) {
+    MAP = DKMapView(document.getElementById('dkpubs-map') || root, data, {
       papers: PUBS, areas: D.areas, colors: D.map.colors, dark: D.map.dark, tjs: D.map.tjs, emb: D.map.emb,
       goTo: goToPaper,
       area: function () { return state.area; },
       toggleArea: function (a) { state.area = state.area === a ? null : a; render(true); },
       visible: function () { var o = {}, ix = {}; PUBS.forEach(function (p, i) { ix[p.id] = i; }); visible.forEach(function (p) { o[ix[p.id]] = 1; }); return o; },
-      fallback: function (q, st) { st.textContent = 'The model could not load in this browser, so the list below is filtered by your words instead.'; state.q = q; $('#dp-q').value = q; render(true); },
-      capNote: 'Filtering the list below also dims the map. This view was inspired by the way Prof. Marco Canini presents ' +
+      fallback: function (q, st) { st.innerHTML = D.map.fallbackMsg || 'The model could not load in this browser, so the list below is filtered by your words instead.'; state.q = q; $('#dp-q').value = q; render(true); },
+      capNote: (D.map.capNote || 'Filtering the list below also dims the map.') + ' This view was inspired by the way Prof. Marco Canini presents ' +
         '<a href="https://sands.kaust.edu.sa/" target="_blank" rel="noopener">his group\'s work</a>.'
     });
   }

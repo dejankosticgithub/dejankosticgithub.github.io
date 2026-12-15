@@ -317,11 +317,11 @@ footer a:hover { color: var(--acc); }
     <div class="section-head" id="explore">
       <span class="eyebrow">Research</span>
       <h2>Every paper, mapped</h2>
-      <p>Each dot is a passage from one of my papers, placed by meaning. Hover to read, click to open the paper, or ask a question. Or browse <a href="publications.html">all publications</a>.</p>
+      <p>Each dot is a passage from one of my papers, placed by meaning. Hover to read, click to jump to the paper in <a href="#allpublications">all publications</a>, or ask a question.</p>
     </div>
-    <div id="dkpubs">
+    <div id="dkpubs-map">
 <style>
-#dkpubs {
+:is(#dkpubs,#dkpubs-map) {
   --p-bg:#ffffff; --p-bg-alt:#f6f7f9; --p-card:#ffffff;
   --p-fg:#1a1d21; --p-muted:#5a6472; --p-rule:#e2e6ec;
   --p-acc:#004791; --p-acc-soft:#e7eef7; --p-acc2:#00879a; --p-on-acc:#ffffff;
@@ -332,7 +332,7 @@ footer a:hover { color: var(--acc); }
 }
 /*DARK*/
 @media (prefers-color-scheme: dark) {
-  #dkpubs {
+  :is(#dkpubs,#dkpubs-map) {
     --p-bg:#0f1216; --p-bg-alt:#141920; --p-card:#171d25;
     --p-fg:#e8ecf1; --p-muted:#9aa7b8; --p-rule:#262f3b;
     --p-acc:#6aa9f0; --p-acc-soft:#16283f; --p-acc2:#3fd0df; --p-on-acc:#0f1216;
@@ -340,162 +340,162 @@ footer a:hover { color: var(--acc); }
     --p-shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 28px rgba(0,0,0,.35);
   }
 }
-#dkpubs *, #dkpubs *::before, #dkpubs *::after { box-sizing: border-box; }
-#dkpubs a { color: var(--p-acc); text-decoration: none; }
-#dkpubs a:hover { text-decoration: underline; }
-#dkpubs h2, #dkpubs h3 { font-family: inherit; letter-spacing: -.02em; line-height: 1.25; color: var(--p-fg); }
-#dkpubs .dp-eyebrow { display: inline-block; font-size: .74rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; color: var(--p-acc); margin-bottom: .5em; }
-#dkpubs .dp-title { font-size: clamp(1.7rem, 3.4vw, 2.3rem); margin: 0 0 .3em; font-weight: 700; }
-#dkpubs .dp-lede { color: var(--p-muted); margin: 0 0 1.6em; max-width: 70ch; }
-#dkpubs .dp-lede b { color: var(--p-fg); font-weight: 600; }
+:is(#dkpubs,#dkpubs-map) *, :is(#dkpubs,#dkpubs-map) *::before, :is(#dkpubs,#dkpubs-map) *::after { box-sizing: border-box; }
+:is(#dkpubs,#dkpubs-map) a { color: var(--p-acc); text-decoration: none; }
+:is(#dkpubs,#dkpubs-map) a:hover { text-decoration: underline; }
+:is(#dkpubs,#dkpubs-map) h2, :is(#dkpubs,#dkpubs-map) h3 { font-family: inherit; letter-spacing: -.02em; line-height: 1.25; color: var(--p-fg); }
+:is(#dkpubs,#dkpubs-map) .dp-eyebrow { display: inline-block; font-size: .74rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; color: var(--p-acc); margin-bottom: .5em; }
+:is(#dkpubs,#dkpubs-map) .dp-title { font-size: clamp(1.7rem, 3.4vw, 2.3rem); margin: 0 0 .3em; font-weight: 700; }
+:is(#dkpubs,#dkpubs-map) .dp-lede { color: var(--p-muted); margin: 0 0 1.6em; max-width: 70ch; }
+:is(#dkpubs,#dkpubs-map) .dp-lede b { color: var(--p-fg); font-weight: 600; }
 
 /* controls */
-#dkpubs .dp-controls { background: var(--p-bg-alt); border: 1px solid var(--p-rule); border-radius: 14px; padding: 18px 20px 14px; margin-bottom: 28px; }
-#dkpubs .dp-search { display: flex; gap: 10px; align-items: center; margin-bottom: 12px; }
-#dkpubs .dp-search input {
+:is(#dkpubs,#dkpubs-map) .dp-controls { background: var(--p-bg-alt); border: 1px solid var(--p-rule); border-radius: 14px; padding: 18px 20px 14px; margin-bottom: 28px; }
+:is(#dkpubs,#dkpubs-map) .dp-search { display: flex; gap: 10px; align-items: center; margin-bottom: 12px; }
+:is(#dkpubs,#dkpubs-map) .dp-search input {
   flex: 1; min-width: 0; font: inherit; font-size: .98rem; color: var(--p-fg); background: var(--p-card);
   border: 1px solid var(--p-rule); border-radius: 10px; padding: 10px 14px; outline: none;
 }
-#dkpubs .dp-search input:focus { border-color: var(--p-acc); box-shadow: 0 0 0 3px var(--p-acc-soft); }
-#dkpubs .dp-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 6px; padding: 6px 0; border-top: 1px solid var(--p-rule); }
-#dkpubs .dp-row:first-of-type { border-top: 0; }
-#dkpubs .dp-row-label { flex: 0 0 74px; font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--p-muted); }
-#dkpubs .dp-chips { flex: 1; display: flex; flex-wrap: wrap; gap: 6px; }
-#dkpubs .dp-chip {
+:is(#dkpubs,#dkpubs-map) .dp-search input:focus { border-color: var(--p-acc); box-shadow: 0 0 0 3px var(--p-acc-soft); }
+:is(#dkpubs,#dkpubs-map) .dp-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 6px; padding: 6px 0; border-top: 1px solid var(--p-rule); }
+:is(#dkpubs,#dkpubs-map) .dp-row:first-of-type { border-top: 0; }
+:is(#dkpubs,#dkpubs-map) .dp-row-label { flex: 0 0 74px; font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--p-muted); }
+:is(#dkpubs,#dkpubs-map) .dp-chips { flex: 1; display: flex; flex-wrap: wrap; gap: 6px; }
+:is(#dkpubs,#dkpubs-map) .dp-chip {
   font: inherit; font-size: .82rem; font-weight: 600; line-height: 1.3; cursor: pointer;
   padding: 4px 11px; border-radius: 999px; border: 1px solid var(--p-rule); background: var(--p-card); color: var(--p-fg);
 }
-#dkpubs .dp-chip:hover { border-color: var(--p-acc); color: var(--p-acc); }
-#dkpubs .dp-chip[aria-pressed="true"] { background: var(--p-acc); border-color: var(--p-acc); color: var(--p-on-acc); }
-#dkpubs .dp-chip .dp-n { font-weight: 500; opacity: .65; margin-left: 4px; font-variant-numeric: tabular-nums; }
-#dkpubs .dp-chip[disabled] { opacity: .35; cursor: default; }
-#dkpubs .dp-status { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: space-between; margin: 0 0 8px; font-size: .9rem; color: var(--p-muted); }
-#dkpubs .dp-status b { color: var(--p-fg); }
-#dkpubs .dp-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
-#dkpubs .dp-seg { display: inline-flex; border: 1px solid var(--p-rule); border-radius: 8px; overflow: hidden; }
-#dkpubs .dp-seg button { font: inherit; font-size: .8rem; font-weight: 600; padding: 4px 10px; border: 0; background: var(--p-card); color: var(--p-muted); cursor: pointer; }
-#dkpubs .dp-seg button + button { border-left: 1px solid var(--p-rule); }
-#dkpubs .dp-seg button[aria-pressed="true"] { background: var(--p-acc-soft); color: var(--p-acc); }
-#dkpubs .dp-linkbtn { font: inherit; font-size: .8rem; font-weight: 600; background: none; border: 0; padding: 4px 2px; color: var(--p-acc); cursor: pointer; }
-#dkpubs .dp-linkbtn:hover { text-decoration: underline; }
+:is(#dkpubs,#dkpubs-map) .dp-chip:hover { border-color: var(--p-acc); color: var(--p-acc); }
+:is(#dkpubs,#dkpubs-map) .dp-chip[aria-pressed="true"] { background: var(--p-acc); border-color: var(--p-acc); color: var(--p-on-acc); }
+:is(#dkpubs,#dkpubs-map) .dp-chip .dp-n { font-weight: 500; opacity: .65; margin-left: 4px; font-variant-numeric: tabular-nums; }
+:is(#dkpubs,#dkpubs-map) .dp-chip[disabled] { opacity: .35; cursor: default; }
+:is(#dkpubs,#dkpubs-map) .dp-status { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: space-between; margin: 0 0 8px; font-size: .9rem; color: var(--p-muted); }
+:is(#dkpubs,#dkpubs-map) .dp-status b { color: var(--p-fg); }
+:is(#dkpubs,#dkpubs-map) .dp-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+:is(#dkpubs,#dkpubs-map) .dp-seg { display: inline-flex; border: 1px solid var(--p-rule); border-radius: 8px; overflow: hidden; }
+:is(#dkpubs,#dkpubs-map) .dp-seg button { font: inherit; font-size: .8rem; font-weight: 600; padding: 4px 10px; border: 0; background: var(--p-card); color: var(--p-muted); cursor: pointer; }
+:is(#dkpubs,#dkpubs-map) .dp-seg button + button { border-left: 1px solid var(--p-rule); }
+:is(#dkpubs,#dkpubs-map) .dp-seg button[aria-pressed="true"] { background: var(--p-acc-soft); color: var(--p-acc); }
+:is(#dkpubs,#dkpubs-map) .dp-linkbtn { font: inherit; font-size: .8rem; font-weight: 600; background: none; border: 0; padding: 4px 2px; color: var(--p-acc); cursor: pointer; }
+:is(#dkpubs,#dkpubs-map) .dp-linkbtn:hover { text-decoration: underline; }
 
 /* jump list */
-#dkpubs .dp-jump { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .85rem; margin: 0 0 18px; padding: 0; list-style: none; }
-#dkpubs .dp-jump a { color: var(--p-muted); }
-#dkpubs .dp-jump a:hover { color: var(--p-acc); }
+:is(#dkpubs,#dkpubs-map) .dp-jump { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .85rem; margin: 0 0 18px; padding: 0; list-style: none; }
+:is(#dkpubs,#dkpubs-map) .dp-jump a { color: var(--p-muted); }
+:is(#dkpubs,#dkpubs-map) .dp-jump a:hover { color: var(--p-acc); }
 
 /* groups */
-#dkpubs .dp-group { margin: 0 0 30px; }
-#dkpubs .dp-group > h2 {
+:is(#dkpubs,#dkpubs-map) .dp-group { margin: 0 0 30px; }
+:is(#dkpubs,#dkpubs-map) .dp-group > h2 {
   display: flex; align-items: baseline; gap: 10px; font-size: 1.25rem; margin: 0 0 4px; padding: 10px 0 8px;
   border-bottom: 2px solid var(--p-fg); scroll-margin-top: 80px;
 }
-#dkpubs .dp-group > h2 .dp-gn { font-size: .8rem; font-weight: 600; color: var(--p-muted); letter-spacing: 0; }
+:is(#dkpubs,#dkpubs-map) .dp-group > h2 .dp-gn { font-size: .8rem; font-weight: 600; color: var(--p-muted); letter-spacing: 0; }
 
 /* entry */
-#dkpubs .dp-pub { display: grid; grid-template-columns: 1fr auto; gap: 0 22px; padding: 16px 0 14px; border-bottom: 1px solid var(--p-rule); scroll-margin-top: 80px; }
-#dkpubs .dp-pub:target, #dkpubs .dp-pub.dp-flash { animation: dpflash 2.2s ease-out; }
+:is(#dkpubs,#dkpubs-map) .dp-pub { display: grid; grid-template-columns: 1fr auto; gap: 0 22px; padding: 16px 0 14px; border-bottom: 1px solid var(--p-rule); scroll-margin-top: 80px; }
+:is(#dkpubs,#dkpubs-map) .dp-pub:target, :is(#dkpubs,#dkpubs-map) .dp-pub.dp-flash { animation: dpflash 2.2s ease-out; }
 @keyframes dpflash { 0%, 30% { background: var(--p-acc-soft); } 100% { background: transparent; } }
-#dkpubs .dp-main { min-width: 0; }
-#dkpubs .dp-meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: .78rem; margin-bottom: 4px; }
-#dkpubs .dp-venue { font-weight: 700; color: var(--p-acc); letter-spacing: .02em; }
-#dkpubs .dp-dot { color: var(--p-muted); }
-#dkpubs .dp-year, #dkpubs .dp-type { color: var(--p-muted); font-weight: 600; }
-#dkpubs .dp-badge { font-size: .72rem; font-weight: 700; padding: 1px 8px; border-radius: 999px; letter-spacing: .01em; }
-#dkpubs .dp-award { background: var(--p-gold-soft); color: var(--p-gold); border: 1px solid color-mix(in srgb, var(--p-gold) 35%, transparent); }
-#dkpubs .dp-sel { background: var(--p-acc-soft); color: var(--p-acc); }
-#dkpubs .dp-note { background: var(--p-bg-alt); color: var(--p-muted); border: 1px solid var(--p-rule); }
-#dkpubs .dp-pub h3 { font-size: 1.06rem; font-weight: 650; margin: 0 0 4px; }
-#dkpubs .dp-pub h3 a { color: var(--p-fg); }
-#dkpubs .dp-pub h3 a:hover { color: var(--p-acc); }
-#dkpubs .dp-authors { margin: 0 0 2px; font-size: .92rem; color: var(--p-fg); }
-#dkpubs .dp-authors b { font-weight: 700; }
-#dkpubs .dp-vf { margin: 0 0 8px; font-size: .86rem; color: var(--p-muted); font-style: italic; }
-#dkpubs .dp-links { display: flex; flex-wrap: wrap; gap: 6px; }
-#dkpubs .dp-btn {
+:is(#dkpubs,#dkpubs-map) .dp-main { min-width: 0; }
+:is(#dkpubs,#dkpubs-map) .dp-meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: .78rem; margin-bottom: 4px; }
+:is(#dkpubs,#dkpubs-map) .dp-venue { font-weight: 700; color: var(--p-acc); letter-spacing: .02em; }
+:is(#dkpubs,#dkpubs-map) .dp-dot { color: var(--p-muted); }
+:is(#dkpubs,#dkpubs-map) .dp-year, :is(#dkpubs,#dkpubs-map) .dp-type { color: var(--p-muted); font-weight: 600; }
+:is(#dkpubs,#dkpubs-map) .dp-badge { font-size: .72rem; font-weight: 700; padding: 1px 8px; border-radius: 999px; letter-spacing: .01em; }
+:is(#dkpubs,#dkpubs-map) .dp-award { background: var(--p-gold-soft); color: var(--p-gold); border: 1px solid color-mix(in srgb, var(--p-gold) 35%, transparent); }
+:is(#dkpubs,#dkpubs-map) .dp-sel { background: var(--p-acc-soft); color: var(--p-acc); }
+:is(#dkpubs,#dkpubs-map) .dp-note { background: var(--p-bg-alt); color: var(--p-muted); border: 1px solid var(--p-rule); }
+:is(#dkpubs,#dkpubs-map) .dp-pub h3 { font-size: 1.06rem; font-weight: 650; margin: 0 0 4px; }
+:is(#dkpubs,#dkpubs-map) .dp-pub h3 a { color: var(--p-fg); }
+:is(#dkpubs,#dkpubs-map) .dp-pub h3 a:hover { color: var(--p-acc); }
+:is(#dkpubs,#dkpubs-map) .dp-authors { margin: 0 0 2px; font-size: .92rem; color: var(--p-fg); }
+:is(#dkpubs,#dkpubs-map) .dp-authors b { font-weight: 700; }
+:is(#dkpubs,#dkpubs-map) .dp-vf { margin: 0 0 8px; font-size: .86rem; color: var(--p-muted); font-style: italic; }
+:is(#dkpubs,#dkpubs-map) .dp-links { display: flex; flex-wrap: wrap; gap: 6px; }
+:is(#dkpubs,#dkpubs-map) .dp-btn {
   display: inline-flex; align-items: center; gap: 5px; font: inherit; font-size: .78rem; font-weight: 600; line-height: 1.2; cursor: pointer;
   padding: 4px 10px; border-radius: 6px; border: 1px solid var(--p-rule); background: var(--p-card); color: var(--p-fg);
 }
-#dkpubs a.dp-btn:hover, #dkpubs button.dp-btn:hover { border-color: var(--p-acc); color: var(--p-acc); text-decoration: none; }
-#dkpubs .dp-btn.dp-pdf { background: var(--p-acc); border-color: var(--p-acc); color: var(--p-on-acc); }
-#dkpubs .dp-btn.dp-pdf:hover { filter: brightness(1.1); color: var(--p-on-acc); }
-#dkpubs .dp-btn[aria-expanded="true"] { background: var(--p-acc-soft); border-color: var(--p-acc); color: var(--p-acc); }
-#dkpubs .dp-btn svg { width: 12px; height: 12px; fill: currentColor; }
-#dkpubs .dp-panel { margin: 10px 0 2px; padding: 12px 14px; border-radius: 8px; background: var(--p-bg-alt); border: 1px solid var(--p-rule); font-size: .9rem; position: relative; }
-#dkpubs .dp-panel p { margin: 0; }
-#dkpubs .dp-panel pre { margin: 0; white-space: pre-wrap; word-break: break-word; font: 12.5px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--p-fg); padding-right: 64px; }
-#dkpubs .dp-copy { position: absolute; top: 8px; right: 8px; }
-#dkpubs .dp-fig { width: 170px; align-self: start; margin-top: 4px; }
-#dkpubs .dp-fig img { display: block; width: 100%; height: 96px; object-fit: cover; object-position: center; border-radius: 8px; border: 1px solid var(--p-rule); background: #fff; }
-#dkpubs .dp-empty { padding: 40px 0; text-align: center; color: var(--p-muted); }
-#dkpubs mark { background: color-mix(in srgb, var(--p-acc2) 28%, transparent); color: inherit; border-radius: 2px; padding: 0 1px; }
+:is(#dkpubs,#dkpubs-map) a.dp-btn:hover, :is(#dkpubs,#dkpubs-map) button.dp-btn:hover { border-color: var(--p-acc); color: var(--p-acc); text-decoration: none; }
+:is(#dkpubs,#dkpubs-map) .dp-btn.dp-pdf { background: var(--p-acc); border-color: var(--p-acc); color: var(--p-on-acc); }
+:is(#dkpubs,#dkpubs-map) .dp-btn.dp-pdf:hover { filter: brightness(1.1); color: var(--p-on-acc); }
+:is(#dkpubs,#dkpubs-map) .dp-btn[aria-expanded="true"] { background: var(--p-acc-soft); border-color: var(--p-acc); color: var(--p-acc); }
+:is(#dkpubs,#dkpubs-map) .dp-btn svg { width: 12px; height: 12px; fill: currentColor; }
+:is(#dkpubs,#dkpubs-map) .dp-panel { margin: 10px 0 2px; padding: 12px 14px; border-radius: 8px; background: var(--p-bg-alt); border: 1px solid var(--p-rule); font-size: .9rem; position: relative; }
+:is(#dkpubs,#dkpubs-map) .dp-panel p { margin: 0; }
+:is(#dkpubs,#dkpubs-map) .dp-panel pre { margin: 0; white-space: pre-wrap; word-break: break-word; font: 12.5px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--p-fg); padding-right: 64px; }
+:is(#dkpubs,#dkpubs-map) .dp-copy { position: absolute; top: 8px; right: 8px; }
+:is(#dkpubs,#dkpubs-map) .dp-fig { width: 170px; align-self: start; margin-top: 4px; }
+:is(#dkpubs,#dkpubs-map) .dp-fig img { display: block; width: 100%; height: 96px; object-fit: cover; object-position: center; border-radius: 8px; border: 1px solid var(--p-rule); background: #fff; }
+:is(#dkpubs,#dkpubs-map) .dp-empty { padding: 40px 0; text-align: center; color: var(--p-muted); }
+:is(#dkpubs,#dkpubs-map) mark { background: color-mix(in srgb, var(--p-acc2) 28%, transparent); color: inherit; border-radius: 2px; padding: 0 1px; }
 /* 3D map */
-#dkpubs .dp-map { margin: 0 0 30px; }
-#dkpubs .dp-map-grid { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 16px; }
-#dkpubs .dp-stage {
+:is(#dkpubs,#dkpubs-map) .dp-map { margin: 0 0 30px; }
+:is(#dkpubs,#dkpubs-map) .dp-map-grid { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 16px; }
+:is(#dkpubs,#dkpubs-map) .dp-stage {
   position: relative; height: 540px; border-radius: 14px; overflow: hidden; border: 1px solid var(--p-rule);
   background: radial-gradient(ellipse at 50% 45%, var(--p-card) 0%, var(--p-bg-alt) 75%); touch-action: pan-y; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent;
 }
-#dkpubs .dp-stage canvas { display: block; width: 100%; height: 100%; cursor: grab; touch-action: pan-y; }
-#dkpubs .dp-stage canvas.dp-dragging { cursor: grabbing; }
-#dkpubs .dp-stage canvas.dp-pointing { cursor: pointer; }
-#dkpubs .dp-stage-ui { position: absolute; top: 10px; right: 10px; display: flex; gap: 6px; }
-#dkpubs .dp-iconbtn {
+:is(#dkpubs,#dkpubs-map) .dp-stage canvas { display: block; width: 100%; height: 100%; cursor: grab; touch-action: pan-y; }
+:is(#dkpubs,#dkpubs-map) .dp-stage canvas.dp-dragging { cursor: grabbing; }
+:is(#dkpubs,#dkpubs-map) .dp-stage canvas.dp-pointing { cursor: pointer; }
+:is(#dkpubs,#dkpubs-map) .dp-stage-ui { position: absolute; top: 10px; right: 10px; display: flex; gap: 6px; }
+:is(#dkpubs,#dkpubs-map) .dp-iconbtn {
   width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--p-rule); background: var(--p-card); color: var(--p-muted);
   font: 600 14px/1 system-ui, sans-serif; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; padding: 0;
 }
-#dkpubs .dp-iconbtn:hover { color: var(--p-acc); border-color: var(--p-acc); }
-#dkpubs .dp-hint { position: absolute; left: 14px; bottom: 10px; right: 14px; font-size: .75rem; color: var(--p-muted); pointer-events: none; }
-#dkpubs .dp-hint-touch { display: none; }
-@media (hover: none) { #dkpubs .dp-hint-mouse { display: none; } #dkpubs .dp-hint-touch { display: inline; } }
-#dkpubs .dp-tip {
+:is(#dkpubs,#dkpubs-map) .dp-iconbtn:hover { color: var(--p-acc); border-color: var(--p-acc); }
+:is(#dkpubs,#dkpubs-map) .dp-hint { position: absolute; left: 14px; bottom: 10px; right: 14px; font-size: .75rem; color: var(--p-muted); pointer-events: none; }
+:is(#dkpubs,#dkpubs-map) .dp-hint-touch { display: none; }
+@media (hover: none) { :is(#dkpubs,#dkpubs-map) .dp-hint-mouse { display: none; } :is(#dkpubs,#dkpubs-map) .dp-hint-touch { display: inline; } }
+:is(#dkpubs,#dkpubs-map) .dp-tip {
   position: absolute; z-index: 2; max-width: min(340px, calc(100% - 16px)); pointer-events: none; padding: 10px 12px; border-radius: 10px;
   background: var(--p-card); border: 1px solid var(--p-rule); box-shadow: var(--p-shadow); font-size: .8rem; line-height: 1.45; color: var(--p-fg);
 }
-#dkpubs .dp-tip .dp-tip-area { display: flex; align-items: center; gap: 6px; font-size: .7rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--p-muted); }
-#dkpubs .dp-tip b { display: block; margin: 3px 0 4px; font-size: .86rem; line-height: 1.3; }
-#dkpubs .dp-tip q { color: var(--p-muted); quotes: "“" "”"; }
-#dkpubs .dp-sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; flex: none; }
-#dkpubs .dp-ask { background: var(--p-bg-alt); border: 1px solid var(--p-rule); border-radius: 14px; padding: 16px 16px 12px; height: 540px; overflow-y: auto; }
-#dkpubs .dp-ask h3 { margin: 0 0 2px; font-size: 1.02rem; }
-#dkpubs .dp-ask-note { margin: 0 0 10px; font-size: .8rem; color: var(--p-muted); }
-#dkpubs .dp-ask-note.dp-small { font-size: .72rem; margin: 6px 0 8px; }
-#dkpubs .dp-qs { display: flex; flex-wrap: wrap; gap: 5px; }
-#dkpubs .dp-q {
+:is(#dkpubs,#dkpubs-map) .dp-tip .dp-tip-area { display: flex; align-items: center; gap: 6px; font-size: .7rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--p-muted); }
+:is(#dkpubs,#dkpubs-map) .dp-tip b { display: block; margin: 3px 0 4px; font-size: .86rem; line-height: 1.3; }
+:is(#dkpubs,#dkpubs-map) .dp-tip q { color: var(--p-muted); quotes: "“" "”"; }
+:is(#dkpubs,#dkpubs-map) .dp-sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; flex: none; }
+:is(#dkpubs,#dkpubs-map) .dp-ask { background: var(--p-bg-alt); border: 1px solid var(--p-rule); border-radius: 14px; padding: 16px 16px 12px; height: 540px; overflow-y: auto; }
+:is(#dkpubs,#dkpubs-map) .dp-ask h3 { margin: 0 0 2px; font-size: 1.02rem; }
+:is(#dkpubs,#dkpubs-map) .dp-ask-note { margin: 0 0 10px; font-size: .8rem; color: var(--p-muted); }
+:is(#dkpubs,#dkpubs-map) .dp-ask-note.dp-small { font-size: .72rem; margin: 6px 0 8px; }
+:is(#dkpubs,#dkpubs-map) .dp-qs { display: flex; flex-wrap: wrap; gap: 5px; }
+:is(#dkpubs,#dkpubs-map) .dp-q {
   font: inherit; font-size: .76rem; text-align: left; line-height: 1.3; cursor: pointer; padding: 4px 10px; border-radius: 999px;
   border: 1px solid var(--p-rule); background: var(--p-card); color: var(--p-fg);
 }
-#dkpubs .dp-q:hover { border-color: var(--p-acc); color: var(--p-acc); }
-#dkpubs .dp-q[aria-pressed="true"] { border-color: var(--p-acc); background: var(--p-acc-soft); color: var(--p-acc); font-weight: 600; }
-#dkpubs .dp-askform { display: flex; gap: 6px; margin-top: 10px; }
-#dkpubs .dp-askform input { flex: 1; min-width: 0; font: inherit; font-size: .84rem; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--p-rule); background: var(--p-card); color: var(--p-fg); outline: none; }
-#dkpubs .dp-askform input:focus { border-color: var(--p-acc); }
-#dkpubs #dp-answers { margin-top: 2px; }
-#dkpubs .dp-ans-head { display: flex; justify-content: space-between; align-items: baseline; font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--p-muted); margin: 4px 0 4px; }
-#dkpubs .dp-ans { display: block; width: 100%; text-align: left; font: inherit; cursor: pointer; background: none; border: 0; border-top: 1px solid var(--p-rule); padding: 7px 2px; color: var(--p-fg); }
-#dkpubs .dp-ans:hover .dp-ans-t { color: var(--p-acc); text-decoration: underline; }
-#dkpubs .dp-ans-t { display: flex; gap: 6px; align-items: baseline; font-size: .82rem; font-weight: 650; line-height: 1.3; }
-#dkpubs .dp-ans-t .dp-sw { position: relative; top: 1px; }
-#dkpubs .dp-ans-m { display: block; font-size: .72rem; color: var(--p-muted); margin: 1px 0 0 16px; }
-#dkpubs .dp-legend { display: flex; flex-wrap: wrap; gap: 4px 6px; margin: 12px 0 4px; }
-#dkpubs .dp-leg {
+:is(#dkpubs,#dkpubs-map) .dp-q:hover { border-color: var(--p-acc); color: var(--p-acc); }
+:is(#dkpubs,#dkpubs-map) .dp-q[aria-pressed="true"] { border-color: var(--p-acc); background: var(--p-acc-soft); color: var(--p-acc); font-weight: 600; }
+:is(#dkpubs,#dkpubs-map) .dp-askform { display: flex; gap: 6px; margin-top: 10px; }
+:is(#dkpubs,#dkpubs-map) .dp-askform input { flex: 1; min-width: 0; font: inherit; font-size: .84rem; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--p-rule); background: var(--p-card); color: var(--p-fg); outline: none; }
+:is(#dkpubs,#dkpubs-map) .dp-askform input:focus { border-color: var(--p-acc); }
+:is(#dkpubs,#dkpubs-map) #dp-answers { margin-top: 2px; }
+:is(#dkpubs,#dkpubs-map) .dp-ans-head { display: flex; justify-content: space-between; align-items: baseline; font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--p-muted); margin: 4px 0 4px; }
+:is(#dkpubs,#dkpubs-map) .dp-ans { display: block; width: 100%; text-align: left; font: inherit; cursor: pointer; background: none; border: 0; border-top: 1px solid var(--p-rule); padding: 7px 2px; color: var(--p-fg); }
+:is(#dkpubs,#dkpubs-map) .dp-ans:hover .dp-ans-t { color: var(--p-acc); text-decoration: underline; }
+:is(#dkpubs,#dkpubs-map) .dp-ans-t { display: flex; gap: 6px; align-items: baseline; font-size: .82rem; font-weight: 650; line-height: 1.3; }
+:is(#dkpubs,#dkpubs-map) .dp-ans-t .dp-sw { position: relative; top: 1px; }
+:is(#dkpubs,#dkpubs-map) .dp-ans-m { display: block; font-size: .72rem; color: var(--p-muted); margin: 1px 0 0 16px; }
+:is(#dkpubs,#dkpubs-map) .dp-legend { display: flex; flex-wrap: wrap; gap: 4px 6px; margin: 12px 0 4px; }
+:is(#dkpubs,#dkpubs-map) .dp-leg {
   display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: .78rem; font-weight: 600; cursor: pointer;
   padding: 3px 10px 3px 8px; border-radius: 999px; border: 1px solid transparent; background: none; color: var(--p-fg);
 }
-#dkpubs .dp-leg:hover { border-color: var(--p-rule); }
-#dkpubs .dp-leg[aria-pressed="true"] { border-color: var(--p-acc); background: var(--p-acc-soft); }
-#dkpubs .dp-leg.dp-off { opacity: .4; }
-#dkpubs .dp-mapcap { font-size: .78rem; color: var(--p-muted); margin: 2px 0 0; max-width: 90ch; }
+:is(#dkpubs,#dkpubs-map) .dp-leg:hover { border-color: var(--p-rule); }
+:is(#dkpubs,#dkpubs-map) .dp-leg[aria-pressed="true"] { border-color: var(--p-acc); background: var(--p-acc-soft); }
+:is(#dkpubs,#dkpubs-map) .dp-leg.dp-off { opacity: .4; }
+:is(#dkpubs,#dkpubs-map) .dp-mapcap { font-size: .78rem; color: var(--p-muted); margin: 2px 0 0; max-width: 90ch; }
 @media (max-width: 900px) {
-  #dkpubs .dp-map-grid { grid-template-columns: 1fr; }
-  #dkpubs .dp-stage { height: min(420px, 100vw); }
-  #dkpubs .dp-ask { height: auto; }
-  #dkpubs .dp-search input, #dkpubs .dp-askform input { font-size: 16px; }   /* iOS zooms into inputs under 16px */
+  :is(#dkpubs,#dkpubs-map) .dp-map-grid { grid-template-columns: 1fr; }
+  :is(#dkpubs,#dkpubs-map) .dp-stage { height: min(420px, 100vw); }
+  :is(#dkpubs,#dkpubs-map) .dp-ask { height: auto; }
+  :is(#dkpubs,#dkpubs-map) .dp-search input, :is(#dkpubs,#dkpubs-map) .dp-askform input { font-size: 16px; }   /* iOS zooms into inputs under 16px */
 }
 @media (max-width: 720px) {
-  #dkpubs .dp-pub { grid-template-columns: 1fr; }
-  #dkpubs .dp-fig { display: none; }
-  #dkpubs .dp-row-label { flex-basis: 100%; }
+  :is(#dkpubs,#dkpubs-map) .dp-pub { grid-template-columns: 1fr; }
+  :is(#dkpubs,#dkpubs-map) .dp-fig { display: none; }
+  :is(#dkpubs,#dkpubs-map) .dp-row-label { flex-basis: 100%; }
 }
 </style>
 <section class="dp-map" id="dp-map">
@@ -527,11 +527,6 @@ footer a:hover { color: var(--acc); }
   <p class="dp-mapcap" id="dp-mapcap"></p>
 </section>
     </div>
-<script>(function () {
-  var el = document.getElementById("dkpubs"), done = false;
-  function go() { if (done) return; done = true; var s = document.createElement("script"); s.src = "publications-map.js"; s.async = true; document.body.appendChild(s); }
-  if ("IntersectionObserver" in window) { var io = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { io.disconnect(); go(); } }, { rootMargin: "600px" }); io.observe(el); } else go();
-})();</script>
 <!-- PUBMAP:END -->
 
     <div class="section-head subsection">
@@ -1140,606 +1135,62 @@ footer a:hover { color: var(--acc); }
     <div class="section-head">
       <span class="eyebrow">Complete record</span>
       <h2>All publications</h2>
-      <p>Journal, conference, and workshop publications with full author lists.</p>
     </div>
-    <div class="legacy">
-<p class="lead">
-<ul style="margin-top: 0in;" type="disc">
+<!-- PUBLIST:BEGIN - generated by tools/publications/build.py, edits here are overwritten -->
+    <div id="dkpubs">
+<p class="dp-lede" id="dp-lede"><b>95 publications</b> from 2002 to 2026: 50 conference papers, 15 journal articles, 27 workshop papers and 3 book chapters. 4 received awards. Each entry links to the paper and has its abstract and BibTeX.</p>
+<div class="dp-controls">
+  <div class="dp-search">
+    <input id="dp-q" type="search" placeholder="Search titles, authors, venues, abstracts…  e.g. “RDMA”, “Canini”, “NSDI 2022”" aria-label="Search publications" autocomplete="off">
+  </div>
+  <div class="dp-row"><span class="dp-row-label">Area</span><div class="dp-chips" data-group="area"></div></div>
+  <div class="dp-row"><span class="dp-row-label">Type</span><div class="dp-chips" data-group="type"></div></div>
+  <div class="dp-row"><span class="dp-row-label">Venue</span><div class="dp-chips" data-group="venue"></div></div>
+  <div class="dp-row"><span class="dp-row-label">Year</span><div class="dp-chips" data-group="year"></div></div>
+  <div class="dp-row"><span class="dp-row-label">Only</span><div class="dp-chips" data-group="flags"></div></div>
+</div>
 
-
-  
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="https://kth.diva-portal.org/smash/record.jsf?pid=diva2%3A2028592&amp;dswid=-9220">"Robust Generalization of Graph Neural Networks for Scheduling Backscatter Communications at Scale"</a>, Daniel F. Pérez-Ramírez, Nicolas Tsiftes, Carlos Pérez-Penichet, Dejan Kostic, Thiemo Voigt, and Magnus Boman, IEEE Transactions on Machine Learning in Communications and Networking (TMLCN), vol. 4, 2026.</span><br/>
-<br/>
-</li>
-  
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="https://link.springer.com/chapter/10.1007/978-3-031-87756-8_30">"Reducing the number of leads for ECG Imaging with Graph Neural Networks and meaningful latent space"</a>, Giacomo Verardo, Daniel F. Perez-Ramirez, Samuel Bruchfeld, Magnus Boman, Marco Chiesa, Sabine Koch, Gerald Q. Maguire Jr., and Dejan Kostic, In: Camara, O., et al. Statistical Atlases and Computational Models of the Heart. Workshop, CMRxRecon and MBAS Challenge Papers. STACOM 2024. Lecture Notes in Computer Science, vol 15448. Springer, Cham.</span><br/>
-<br/>
-</li>
-  
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="https://link.springer.com/book/10.1007/978-981-97-8702-9?page=1#toc">"FMM-Head: Enhancing Autoencoder-based ECG anomaly detection with prior knowledge"</a>, Giacomo Verardo, Magnus Boman, Samuel Bruchfeld,  Marco Chiesa, Sabine Koch, Gerald Q. Maguire Jr., and Dejan Kostic, In: Wallraven, C., Liu, C. L., & Ross, A. (eds) Pattern Recognition and Artificial Intelligence. ICPRAI 2024. Lecture Notes in Computer Science, vol 14892. 2025, Springer, Singapore.</span><br/>
-<br/>
-</li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/iotlb-peerj23.pdf">"Overcoming the IOTLB wall for multi-100-Gbps Linux-based networking"</a>, Alireza Farshin, Luigi Rizzo, Khaled Elmeleegy, and Dejan Kostic, PeerJ Computer Science, 2023,<br/>&nbsp;</span><br/></li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/cfd-lnai23.pdf">"Fast Server Learning Rate Tuning for Coded Federated Dropout"</a>, Giacomo Verardo, Daniel Barreira, Marco Chiesa, Dejan Kostic and Gerald Quentin Maguire Jr., In: Goebel, R., Yu, H., Faltings, B., Fan, L. & Xiong, Z. (Eds.). Trustworthy Federated Learning. Lecture Notes in Artificial Intelligence, vol. 13448, pp. 85-100. Springer, Cham, 2023<br/>&nbsp;</span><br/></li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/cheetah-ton21.pdf">"Cheetah: A High-Speed Programmable Load-Balancer Framework with Guaranteed Per-Connection-Consistency"</a>, Tom Barbette, Erfan Wu, Dejan Kostic, Gerald Q. Maguire Jr., Panagiotis Papadimitratos, and Marco Chiesa, IEEE/ACM Transactions on Networking, February 2022.<br/>&nbsp;</span><br/></li>
-
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/metron-tocs21.pdf">"Metron: High Performance NFV Service Chaining Even in the Presence of Blackboxes"</a>, Georgios Katsikas, Tom Barbette, Dejan Kostic, Gerald Q. Maguire Jr., and Rebecca Steinert, ACM Transactions on Computer Systems<i style="">(TOCS)</i>, July 2021<i style="">.</i>.<br/>&nbsp;</span><br/></li>
-
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/portranger-ccr20.pdf">"Path Persistence in the Cloud: A Study of the Effects of Inter-Region Traffic Engineering in a Large Cloud Providers Network"</a>, Waleed Reda, Kirill Bogdanov, Alexandros Milolidakis, Hamid Ghasemirahni, Marco Chiesa, Gerald Q. Maguire Jr., and Dejan Kostic, <i style="">SIGCOMM Computer Communication Review (SIGCOMM CCR)</i>, April 2020<i style="">.</i>.<br/>&nbsp;</span><br/></li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="https://doi.org/10.1109/ACCESS.2020.2984500">"Fast Deployment of Reliable Distributed Control Planes with Performance Guarantees"</a>, Shaoteng Liu, Rebecca Steinert, Natalia Vesselinova, and Dejan Kostic, <i style="">IEEE Access</i>. March 2020<br/>&nbsp;</span><br/></li>
-
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="https://ieeexplore.ieee.org/document/8356736/">"Software-Defined 'Hardware' Infrastructures: A Survey on Enabling Technologies and Open Research Directions"</a>, Amir Roozbeh, Joao Soares, Gerald Q. Maguire Jr., Fetahi Wuhib, Chakri Padala, Mozhgan Mahloo, Daniel Turull, Vinay Yadhav, and Dejan Kostic, <i style="">IEEE Communications Surveys & Tutorials</i>, May 2018<i style="">.</i>.<br/>&nbsp;</span><br/></li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/switches-elsevier18-author-copy.pdf">"Methodology, Measurement and Analysis of Flow Table Update Characteristics in Hardware OpenFlow Switches"</a>, Maciej Kuzniar, Peter Peresini, Dejan Kostic, and Marco Canini, <i style="">Computer Networks: The International Journal of
-Computer and Telecommunications Networking</i>, <i style="">Elsevier,</i>&nbsp;2018<i style="">.</i>.<br/>&nbsp;</span><br/></li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/monocle-ton18-author-copy.pdf">"Dynamic, Fine-Grained Data Plane Monitoring with Monocle"</a>, Peter Peresini, Maciej Kuzniar, and Dejan Kostic, IEEE/ACM Transactions on Networking, 2018.<br/>&nbsp;</span><br/></li>
-
-<li class="MsoNormal" style="text-align: justify;">
-<p><span style="font-size: 11pt;">"<a href="https://authors.elsevier.com/tracking/article/details.do?aid=9909&amp;jid=JSS&amp;surname=Katsikas">Profiling
-and Accelerating Commodity NFV Service Chains with SCC</a>",
-Georgios Katsikas,
-Gerald Q. Maguire Jr., and Dejan
-Kostic, <i style="">The Journal of Systems &amp;
-Software, </i>2017.</span></p>
-</li>
-
-<li class="MsoNormal" style="text-align: justify;">
-<p><span style="font-size: 11pt;">"<a href="http://kth.diva-portal.org/smash/get/diva2:1046357/FULLTEXT01.pdf">SNF:
-Synthesizing high performance NFV service chains</a>",
-Georgios Katsikas,
-Marcel Enguehard, Maciej Kuzniar, Gerald Q. Maguire Jr., and Dejan
-Kostic, <i style="">PeerJ Computer Science,</i>
-2016.</span></p>
-</li>
-<li class="MsoNormal" style="text-align: justify;">
-<p><span style="font-size: 11pt;">"<a href="http://kth.diva-portal.org/smash/record.jsf?pid=diva2%3A867620&amp;dswid=-6124">Systematically Testing OpenFlow Controller
-Applications</a>", Peter Peresini, Maciej Kuzniar,
-Marco Canini, Daniele Venzano, Dejan Kostic, and Jennifer Rexford, <i style="">Computer Networks: The International Journal of
-Computer and Telecommunications Networking</i>, <i style="">Elsevier,</i>&nbsp;2015<i style="">.</i></span></p>
-</li>
-</ul>
-<ul style="margin-top: 0in;" type="disc">
-<li class="MsoNormal" style="text-align: justify;">
-<p><span style="font-size: 11pt;">"<a href="documents/publications/crystalball-tocs10.pdf">Predicting
-and Preventing Inconsistencies in Deployed Distributed Systems</a>",
-Maysam Yabandeh, Nikola Knezevic, Dejan Kostic, and
-Viktor Kuncak, <i>ACM Transactions on Computer
-Systems (TOCS),</i> Volume 28,&nbsp; Issue
-1&nbsp; (March 2010). Pages: 2-49.</span></p>
-</li>
-<li class="MsoNormal" style="text-align: justify;">
-<p><span style="font-size: 11pt;">"<a href="documents/publications/mx-roads09.pdf">Towards a
-Cost-Effective Networking Testbed</a>", Nikola
-Knezevic, Simon Schubert, and Dejan Kostic,<i> SIGOPS Operating
-Systems Review,</i> Volume 43, Issue 4 (January 2010), Pages:
-66-71.</span></p>
-</li>
-<li class="MsoNormal" style="text-align: justify;">
-<p><span style="font-size: 11pt;">"<a href="documents/publications/bullet-tocs08.pdf">High-Bandwidth
-Data Dissemination for Large-Scale Distributed Systems</a>",
-Dejan Kostic, Alex C. Snoeren, Amin Vahdat, Ryan Braud, Charles
-Killian, James W. Anderson, Jeannie Albrecht, Adolfo Rodriguez, and
-Erik Vandekieft, <i>ACM Transactions on Computer
-Systems (TOCS), </i>Volume 26 ,&nbsp;
-Issue 1&nbsp; (February 2008), Pages: 3-61.</span></p>
-</li>
-<br/>
-</ul>
-
-<h2>Conference and Workshop
-Publications<br/>
-<br/>
-</h2>
-<ul style="margin-top: 0in;" type="disc">
-
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="https://openreview.net/forum?id=pDEW0n2YVV">"Identifying What the Solver Needs: LLMs and the Missing Proof Hints in SMT Verification"</a>, <span style="font-size: 11pt;">Knut Salomonsson, Changjie Wang, Hamed Nemati, Dejan Kostic, and Marco Chiesa, NeurIPS Workshop on AI for Verifiable Coding (VeriCodeGen), December 2026.</span><br/>
-<br/>
-</span></li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="https://arxiv.org/abs/2609.12923">"Dissecting GPU Utilization for LLM Inference on Nvidia Hopper"</a>, <span style="font-size: 11pt;">Mohammad Siavashi, Gerald Q. Maguire Jr., Dejan Kostic, and Marco Chiesa, Proceedings of the IEEE International Symposium on Workload Characterization (IISWC), September 2026.</span><br/>
-<br/>
-</span></li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/queuemem-nsdi26.pdf">"Queue-Mem: Energy-Efficient Hardware Storage for Advanced Network Function Acceleration"</a>, <span style="font-size: 11pt;">Mariano Scazzariello, Tommaso Caiazzi, Hamid Ghasemirahni, Dejan Kostic, and Marco Chiesa, Proceedings of the 23rd USENIX Symposium on Networked Systems Design and Implementation (NSDI), May 2026.</span><br/>
-<br/>
-</span></li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="https://openreview.net/forum?id=F7rUng23nw">"KVComm: Enabling Efficient LLM Communication through Selective KV Sharing"</a>, <span style="font-size: 11pt;">Xiangyu Shi, Marco Chiesa, Gerald Q. Maguire Jr., and Dejan Kostic, Proceedings of the Fourteenth International Conference on Learning Representation (ICLR), April 2026.</span><br/>
-<br/>
-</span></li>
-
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/taco-dafny26.pdf">"Toward Automated, Contamination-free Dafny Benchmark Generation"</a>, Changjie Wang, Mariano Scazzariello,Dejan Kostic, and Marco Chiesa, Dafny Workshop at POPL, January 2026. <br/>
-</span></li>
-<br/>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/HarmonAIze-apsys25.pdf">"Cloud abstractions for AI workloads"</a><span style="font-size: 11pt;">, Marco Canini, Theophilus A. Benson, Ricardo Bianchini, Íñigo Goiri, Dejan Kostić, Peter Pietzuch, and Simon Peter, Proceedings of the 16th ACM SIGOPS Asia-Pacific Workshop on Systems (ApSys), October 2025.</span><br/>
-<br/>
-</span></li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="https://arxiv.org/abs/2501.05248">"Deriving Coding-Specific Sub-Models from LLMs using Resource-Efficient Pruning"</a>, Laura Puccioni, Alireza Farshin, Mariano Scazzariello, Changjie Wang, Marco Chiesa, and Dejan Kostic, Proceedings of the Second International Workshop on Large Language Models for Code (LLM4Code), May 2025.</span><br/>
-<br/>
-</li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="https://arxiv.org/abs/2501.05258">"Automating the Detection of Code Vulnerabilities by Analyzing GitHub Issues"</a>, Daniele Cipollone, Changjie Wang, Mariano Scazzariello, Simone Ferlin, Maliheh Izadi, Dejan Kostic, and Marco Chiesa, Proceedings of the Second International Workshop on Large Language Models for Code (LLM4Code), May 2025.</span><br/>
-<br/>
-</li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/qllm-euromlsys25.pdf">"Priority-Aware Preemptive Scheduling for Mixed-Priority Workloads in MoE Inference"</a>, Mohammad Siavashi, Faezeh Keshmiri Dindarloo, Dejan Kostic, and Marco Chiesa, Proceedings of the 5th Workshop on Machine Learning and Systems (EuroMLSys), March 2025.</span><br/>
-<br/>
-</li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/fajita-conext24.pdf">"FAJITA: Stateful Packet Processing at 100 Million pps"</a>, Hamid Ghasemirahni, Alireza Farshin, Mariano Scazzariello, Gerald Q. Maguire Jr., Dejan Kostic, and Marco Chiesa, Proceedings of the 20th International Conference on emerging Networking EXperiments and Technologies (ACM CoNEXT), December 2024.</span><br/>
-<br/>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/netconfeval-conext24.pdf">"NetConfEval: Can LLMs Facilitate Network Configuration"</a>, Changjie Wang, Mariano Scazzariello, Alireza Farshin, Simone Ferlin, Dejan Kostic, and Marco Chiesa, Proceedings of the 20th International Conference on emerging Networking EXperiments and Technologies (ACM CoNEXT), December 2024. <b>IRTF Applied Networking Research Prize (ANRP) award!</b></span><br/>
-<br/>
-</li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/ecgi-miccai-stacom24.pdf">"Reducing the number of leads for ECG Imaging with Graph Neural Networks and meaningful latent space"</a>, Giacomo Verardo, Daniel F. Perez-Ramirez, Samuel Bruchfeld, Magnus Boman, Marco Chiesa, Sabine Koch, Gerald Q. Maguire Jr., and Dejan Kostic, Proceedings of the 15th Statistical Atlases and Computational Modeling of the Heart (STACOM), October 2024.</span><br/>
-<br/>
-</li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/fmmhead-icprai24.pdf">"FMM-Head: Enhancing Autoencoder-based ECG anomaly detection with prior knowledge"</a>, Giacomo Verardo, Magnus Boman, Samuel Bruchfeld,  Marco Chiesa, Sabine Koch, Gerald Q. Maguire Jr., and Dejan Kostic, Proceedings of the 4th International Conference on Pattern Recognition and Artificial Intelligence (ICPRAI), July 2024.</span><br/>
-<br/>
-</li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/gpucentric-edgesys24.pdf">"Toward GPU-centric Networking on Commodity Hardware"</a>, Massimo Girondi, Mariano Scazzariello, Gerald Q. Maguire Jr., and Dejan Kostic, Proceedings of the 7th International Workshop on Edge Systems, Analytics and Networking (ACM EdgeSys 2024), April 2024.</span><br/>
-<br/>
-</li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/flowmage-euromlsys24.pdf">"Deploying Stateful Network Functions Efficiently using Large Language Models"</a>, Hamid Ghasemirahni, Alireza Farshin, Mariano Scazzariello, Marco Chiesa, and Dejan Kostic, Proceedings of the 4th Workshop on Machine Learning and Systems (EuroMLSys 2024), April 2024.</span><br/>
-<br/>
-</li>
-
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/deepgantt-ipsn23.pdf">"DeepGANTT: A Scalable Deep Learning Scheduler for Backscatter Networks"</a>,  Daniel F. Perez-Ramirez, Carlos Perez-Penichet, Nicolas Tsiftes, Thiemo Voigt, Dejan Kostic, Magnus Boman, Proceedings of the 22nd ACM/IEEE International Conference on Information Processing in Sensor Networks (IPSN), 2023.</span><br/>
-<br/>
-</li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/ribosome-nsdi23.pdf">"A High-Speed Stateful Packet Processing Approach for Tbps Programmable Switches"</a>, <span style="font-size: 11pt;">Mariano Scazzariello, Tommaso Caiazzi, Hamid Ghasemirahni, Tom Barbette, Dejan Kostic, and Marco Chiesa, Proceedings of the 20th USENIX Symposium on Networked Systems Design and Implementation (NSDI), April 2023.</span><br/>
-<br/>
-</span></li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">
-<a href="https://arxiv.org/abs/2201.11036">"Fast Server Learning Rate Tuning for Coded Federated Dropout</a>", Giacomo Verardo, Daniel Barreira, Marco Chiesa, Dejan Kostic and Gerald Quentin Maguire Jr., International Workshop on Trustworthy Federated Learning in Conjunction with IJCAI 2022 (FL-IJCAI 2022), June 2022.</span></li>
-<br>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/ordermatters-nsdi22.pdf">"Packet Order Matters! Improving Application Performance by Deliberately Delaying Packets"</a>,<span style="font-size: 11pt;">Hamid Ghasemirahni, Tom Barbette, Georgios P. Katsikas, Alireza Farshin, Amir Roozbeh, Massimo Girondi, Marco Chiesa, Gerald Q. Maguire Jr., and Dejan Kostic, Proceedings of the 19th USENIX Symposium on Networked Systems Design and Implementation (NSDI), April 2022. <b>Community Award!</b></span><br/>
-<br/>
-</span></li>
-
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><span style="font-size: 11pt;"><a href="documents/publications/redn-nsdi22.pdf">"RDMA is Turing complete, we just did not know it yet!"</a>,<span style="font-size: 11pt;">Waleed Reda, Marco Canini, Dejan Kostic, and Simon Peter, Proceedings of the 19th USENIX Symposium on Networked Systems Design and Implementation (NSDI), April 2022.</span><br/>
-<br/>
-</span></span></li>
-
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><span style="font-size: 11pt;"><a href="documents/publications/linefs-sosp21.pdf">"LineFS: Efficient SmartNIC Offload of a Distributed File System with Pipeline Parallelism"</a>,<span style="font-size: 11pt;">Jongyul Kim, Insu Jang, Waleed Reda, Marco Canini, Dejan Kostic, Youngjin Kwon, Simon Peter, and Emmett Witchel, Proceedings of the 28th ACM Symposium on Operating Systems Principles (SOSP), October 2021.  <b>Best Paper Award!</b></span><br/>
-<br/>
-</span></span></li>
-
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><span style="font-size: 11pt;"><a href="documents/publications/packetmill-asplos21.pdf">"PacketMill: Toward per-core 100-Gbps Networking"</a>,<span style="font-size: 11pt;"> Alireza Farshin, Tom Barbette, Amir Roozbeh, Gerald Q. Maguire Jr., and Dejan Kostic, <i>Proceedings of the 26th International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)</i>, April 2021.</span><br/>
-<br/>
-</span></span></li>
-
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><span style="font-size: 11pt;"><a href="documents/publications/nicbench-pam21.pdf">"What you need to know about (Smart) Network Interface Cards"</a>,<span style="font-size: 11pt;">, Georgios P. Katsikas, Tom Barbette, Marco Chiesa, Dejan Kostic, and Gerald Q. Maguire Jr.,<i>Proceedings of The Passive and Active Measurement Conference (PAM) </i>, April 2021.</span><br/>
-<br/>
-</span></span></li>
-
-
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><span style="font-size: 11pt;"><a href="documents/publications/assise-osdi20.pdf">"Assise: Performance and Availability via Client-local NVM in a Distributed File System"</a>,<span style="font-size: 11pt;">Thomas E Anderson, Marco Canini, Jongyul Kim, Dejan Kostic, Youngjin Kwon, Simon Peter, Waleed Reda, Henry N Schuh, and Emmett Witchel, <i>Proceedings of the 14th USENIX Symposium on Operating Systems Design and Implementation (OSDI)</i>, November 2020.</span><br/>
-<br/>
-</span></span></li>
-
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><span style="font-size: 11pt;"><a href="documents/publications/ddio-atc20.pdf">"Reexamining Direct Cache Access to Optimize I/O Intensive Applications for Multi-hundred-gigabit Networks"</a>,<span style="font-size: 11pt;"> Alireza Farshin, Amir Roozbeh, Gerald Q. Maguire Jr., and Dejan Kostic, <i>Proceedings of the USENIX Annual Technical Conference (USENIX ATC)</i>, July 2020.</span><br/>
-<br/>
-</span></span></li>
-
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><span style="font-size: 11pt;"><a href="documents/publications/cheetah-nsdi20.pdf">"A High-Speed Load-Balancer Design with Guaranteed Per-Connection-Consistency"</a>,<span style="font-size: 11pt;"> Tom Barbette, Chen Tang, Haoran Yao, Dejan Kostic, Gerald Q. Maguire Jr., Panagiotis Papadimitratos, and Marco Chiesa,<i>  Proceedings of the 17th USENIX Symposium on Networked Systems Design and Implementation (NSDI)</i>, Feburary 2020.</span><br/>
-<br/>
-</span></span></li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><span style="font-size: 11pt;"><a href="documents/publications/rsspp-conext19.pdf">"RSS++: load and state-aware receive side scaling"</a>,<span style="font-size: 11pt;"> Tom Barbette, Georgios Katsikas, Gerald Q. Maguire Jr., and Dejan Kostic,<i>  Proceedings of the 15th International Conference on emerging Networking EXperiments and Technologies (ACM CoNEXT)</i>,  December 2019.</span><br/>
-<br/>
-</span></span></li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><span style="font-size: 11pt;"><a href="documents/publications/slice-aware-eurosys19.pdf">"Make the Most out of Last Level Cache in Intel Processors"</a>,<span style="font-size: 11pt;"> Alireza Farshin, Amir Roozbeh, Gerald Q. Maguire Jr., and Dejan Kostic, <i>Proceedings of the Fourteenth European Conference on Computer Systems (EuroSys)</i>, March 2019.</span><br/>
-<br/>
-</span></span></li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><span style="font-size: 11pt;"><a href="documents/publications/kurma-socc18.pdf">"Fast and Accurate Load Balancing for Geo-Distributed Storage Systems"</a>, Kirill Bogdanov, Waleed Reda, Gerald Q. Maguire Jr., Dejan Kostic, and Marco Canini, <i>Proceedings of the ACM Symposium on Cloud Computing 2018 (ACM SoCC)</i>, October 2018.</span><br/>
-<br/>
-</span></li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><span style="font-size: 11pt;"><a href="documents/publications/metron-nsdi18.pdf">"Metron: NFV Service Chains at the True Speed of the Underlying Hardware"</a>, <span style="font-size: 11pt;">Georgios Katsikas, Tom Barbette, Dejan Kostic, Rebecca Steinert, and Gerald Q. Maguire Jr., <i>Proceedings of the 15th USENIX Symposium on Networked Systems Design and Implementation (NSDI)</i>, April 2018.</span><br/>
-<br/>
-</span></span></li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><span style="font-size: 11pt;">"</span><span style="font-size: 11pt;"><a href="documents/publications/rein-eurosys17.pdf">Rein: Taming Tail Latency in Key-Value Stores via Multiget Scheduling</a>",<span style="font-size: 11pt;"> Waleed Reda, Marco Canini, Lalith Suresh, Dejan Kostic, and Sean Braithwaite, <i>Proceedings of the Twelfth European Conference on Computer Systems (EuroSys)</i>, April 2017.&nbsp;</span><br/> <br/>
-</span></span></li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/monocle-conext15.pdf">"Monocle: Dynamic, Fine-Grained Data Plane Monitoring</a></span>",<span style="font-size: 11pt;"> Peter Peresini, Maciej Kuzniar, and Dejan Kostic, <i>Proceedings of the 11th International Conference on emerging Networking EXperiments and Technologies (ACM CoNEXT)</i>, December 2015.<br/>&nbsp;</span><br/></li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/geoperf-socc15.pdf">The Nearest Replica Can Be Farther Than You Think</a></span>",<span style="font-size: 11pt;"> Kirill Bogdanov, Miguel Peon-Quiros, Gerald Q. Maguire Jr., and Dejan Kostic, <i>Proceedings of the ACM Symposium on Cloud Computing 2015 (ACM SoCC)</i>, August 2015.<br/>  <br/>
-</span></li>
-
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/switches-pam15.pdf">"What You Need to Know
-About SDN Flow Tables</a></span>",
-<span style="font-size: 11pt;">
-Maciej Kuzniar, Peter Peresini, and Dejan Kostic, <i>Proceedings of the
-Passive and Active Measurement Conference (PAM)</i>,
-March 2015.<br/>
-<br/>
-</span></li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"</span><a href="documents/publications/rum-conext14.pdf"><span style="font-size: 11pt;">Providing
-Reliable FIB Update Acknowledgments in SDN</span></a><span style="font-size: 11pt;">"</span><span style="font-size: 11pt;">,</span><span style="font-size: 11pt;"><span class="more">
-<span style="font-size: 11pt;">
-Maciej Kuzniar, Peter
-Peresini, and Dejan Kostic, <i>Proceedings of the 10th International
-Conference on
-emerging Networking EXperiments and Technologies (ACM CoNEXT)</i>,
-December
-2014.<br/>
-<br/>
-</span></span></span></li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/espres-hotsdn14.pdf">ESPRES: Transparent SDN Update
-Scheduling</a></span>", Peter Peresini, Maciej Kuzniar,
-Marco Canini, and Dejan Kostic, <span style="font-style: italic;">Proceedings
-of the Workshop on Hot Topics in Software Defined Networking (HotSDN)</span>,
-August 2014.<br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;"><a href="documents/publications/espres-ons14.pdf"><span style="font-size: 11pt;">"</span></a><span style="font-size: 11pt;"><a href="documents/publications/espres-ons14.pdf">ESPRES:
-Easy Scheduling and Prioritization for SDN</a></span><a href="documents/publications/espres-ons14.pdf"><span style="font-size: 11pt;">"</span><span style="font-size: 11pt;">,</span></a><span style="font-size: 11pt;"> Peter
-Peresini, Maciej Kuzniar, Marco Canini, and Dejan Kostic, <span style="font-style: italic;">Open Networking Summit (ONS</span>) Research Track
-2014</span>, March 2014.<br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/api-ewsdn13.pdf">OpenFlow
-Needs You! A Call for a Discussion
-About a Cleaner OpenFlow API</a>",<span style="font-size: 11pt;"> Peter Peresini,
-Maciej
-Kuzniar, and Dejan Kostic, <span style="font-style: italic;">Proceedings
-of the 2nd European Workshop on
-Software Defined Networks (EWSDN)</span>,
-October 2013.<br/>
-<br/>
-</span></span></li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/netide-ewsdn13.pdf">NetIDE: First steps towards an integrated
-development environment for portable network apps</a>",<span style="font-size: 11pt;">
-Federico
-M. Facca, Elio Salvadori, Holger Karl, Diego R. Lopez, Pedro Andres
-Aranda Gutierrez,
-Dejan Kostic, and Roberto Riggio, <i>Proceedings
-of the 2nd European
-Workshop on Software Defined Networks (</i></span>EWSDN)</span>,
-October 2013.<br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/compute-wripe13.pdf">Is the Network Capable of Computation?</a>",<span style="font-size: 11pt;">
-Peter Peresini and Dejan Kostic, Proceedings
-of the 3rd International Workshop on Rigorous Protocol Engineering (WRiPE), October 2013.<br/>
-<br/>
-</span></span></li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/ofcpp-hotsdn13.pdf">OF.CPP: Consistent
-Packet Processing for OpenFlow</a></span>",<span style="font-size: 11pt;">
-Peter Peresini, Maciej Kuzniar, Nedeljko Vasic, Marco Canini, and Dejan
-Kostic, <i style="">Proceedings of the Workshop on Hot
-Topics in Software Defined Networking (HotSDN)</i>,
-August 2013.<br/>
-<br/>
-</span></li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"Automatic
-Failure Recovery for Software-Defined Networks</span>", <span style="font-size: 11pt;">Maciej
-Kuzniar, Peter
-Peresini, Nedeljko Vasic, Marco Canini, and Dejan Kostic, <i style="">Proceedings of the Workshop on Hot Topics in
-Software Defined
-Networking (HotSDN)</i>,
-August 2013.
-(short paper).<br/>
-<br/>
-</span></li>
-<li class="MsoNormal" style="text-align: justify;"><a name="OLE_LINK5"></a><a href="documents/publications/deepdive-usenix13.pdf"><span style="font-size: 11pt;">"DeepDive: Transparently Identifying
-and Managing Performance Interference in Virtualized Environments"</span></a><span style="font-size: 11pt;">,&nbsp;</span><span style="font-size: 11pt">Dejan Novakovic,
-Nedeljko
-Vasic,&nbsp;Stanko&nbsp;Novakovic,</span><span style="font-size: 11pt;">
-Dejan Kostic, and Ricardo Bianchini, Proceedings of The 2013 USENIX
-Annual Technical Conference</span>, June 2013.<a name="OLE_LINK5"></a><br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;"><a name="OLE_LINK5"><span style="font-size: 11pt;">"</span></a><a href="documents/publications/soft-conext12.pdf"><span style="font-size: 11pt;">A SOFT Way for OpenFlow Switch
-Interoperability Testing</span></a>",<span style="font-size: 11pt;">Maciej Kuzniar, Peter
-Peresini, Marco Canini, Daniele Venzano, and Dejan Kostic, Proceedings
-of the 8th International Conference on emerging Networking EXperiments
-and Technologies ACM CoNEXT),
-December
-2012.</span><br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;"><a href="documents/publications/eprof-greencom12.pdf"><span style="font-size: 11pt;">
-"Profiling
-Software for Energy Consumption</span></a>"<span style="font-size: 11pt;">,<span style="font-size: 11pt;">
-Simon Schubert,
-Dejan Kostic, Willy Zwaenepoel, and Kang Shin, <i>Proceedings of the IEEE
-International Conference on Green Computing and Communications </i>(</span>GreenCom)
-November 2012.</span><br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;"><a href="documents/publications/often-ewsdn12.pdf"><span style="font-size: 11pt;">
-"OFTEN
-Testing OpenFlow Networks</span></a>",<span style="font-size: 11pt;">
-Maciej Kuzniar, Marco
-Canini, and
-Dejan Kostic, <i>Proceedings
-of the 1st European Workshop on
-Software Defined Networks (EWSDN)</i>, October
-2012.</span><br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"</span><a href="documents/publications/nice-nsdi12.pdf"><span style="font-size: 11pt;">A NICE Way to Test OpenFlow
-Applications</span></a><span style="font-size: 11pt;">", Marco Canini, Daniele Venzano,
-Peter Peresini, Dejan Kostic, and Jennifer Rexford, <i>Proceedings
-of the 9th USENIX Symposium on Networked Systems Design and
-Implementation (NSDI)</i>, April 2012.</span><br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"</span><a href="documents/publications/dejavu-asplos12.pdf"><span style="font-size: 11pt;">DejaVu: Accelerating Resource
-Allocation in Virtualized Environments</span></a><span style="font-size: 11pt;">", Nedeljko Vasic, Dejan Novakovic,
-Svetozar Miucin, Dejan Kostic, and Ricardo Bianchini, <i>Proceedings
-of the</i> <i>Seventeenth International Conference on.
-Architectural Support for Programming Languages and Operating Systems (ASPLOS)</i>,
-March 2012.<br/>
-<br/>
-</span></li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"</span><a href="documents/publications/response-conext11.pdf"><span style="font-size: 11pt;">Identifying and Using
-Energy-Critical Paths</span></a><span style="font-size: 11pt;">", <span style="font-size: 11pt;">Nedeljko Vasic, Dejan Novakovic,
-Satyam Shekhar, Prateek Bhurat, Marco Canini, and Dejan Kostic, <i>Proceedings
-of the 7th International Conference on emerging Networking EXperiments
-and Technologies (ACM CoNEXT)</i>, December
-2011.</span><br/>
-<br/>
-</span></li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"</span><a href="documents/publications/avenger-srds11.pdf"><span style="font-size: 11pt;">Finding Almost-Invariants in
-Distributed Systems</span></a><span style="font-size: 11pt;">", <span style="font-size: 11pt;">Maysam
-Yabandeh, Abhishek Anand, Marco Canini, Dejan Kostic,&nbsp;<i>
-Proceedings of the 30th IEEE Symposium on Reliable Distributed Systems (SRDS)</i>,
-October 2011, (short paper).<br/>
-<br/>
-</span></span></li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/nice-wripe11.pdf">Automating
-the Testing of
-OpenFlow Applications</a>", <span style="font-size: 11pt;">Marco Canini, Dejan Kostic,
-Jennifer
-Rexford, and Daniele Venzano, <i>Proceedings of the 1st
-International Workshop on Rigorous Protocol Engineering (WRiPE)</i>,
-October 2011.</span><br/>
-<br/>
-</span></li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"</span><a href="documents/publications/sahara-icsm11.pdf"><span style="font-size: 11pt;">Sahara: Guiding the Debugging of
-Failed Software Upgrades</span></a><span style="font-size: 11pt;">", <span style="font-size: 11pt;">Rekha Bachwani, Olivier Crameri,
-Ricardo Bianchini, Dejan Kostic, and Willy Zwaenepoel, <i>Proceedings
-of the 27<sup>th</sup> IEEE International Conference on
-Software Maintenance (ICSM)</i>,&nbsp;
-September 2011.</span><br/>
-<br/>
-</span></li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/bh2-sigcomm11.pdf">"Insomnia in
-the Access (or How to Curb Access Network Related Energy Consumption)"</a>,<span style="font-size: 11pt;">
-Eduard Goma, Marco Canini, Alberto Lopez, Nikolaos Laoutaris, Dejan
-Kostic, Pablo Rodriguez, Rade Stanojevic, and Pablo Yague, <i>Proceedings
-of the ACM SIGCOMM 2011 Conference on Applications,
-Technologies, Architectures, and Protocols for Computer Communications</i>,
-August 2011.<br/>
-<br/>
-</span></span></li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/dice-usenix11.pdf">Toward
-Online Testing of Federated and Heterogeneous Distributed Systems</a>",
-&nbsp;Marco Canini, Vojin Jovanovic,
-Daniele
-Venzano, Boris Spasojevic, Olivier Crameri, and Dejan Kostic, <i>Proceedings
-of the 2011 USENIX Annual Technical Conference</i>,
-June 2011, (short paper).</span><br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/dice-ladis10.pdf">Fault
-Prediction in
-Distributed Systems Gone Wild</a>", <span style="font-size: 11pt;">Marco
-Canini, Dejan Novakovic, Vojin Jovanovic, and Dejan Kostic, <i>Proceedings
-of the 4th ACM SIGOPS/SIGACT Workshop on Large Scale Distributed
-Systems and Middleware (LADIS), </i>July 2010.</span><br/>
-<br/>
-</span></li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/eate-eenergy10.pdf">Energy-Aware
-Traffic Engineering</a>", <span style="font-size: 11pt;">Nedeljko
-Vasic and Dejan Kostic, <i>Proceedings of The 1st International Conf. on
-Energy-Efficient Computing and Networking (E-ENERGY),
-</i>April 2010.</span><br/>
-<br/>
-</span></li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/gatekeeper-comsnets10.pdf">Bandwidth
-Adaptation in Streaming Overlays</a>", <span style="font-size: 11pt;">Simon
-Schubert, Frank Uyeda, Nedeljko Vasic, Naveen Cherukuri, and Dejan
-Kostic, <i>Proceedings of The Second International Conference on
-COMmunication Systems and NETworkS (COMSNETS),</i>
-January 2010.</span><br/>
-<br/>
-</span></li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"Towards
-a
-Cost-Effective
-Networking Testbed". <span style="font-size: 11pt;">Nikola Knezevic, Simon Schubert, and
-Dejan Kostic,<i> Proceedings of the 4th Workshop on Real Overlays
-and Distributed Systems (ROADS),</i> October
-2009.</span><br/>
-<br/>
-</span></li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"Making
-Cluster
-Applications Energy-Aware",<span style="font-size: 11pt;"> Nedeljko
-Vasic, Martin Barisits, Vincent Salzgeber, and Dejan Kostic,&nbsp;<i>Proceedings
-of the First Workshop on Automated Control for Datacenters and Clouds (ACDC)</i>,
-June 2009.</span><br/>
-<br/>
-</span></li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"Simplifying
-Distributed
-System Development", <span style="font-size: 11pt;">Maysam Yabandeh,
-Nedeljko Vasic, Dejan Kostic, and Viktor Kuncak, <i>Proceedings
-of the 12th Workshop on Hot Topics in Operating Systems (HotOS
-XII)</i>, May 2009.</span><br/>
-<br/>
-</span></li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;"><a href="documents/publications/crystalball-nsdi09.pdf">"CrystalBall:
-Predicting and Preventing Inconsistencies in Deployed Distributed
-Systems"</a>, <span style="font-size: 11pt;">Maysam Yabandeh,
-Nikola Knezevic, Dejan Kostic, and Viktor Kuncak, <i>Proceedings
-of the 6th USENIX Symposium on Networked Systems Design and
-Implementation (NSDI)</i>, April 2009.</span><br/>
-<br/>
-</span></li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/uno-comsnets09.pdf">One Bit Is
-Enough: a Framework for Deploying Explicit Feedback Congestion Control
-Protocols</a>",<span style="font-size: 11pt;"> Nedeljko Vasic,
-Srinidhi Kuntimaddi, Dejan Kostic, <i>Proceedings of The First
-International Conference on COMmunication Systems and NETworkS (COMSNETS),</i>
-January 2009. <b>Best Student Paper Award</b>.</span><br/>
-<br/>
-</span></li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"Opis:
-Reliable
-Distributed Systems in OCaml", Pierre-Evariste Dagand, Dejan
-Kostic, and Viktor Kuncak, <i>Proceedings of TLDI</i>,
-January 2009.</span><br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;">"<a href="documents/publications/ccdht-comsnets09.pdf"><span style="font-size: 11pt;">
-Handling
-Very Large Numbers of Messages in Distributed Hash Tables</span></a>",<span style="font-size: 11pt;">
-Fabius Klemm, Jean-Yves Le Boudec, Dejan Kostic, and Karl Aberer, </span><span style="font-size: 11pt;">
-Proceedings
-of The First International Conference on COMmunication Systems and
-NETworkS (COMSNETS),</span><span style="font-size: 11pt;">January
-2009.</span><br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/mirage-sosp07.pdf">Staged
-Deployment in Mirage, an Integrated Software Upgrade Testing and
-Distribution System</a>", Olivier Crameri, Nikola
-Knezevic, Dejan Kostic,&nbsp; Ricardo Bianchini, Willy Zwaenepoel, <i>Proceedings
-of the 21st ACM Symposium on Operating Systems Principles (SOSP),</i>
-October 2007.</span><br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;" lang="EN-GB">"Enabling
-DVD-like Features in P2P Video-on-demand Systems", Nevena
-Vratonjic, Priya Gupta, Nikola Knezevic, Dejan Kostic and Antony
-Rowstron, <i>Proceedings of the SIGCOMM Peer-to-Peer Streaming
-and IP-TV Workshop (P2P-TV)</i>, August 2007.</span><br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/htas-icdcs07.pdf">A High
-Throughput Atomic Storage Algorithm</a>", Rachid
-Guerraoui, Dejan Kostic, Ron Levy and Vivien Quema, <i>Proceedings
-of the 27th International Conference on Distributed Computing Systems (ICDCS),</i>
-June 2007.</span><br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"Improving
-the
-Throughput
-of Distributed Hash Tables Using Congestion-Aware Routing",
-Fabius Klemm, Jean-Yves Le Boudec, Dejan Kostic, Karl Aberer, <i>Proceedings
-of the Sixth International Workshop on Peer to Peer Systems (IPTPS)</i>,
-February 2007.</span><br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/bullet-usenix05.pdf">Maintaining
-High Bandwidth under Dynamic Network Conditions</a>",
-Dejan Kostic, Ryan Braud, Charles Killian, Erik Vandekieft, James W.
-Anderson, Alex C. Snoeren, and Amin Vahdat, <i>Proceedings of
-the 2005 USENIX Annual Technical Conference, </i>April
-2005.</span><br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/fuse-osdi04.pdf">FUSE:
-Lightweight Guaranteed Distributed Failure Notification</a>",
-John Dunagan, Nicholas J. A. Harvey, Michael B. Jones, Dejan Kostic,
-Marvin Theimer, and Alec Wolman, <i>Proceedings of the 6th
-Symposium on Operating Systems Design and Implementation (OSDI)</i>,
-December 2004.<br/>
-<br/>
-</span></li>
-<li class="MsoNormal" style="text-align: justify;">"<span style="font-size: 11pt;"><a href="documents/publications/macedon-nsdi04.pdf">MACEDON:
-Methodology for Automatically Creating, Evaluating, and Designing
-Overlay Networks</a></span><span style="font-size: 11pt;">", Adolfo Rodriguez, Charles
-Killian, Sooraj Bhat, Dejan Kostic, and Amin Vahdat, <i>Proceedings
-of the USENIX/ACM Symposium on Networked Systems Design and
-Implementation (NSDI),</i> March 2004.</span><br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/ammo-icdcs04.pdf">Scalability
-in Adaptive Multi-Metric Overlays</a>", Adolfo
-Rodriguez, Dejan Kostic, and Amin Vahdat, <i>The 24th
-International Conference on Distributed Computing Systems (ICDCS)</i>,
-March 2004.</span><br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/bullet-sosp03.pdf">Bullet: High
-Bandwidth Data Dissemination Using an Overlay Mesh</a>",&nbsp;Dejan
-Kostic, Adolfo Rodriguez, Jeannie Albrecht, and Amin Vahdat,&nbsp;<i>Proceedings
-of the 19th ACM Symposium on Operating System Principles (SOSP)</i>,&nbsp;October
-2003.</span><br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/ransub-usits03.pdf">Using
-Random Subsets to Build Scalable Network Services</a>",
-Dejan Kostic, Adolfo
-Rodriguez, Jeannie Albrecht, Abhijeet Bhirud, and Amin Vahdat. <i>Proceedings
-of the 4th USENIX Symposium on Internet Technologies and Systems (USITS),</i>
-March 2003.</span><br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/modelnet-osdi02.pdf">Scalability
-and Accuracy in a Large-Scale Network Emulator</a>",
-Amin Vahdat, Ken Yocum, Kevin Walsh, Priya Mahadevan, Dejan Kostic,
-Jeff Chase, and David Becker. <i>Proceedings of the 5th
-Symposium on Operating Systems Design and Implementation (OSDI)</i>,
-December 2002.</span><br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/opus-openarch02.pdf">Opus: an
-Overlay Peer Utility Service</a>", Rebecca Braynard,
-Dejan Kostic, Adolfo Rodriguez, Jeffrey Chase, and Amin Vahdat, <i>Proceedings
-of the 5th International Conference on Open Architectures and Network
-Programming (OPENARCH),</i> June
-2002.&nbsp;</span><br/>
-<br/>
-</li>
-<li class="MsoNormal" style="text-align: justify;"><span style="font-size: 11pt;">"<a href="documents/publications/self-iptps02.pdf">Self-Organizing
-Subsets:
-From Each According to His Abilities, To Each According to His Needs</a>",
-Amin Vahdat, Jeffrey Chase, Rebecca Braynard, Dejan Kostic, Patrick Reynolds, and Adolfo
-Rodriguez. <i>Proceedings of the First International Workshop on
-Peer to Peer Systems (IPTPS),</i> March 2002.</span></li>
-<ul style="margin-top: 0in;" type="disc">
-<p class="MsoNormal" style="margin-left: 0.5in; text-align: justify;"><span style="font-size: 11pt;">&nbsp;</span></p>
-</ul>
-
-	    </li></ul></p>
+<div class="dp-status">
+  <span id="dp-count"></span>
+  <span class="dp-actions">
+    <span class="dp-seg" role="group" aria-label="Group by">
+      <button type="button" data-view="year">By year</button><button type="button" data-view="area">By area</button><button type="button" data-view="flat">Flat list</button>
+    </span>
+    <button type="button" class="dp-linkbtn" id="dp-expand">Show all abstracts</button>
+    <button type="button" class="dp-linkbtn" id="dp-biball">Download BibTeX</button>
+    <button type="button" class="dp-linkbtn" id="dp-reset" hidden>Clear filters</button>
+  </span>
+</div>
+<ul class="dp-jump" id="dp-jump"></ul>
+<div id="dp-list" aria-live="polite">
+<section class="dp-group"><h2 id="dp-year-2026">2026<span class="dp-gn">6 papers</span></h2><article class="dp-pub" id="p-salomonsson2026smt" data-id="salomonsson2026smt"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">VeriCodeGen @ NeurIPS</span><span class="dp-dot">·</span><span class="dp-year">2026</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="https://openreview.net/forum?id=pDEW0n2YVV">Identifying What the Solver Needs: LLMs and the Missing Proof Hints in SMT Verification</a></h3><p class="dp-authors">Knut Salomonsson, Changjie Wang, Hamed Nemati, <b>Dejan Kostić</b>, Marco Chiesa</p><p class="dp-vf">NeurIPS Workshop on AI for Verifiable Coding (VeriCodeGen), December 2026.</p><div class="dp-links"><a class="dp-btn" href="https://openreview.net/forum?id=pDEW0n2YVV">OpenReview</a></div></div></article><article class="dp-pub" id="p-siavashi2026hopper" data-id="siavashi2026hopper"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">IISWC</span><span class="dp-dot">·</span><span class="dp-year">2026</span><span class="dp-dot">·</span><span class="dp-type">Conference</span></div><h3><a href="documents/publications/hopper-iiswc26.pdf">Dissecting GPU Utilization for LLM Inference on Nvidia Hopper</a></h3><p class="dp-authors">Mohammad Siavashi, Gerald Q. Maguire Jr., <b>Dejan Kostić</b>, Marco Chiesa</p><p class="dp-vf">IEEE International Symposium on Workload Characterization (IISWC), September 2026.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/hopper-iiswc26.pdf">PDF</a><a class="dp-btn" href="https://arxiv.org/abs/2609.12923">arXiv</a><a class="dp-btn" href="https://doi.org/10.1109/iiswc71020.2026.00020">DOI</a></div></div></article><article class="dp-pub" id="p-scazzariello2026queuemem" data-id="scazzariello2026queuemem"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">NSDI</span><span class="dp-dot">·</span><span class="dp-year">2026</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/queuemem-nsdi26.pdf">Queue-Mem: Energy-Efficient Hardware Storage for Advanced Network Function Acceleration</a></h3><p class="dp-authors">Mariano Scazzariello, Tommaso Caiazzi, Hamid Ghasemirahni, <b>Dejan Kostić</b>, Marco Chiesa</p><p class="dp-vf">23rd USENIX Symposium on Networked Systems Design and Implementation (NSDI), May 2026.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/queuemem-nsdi26.pdf">PDF</a></div></div></article><article class="dp-pub" id="p-shi2026kvcomm" data-id="shi2026kvcomm"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">ICLR</span><span class="dp-dot">·</span><span class="dp-year">2026</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/kvcomm-iclr26.pdf">KVComm: Enabling Efficient LLM Communication through Selective KV Sharing</a></h3><p class="dp-authors">Xiangyu Shi, Marco Chiesa, Gerald Q. Maguire Jr., <b>Dejan Kostić</b></p><p class="dp-vf">14th International Conference on Learning Representations (ICLR), April 2026.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/kvcomm-iclr26.pdf">PDF</a><a class="dp-btn" href="https://openreview.net/forum?id=F7rUng23nw">OpenReview</a></div></div></article><article class="dp-pub" id="p-wang2026dafny" data-id="wang2026dafny"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">Dafny @ POPL</span><span class="dp-dot">·</span><span class="dp-year">2026</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/taco-dafny26.pdf">Toward Automated, Contamination-free Dafny Benchmark Generation</a></h3><p class="dp-authors">Changjie Wang, Mariano Scazzariello, <b>Dejan Kostić</b>, Marco Chiesa</p><p class="dp-vf">Dafny Workshop at POPL, January 2026.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/taco-dafny26.pdf">PDF</a></div></div></article><article class="dp-pub" id="p-perezramirez2025tmlcn" data-id="perezramirez2025tmlcn"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">IEEE TMLCN</span><span class="dp-dot">·</span><span class="dp-year">2026</span><span class="dp-dot">·</span><span class="dp-type">Journal</span></div><h3><a href="https://doi.org/10.1109/TMLCN.2025.3638711">Robust Generalization of Graph Neural Networks for Scheduling Backscatter Communications at Scale</a></h3><p class="dp-authors">Daniel F. Pérez-Ramírez, Nicolas Tsiftes, Carlos Pérez-Penichet, <b>Dejan Kostić</b>, Thiemo Voigt, Magnus Boman</p><p class="dp-vf">IEEE Transactions on Machine Learning in Communications and Networking (TMLCN) 2026.</p><div class="dp-links"><a class="dp-btn" href="https://doi.org/10.1109/TMLCN.2025.3638711">DOI</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2025">2025<span class="dp-gn">6 papers</span></h2><article class="dp-pub" id="p-canini2025apsys" data-id="canini2025apsys"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">APSys</span><span class="dp-dot">·</span><span class="dp-year">2025</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/HarmonAIze-apsys25.pdf">Cloud abstractions for AI workloads</a></h3><p class="dp-authors">Marco Canini, Theophilus A. Benson, Ricardo Bianchini, Íñigo Goiri, <b>Dejan Kostić</b>, Peter Pietzuch, Simon Peter</p><p class="dp-vf">16th ACM SIGOPS Asia-Pacific Workshop on Systems (APSys), October 2025.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/HarmonAIze-apsys25.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/3725783.3764395">DOI</a></div></div></article><article class="dp-pub" id="p-puccioni2025pruning" data-id="puccioni2025pruning"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">LLM4Code</span><span class="dp-dot">·</span><span class="dp-year">2025</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/pruning-llm4code25.pdf">Deriving Coding-Specific Sub-Models from LLMs using Resource-Efficient Pruning</a></h3><p class="dp-authors">Laura Puccioni, Alireza Farshin, Mariano Scazzariello, Changjie Wang, Marco Chiesa, <b>Dejan Kostić</b></p><p class="dp-vf">2nd International Workshop on Large Language Models for Code (LLM4Code), May 2025.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/pruning-llm4code25.pdf">PDF</a><a class="dp-btn" href="https://arxiv.org/abs/2501.05248">arXiv</a><a class="dp-btn" href="https://doi.org/10.1109/llm4code66737.2025.00028">DOI</a></div></div></article><article class="dp-pub" id="p-cipollone2025vuln" data-id="cipollone2025vuln"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">LLM4Code</span><span class="dp-dot">·</span><span class="dp-year">2025</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/vuln-llm4code25.pdf">Automating the Detection of Code Vulnerabilities by Analyzing GitHub Issues</a></h3><p class="dp-authors">Daniele Cipollone, Changjie Wang, Mariano Scazzariello, Simone Ferlin, Maliheh Izadi, <b>Dejan Kostić</b>, Marco Chiesa</p><p class="dp-vf">2nd International Workshop on Large Language Models for Code (LLM4Code), May 2025.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/vuln-llm4code25.pdf">PDF</a><a class="dp-btn" href="https://arxiv.org/abs/2501.05258">arXiv</a><a class="dp-btn" href="https://doi.org/10.1109/llm4code66737.2025.00010">DOI</a></div></div></article><article class="dp-pub" id="p-siavashi2025qllm" data-id="siavashi2025qllm"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">EuroMLSys</span><span class="dp-dot">·</span><span class="dp-year">2025</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/qllm-euromlsys25.pdf">Priority-Aware Preemptive Scheduling for Mixed-Priority Workloads in MoE Inference</a></h3><p class="dp-authors">Mohammad Siavashi, Faezeh Keshmiri Dindarloo, <b>Dejan Kostić</b>, Marco Chiesa</p><p class="dp-vf">5th Workshop on Machine Learning and Systems (EuroMLSys), March 2025.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/qllm-euromlsys25.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/3721146.3721956">DOI</a></div></div></article><article class="dp-pub" id="p-verardo2025ecgi" data-id="verardo2025ecgi"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">LNCS (STACOM)</span><span class="dp-dot">·</span><span class="dp-year">2025</span><span class="dp-dot">·</span><span class="dp-type">Book chapter</span></div><h3><a href="documents/publications/ecgi-miccai-stacom24.pdf">Reducing the number of leads for ECG Imaging with Graph Neural Networks and meaningful latent space</a></h3><p class="dp-authors">Giacomo Verardo, Daniel F. Pérez-Ramírez, Samuel Bruchfeld, Magnus Boman, Marco Chiesa, Sabine Koch, Gerald Q. Maguire Jr., <b>Dejan Kostić</b></p><p class="dp-vf">Statistical Atlases and Computational Models of the Heart (STACOM 2024), Lecture Notes in Computer Science, vol. 15448, Springer 2025.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/ecgi-miccai-stacom24.pdf">PDF</a><a class="dp-btn" href="https://link.springer.com/chapter/10.1007/978-3-031-87756-8_30">Springer</a><a class="dp-btn" href="https://doi.org/10.1007/978-3-031-87756-8_30">DOI</a></div></div></article><article class="dp-pub" id="p-verardo2025fmmhead" data-id="verardo2025fmmhead"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">LNCS (ICPRAI)</span><span class="dp-dot">·</span><span class="dp-year">2025</span><span class="dp-dot">·</span><span class="dp-type">Book chapter</span></div><h3><a href="documents/publications/fmmhead-icprai24.pdf">FMM-Head: Enhancing Autoencoder-based ECG anomaly detection with prior knowledge</a></h3><p class="dp-authors">Giacomo Verardo, Magnus Boman, Samuel Bruchfeld, Marco Chiesa, Sabine Koch, Gerald Q. Maguire Jr., <b>Dejan Kostić</b></p><p class="dp-vf">Pattern Recognition and Artificial Intelligence (ICPRAI 2024), Lecture Notes in Computer Science, vol. 14892, Springer 2025.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/fmmhead-icprai24.pdf">PDF</a><a class="dp-btn" href="https://link.springer.com/book/10.1007/978-981-97-8702-9">Springer</a><a class="dp-btn" href="https://doi.org/10.1007/978-981-97-8702-9_2">DOI</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2024">2024<span class="dp-gn">6 papers</span></h2><article class="dp-pub" id="p-ghasemirahni2024fajita" data-id="ghasemirahni2024fajita"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">CoNEXT</span><span class="dp-dot">·</span><span class="dp-year">2024</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/fajita-conext24.pdf">FAJITA: Stateful Packet Processing at 100 Million pps</a></h3><p class="dp-authors">Hamid Ghasemirahni, Alireza Farshin, Mariano Scazzariello, Gerald Q. Maguire Jr., <b>Dejan Kostić</b>, Marco Chiesa</p><p class="dp-vf">20th International Conference on emerging Networking EXperiments and Technologies (ACM CoNEXT), December 2024.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/fajita-conext24.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/3676861">DOI</a></div></div></article><article class="dp-pub" id="p-wang2024netconfeval" data-id="wang2024netconfeval"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">CoNEXT</span><span class="dp-dot">·</span><span class="dp-year">2024</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-award">★ IRTF Applied Networking Research Prize (ANRP)</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/netconfeval-conext24.pdf">NetConfEval: Can LLMs Facilitate Network Configuration?</a></h3><p class="dp-authors">Changjie Wang, Mariano Scazzariello, Alireza Farshin, Simone Ferlin, <b>Dejan Kostić</b>, Marco Chiesa</p><p class="dp-vf">20th International Conference on emerging Networking EXperiments and Technologies (ACM CoNEXT), December 2024.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/netconfeval-conext24.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/3656296">DOI</a></div></div></article><article class="dp-pub" id="p-verardo2024stacom" data-id="verardo2024stacom"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">STACOM</span><span class="dp-dot">·</span><span class="dp-year">2024</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/ecgi-miccai-stacom24.pdf">Reducing the number of leads for ECG Imaging with Graph Neural Networks and meaningful latent space</a></h3><p class="dp-authors">Giacomo Verardo, Daniel F. Pérez-Ramírez, Samuel Bruchfeld, Magnus Boman, Marco Chiesa, Sabine Koch, Gerald Q. Maguire Jr., <b>Dejan Kostić</b></p><p class="dp-vf">15th Statistical Atlases and Computational Modeling of the Heart workshop (STACOM), October 2024.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/ecgi-miccai-stacom24.pdf">PDF</a></div></div></article><article class="dp-pub" id="p-verardo2024icprai" data-id="verardo2024icprai"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">ICPRAI</span><span class="dp-dot">·</span><span class="dp-year">2024</span><span class="dp-dot">·</span><span class="dp-type">Conference</span></div><h3><a href="documents/publications/fmmhead-icprai24.pdf">FMM-Head: Enhancing Autoencoder-based ECG anomaly detection with prior knowledge</a></h3><p class="dp-authors">Giacomo Verardo, Magnus Boman, Samuel Bruchfeld, Marco Chiesa, Sabine Koch, Gerald Q. Maguire Jr., <b>Dejan Kostić</b></p><p class="dp-vf">4th International Conference on Pattern Recognition and Artificial Intelligence (ICPRAI), July 2024.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/fmmhead-icprai24.pdf">PDF</a></div></div></article><article class="dp-pub" id="p-girondi2024gpu" data-id="girondi2024gpu"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">EdgeSys</span><span class="dp-dot">·</span><span class="dp-year">2024</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/gpucentric-edgesys24.pdf">Toward GPU-centric Networking on Commodity Hardware</a></h3><p class="dp-authors">Massimo Girondi, Mariano Scazzariello, Gerald Q. Maguire Jr., <b>Dejan Kostić</b></p><p class="dp-vf">7th International Workshop on Edge Systems, Analytics and Networking (ACM EdgeSys), April 2024.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/gpucentric-edgesys24.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/3642968.3654820">DOI</a></div></div></article><article class="dp-pub" id="p-ghasemirahni2024flowmage" data-id="ghasemirahni2024flowmage"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">EuroMLSys</span><span class="dp-dot">·</span><span class="dp-year">2024</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/flowmage-euromlsys24.pdf">Deploying Stateful Network Functions Efficiently using Large Language Models</a></h3><p class="dp-authors">Hamid Ghasemirahni, Alireza Farshin, Mariano Scazzariello, Marco Chiesa, <b>Dejan Kostić</b></p><p class="dp-vf">4th Workshop on Machine Learning and Systems (EuroMLSys), April 2024.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/flowmage-euromlsys24.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/3642970.3655836">DOI</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2023">2023<span class="dp-gn">4 papers</span></h2><article class="dp-pub" id="p-perezramirez2023deepgantt" data-id="perezramirez2023deepgantt"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">IPSN</span><span class="dp-dot">·</span><span class="dp-year">2023</span><span class="dp-dot">·</span><span class="dp-type">Conference</span></div><h3><a href="documents/publications/deepgantt-ipsn23.pdf">DeepGANTT: A Scalable Deep Learning Scheduler for Backscatter Networks</a></h3><p class="dp-authors">Daniel F. Pérez-Ramírez, Carlos Pérez-Penichet, Nicolas Tsiftes, Thiemo Voigt, <b>Dejan Kostić</b>, Magnus Boman</p><p class="dp-vf">22nd ACM/IEEE International Conference on Information Processing in Sensor Networks (IPSN), May 2023.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/deepgantt-ipsn23.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/3583120.3586957">DOI</a></div></div></article><article class="dp-pub" id="p-scazzariello2023ribosome" data-id="scazzariello2023ribosome"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">NSDI</span><span class="dp-dot">·</span><span class="dp-year">2023</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/ribosome-nsdi23.pdf">A High-Speed Stateful Packet Processing Approach for Tbps Programmable Switches</a></h3><p class="dp-authors">Mariano Scazzariello, Tommaso Caiazzi, Hamid Ghasemirahni, Tom Barbette, <b>Dejan Kostić</b>, Marco Chiesa</p><p class="dp-vf">20th USENIX Symposium on Networked Systems Design and Implementation (NSDI), April 2023.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/ribosome-nsdi23.pdf">PDF</a></div></div></article><article class="dp-pub" id="p-farshin2023iotlb" data-id="farshin2023iotlb"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">PeerJ CS</span><span class="dp-dot">·</span><span class="dp-year">2023</span><span class="dp-dot">·</span><span class="dp-type">Journal</span></div><h3><a href="documents/publications/iotlb-peerj23.pdf">Overcoming the IOTLB wall for multi-100-Gbps Linux-based networking</a></h3><p class="dp-authors">Alireza Farshin, Luigi Rizzo, Khaled Elmeleegy, <b>Dejan Kostić</b></p><p class="dp-vf">PeerJ Computer Science 2023.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/iotlb-peerj23.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.7717/peerj-cs.1385">DOI</a></div></div></article><article class="dp-pub" id="p-verardo2023cfd" data-id="verardo2023cfd"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">LNAI</span><span class="dp-dot">·</span><span class="dp-year">2023</span><span class="dp-dot">·</span><span class="dp-type">Book chapter</span></div><h3><a href="documents/publications/cfd-lnai23.pdf">Fast Server Learning Rate Tuning for Coded Federated Dropout</a></h3><p class="dp-authors">Giacomo Verardo, Daniel Barreira, Marco Chiesa, <b>Dejan Kostić</b>, Gerald Q. Maguire Jr.</p><p class="dp-vf">Trustworthy Federated Learning, Lecture Notes in Artificial Intelligence, vol. 13448, pp. 85–100, Springer 2023.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/cfd-lnai23.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1007/978-3-031-28996-5_7">DOI</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2022">2022<span class="dp-gn">4 papers</span></h2><article class="dp-pub" id="p-verardo2022cfd" data-id="verardo2022cfd"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">FL-IJCAI</span><span class="dp-dot">·</span><span class="dp-year">2022</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/cfd-flijcai22.pdf">Fast Server Learning Rate Tuning for Coded Federated Dropout</a></h3><p class="dp-authors">Giacomo Verardo, Daniel Barreira, Marco Chiesa, <b>Dejan Kostić</b>, Gerald Q. Maguire Jr.</p><p class="dp-vf">International Workshop on Trustworthy Federated Learning, in conjunction with IJCAI (FL-IJCAI), June 2022.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/cfd-flijcai22.pdf">PDF</a><a class="dp-btn" href="https://arxiv.org/abs/2201.11036">arXiv</a></div></div></article><article class="dp-pub" id="p-ghasemirahni2022ordermatters" data-id="ghasemirahni2022ordermatters"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">NSDI</span><span class="dp-dot">·</span><span class="dp-year">2022</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-award">★ Community Award</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/ordermatters-nsdi22.pdf">Packet Order Matters! Improving Application Performance by Deliberately Delaying Packets</a></h3><p class="dp-authors">Hamid Ghasemirahni, Tom Barbette, Georgios P. Katsikas, Alireza Farshin, Amir Roozbeh, Massimo Girondi, Marco Chiesa, Gerald Q. Maguire Jr., <b>Dejan Kostić</b></p><p class="dp-vf">19th USENIX Symposium on Networked Systems Design and Implementation (NSDI), April 2022.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/ordermatters-nsdi22.pdf">PDF</a></div></div></article><article class="dp-pub" id="p-reda2022redn" data-id="reda2022redn"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">NSDI</span><span class="dp-dot">·</span><span class="dp-year">2022</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/redn-nsdi22.pdf">RDMA is Turing complete, we just did not know it yet!</a></h3><p class="dp-authors">Waleed Reda, Marco Canini, <b>Dejan Kostić</b>, Simon Peter</p><p class="dp-vf">19th USENIX Symposium on Networked Systems Design and Implementation (NSDI), April 2022.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/redn-nsdi22.pdf">PDF</a></div></div></article><article class="dp-pub" id="p-barbette2021cheetah" data-id="barbette2021cheetah"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">IEEE/ACM ToN</span><span class="dp-dot">·</span><span class="dp-year">2022</span><span class="dp-dot">·</span><span class="dp-type">Journal</span></div><h3><a href="documents/publications/cheetah-ton21.pdf">Cheetah: A High-Speed Programmable Load-Balancer Framework with Guaranteed Per-Connection-Consistency</a></h3><p class="dp-authors">Tom Barbette, Erfan Wu, <b>Dejan Kostić</b>, Gerald Q. Maguire Jr., Panagiotis Papadimitratos, Marco Chiesa</p><p class="dp-vf">IEEE/ACM Transactions on Networking, February 2022.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/cheetah-ton21.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1109/tnet.2021.3113370">DOI</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2021">2021<span class="dp-gn">4 papers</span></h2><article class="dp-pub" id="p-kim2021linefs" data-id="kim2021linefs"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">SOSP</span><span class="dp-dot">·</span><span class="dp-year">2021</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-award">★ Best Paper Award</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/linefs-sosp21.pdf">LineFS: Efficient SmartNIC Offload of a Distributed File System with Pipeline Parallelism</a></h3><p class="dp-authors">Jongyul Kim, Insu Jang, Waleed Reda, Marco Canini, <b>Dejan Kostić</b>, Youngjin Kwon, Simon Peter, Emmett Witchel</p><p class="dp-vf">28th ACM Symposium on Operating Systems Principles (SOSP), October 2021.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/linefs-sosp21.pdf">PDF</a></div></div></article><article class="dp-pub" id="p-katsikas2021metron" data-id="katsikas2021metron"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">ACM TOCS</span><span class="dp-dot">·</span><span class="dp-year">2021</span><span class="dp-dot">·</span><span class="dp-type">Journal</span></div><h3><a href="documents/publications/metron-tocs21.pdf">Metron: High Performance NFV Service Chaining Even in the Presence of Blackboxes</a></h3><p class="dp-authors">Georgios P. Katsikas, Tom Barbette, <b>Dejan Kostić</b>, Gerald Q. Maguire Jr., Rebecca Steinert</p><p class="dp-vf">ACM Transactions on Computer Systems (TOCS), July 2021.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/metron-tocs21.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/3465628">DOI</a></div></div></article><article class="dp-pub" id="p-farshin2021packetmill" data-id="farshin2021packetmill"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">ASPLOS</span><span class="dp-dot">·</span><span class="dp-year">2021</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/packetmill-asplos21.pdf">PacketMill: Toward per-core 100-Gbps Networking</a></h3><p class="dp-authors">Alireza Farshin, Tom Barbette, Amir Roozbeh, Gerald Q. Maguire Jr., <b>Dejan Kostić</b></p><p class="dp-vf">26th International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), April 2021.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/packetmill-asplos21.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/3445814.3446724">DOI</a></div></div></article><article class="dp-pub" id="p-katsikas2021nicbench" data-id="katsikas2021nicbench"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">PAM</span><span class="dp-dot">·</span><span class="dp-year">2021</span><span class="dp-dot">·</span><span class="dp-type">Conference</span></div><h3><a href="documents/publications/nicbench-pam21.pdf">What you need to know about (Smart) Network Interface Cards</a></h3><p class="dp-authors">Georgios P. Katsikas, Tom Barbette, Marco Chiesa, <b>Dejan Kostić</b>, Gerald Q. Maguire Jr.</p><p class="dp-vf">Passive and Active Measurement Conference (PAM), April 2021.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/nicbench-pam21.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1007/978-3-030-72582-2_19">DOI</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2020">2020<span class="dp-gn">5 papers</span></h2><article class="dp-pub" id="p-anderson2020assise" data-id="anderson2020assise"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">OSDI</span><span class="dp-dot">·</span><span class="dp-year">2020</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/assise-osdi20.pdf">Assise: Performance and Availability via Client-local NVM in a Distributed File System</a></h3><p class="dp-authors">Thomas E. Anderson, Marco Canini, Jongyul Kim, <b>Dejan Kostić</b>, Youngjin Kwon, Simon Peter, Waleed Reda, Henry N. Schuh, Emmett Witchel</p><p class="dp-vf">14th USENIX Symposium on Operating Systems Design and Implementation (OSDI), November 2020.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/assise-osdi20.pdf">PDF</a></div></div></article><article class="dp-pub" id="p-farshin2020ddio" data-id="farshin2020ddio"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">ATC</span><span class="dp-dot">·</span><span class="dp-year">2020</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/ddio-atc20.pdf">Reexamining Direct Cache Access to Optimize I/O Intensive Applications for Multi-hundred-gigabit Networks</a></h3><p class="dp-authors">Alireza Farshin, Amir Roozbeh, Gerald Q. Maguire Jr., <b>Dejan Kostić</b></p><p class="dp-vf">USENIX Annual Technical Conference (USENIX ATC), July 2020.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/ddio-atc20.pdf">PDF</a></div></div></article><article class="dp-pub" id="p-reda2020portranger" data-id="reda2020portranger"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">SIGCOMM CCR</span><span class="dp-dot">·</span><span class="dp-year">2020</span><span class="dp-dot">·</span><span class="dp-type">Journal</span></div><h3><a href="documents/publications/portranger-ccr20.pdf">Path Persistence in the Cloud: A Study of the Effects of Inter-Region Traffic Engineering in a Large Cloud Provider&#x27;s Network</a></h3><p class="dp-authors">Waleed Reda, Kirill Bogdanov, Alexandros Milolidakis, Hamid Ghasemirahni, Marco Chiesa, Gerald Q. Maguire Jr., <b>Dejan Kostić</b></p><p class="dp-vf">ACM SIGCOMM Computer Communication Review (CCR), April 2020.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/portranger-ccr20.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/3402413.3402416">DOI</a></div></div></article><article class="dp-pub" id="p-liu2020access" data-id="liu2020access"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">IEEE Access</span><span class="dp-dot">·</span><span class="dp-year">2020</span><span class="dp-dot">·</span><span class="dp-type">Journal</span></div><h3><a href="https://doi.org/10.1109/ACCESS.2020.2984500">Fast Deployment of Reliable Distributed Control Planes with Performance Guarantees</a></h3><p class="dp-authors">Shaoteng Liu, Rebecca Steinert, Natalia Vesselinova, <b>Dejan Kostić</b></p><p class="dp-vf">IEEE Access, March 2020.</p><div class="dp-links"><a class="dp-btn" href="https://doi.org/10.1109/ACCESS.2020.2984500">DOI</a></div></div></article><article class="dp-pub" id="p-barbette2020cheetah" data-id="barbette2020cheetah"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">NSDI</span><span class="dp-dot">·</span><span class="dp-year">2020</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/cheetah-nsdi20.pdf">A High-Speed Load-Balancer Design with Guaranteed Per-Connection-Consistency</a></h3><p class="dp-authors">Tom Barbette, Chen Tang, Haoran Yao, <b>Dejan Kostić</b>, Gerald Q. Maguire Jr., Panagiotis Papadimitratos, Marco Chiesa</p><p class="dp-vf">17th USENIX Symposium on Networked Systems Design and Implementation (NSDI), February 2020.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/cheetah-nsdi20.pdf">PDF</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2019">2019<span class="dp-gn">2 papers</span></h2><article class="dp-pub" id="p-barbette2019rsspp" data-id="barbette2019rsspp"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">CoNEXT</span><span class="dp-dot">·</span><span class="dp-year">2019</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/rsspp-conext19.pdf">RSS++: load and state-aware receive side scaling</a></h3><p class="dp-authors">Tom Barbette, Georgios P. Katsikas, Gerald Q. Maguire Jr., <b>Dejan Kostić</b></p><p class="dp-vf">15th International Conference on emerging Networking EXperiments and Technologies (ACM CoNEXT), December 2019.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/rsspp-conext19.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/3359989.3365412">DOI</a></div></div></article><article class="dp-pub" id="p-farshin2019cachedirector" data-id="farshin2019cachedirector"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">EuroSys</span><span class="dp-dot">·</span><span class="dp-year">2019</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/slice-aware-eurosys19.pdf">Make the Most out of Last Level Cache in Intel Processors</a></h3><p class="dp-authors">Alireza Farshin, Amir Roozbeh, Gerald Q. Maguire Jr., <b>Dejan Kostić</b></p><p class="dp-vf">14th European Conference on Computer Systems (EuroSys), March 2019.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/slice-aware-eurosys19.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/3302424.3303977">DOI</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2018">2018<span class="dp-gn">5 papers</span></h2><article class="dp-pub" id="p-bogdanov2018kurma" data-id="bogdanov2018kurma"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">SoCC</span><span class="dp-dot">·</span><span class="dp-year">2018</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/kurma-socc18.pdf">Fast and Accurate Load Balancing for Geo-Distributed Storage Systems</a></h3><p class="dp-authors">Kirill Bogdanov, Waleed Reda, Gerald Q. Maguire Jr., <b>Dejan Kostić</b>, Marco Canini</p><p class="dp-vf">ACM Symposium on Cloud Computing (SoCC), October 2018.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/kurma-socc18.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/3267809.3267820">DOI</a></div></div></article><article class="dp-pub" id="p-roozbeh2018sdhi" data-id="roozbeh2018sdhi"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">IEEE COMST</span><span class="dp-dot">·</span><span class="dp-year">2018</span><span class="dp-dot">·</span><span class="dp-type">Journal</span></div><h3><a href="https://ieeexplore.ieee.org/document/8356736/">Software-Defined &quot;Hardware&quot; Infrastructures: A Survey on Enabling Technologies and Open Research Directions</a></h3><p class="dp-authors">Amir Roozbeh, Joao Soares, Gerald Q. Maguire Jr., Fetahi Wuhib, Chakri Padala, Mozhgan Mahloo, Daniel Turull, Vinay Yadhav, <b>Dejan Kostić</b></p><p class="dp-vf">IEEE Communications Surveys &amp; Tutorials, May 2018.</p><div class="dp-links"><a class="dp-btn" href="https://ieeexplore.ieee.org/document/8356736/">IEEE Xplore</a><a class="dp-btn" href="https://doi.org/10.1109/comst.2018.2834731">DOI</a></div></div></article><article class="dp-pub" id="p-katsikas2018metron" data-id="katsikas2018metron"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">NSDI</span><span class="dp-dot">·</span><span class="dp-year">2018</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/metron-nsdi18.pdf">Metron: NFV Service Chains at the True Speed of the Underlying Hardware</a></h3><p class="dp-authors">Georgios P. Katsikas, Tom Barbette, <b>Dejan Kostić</b>, Rebecca Steinert, Gerald Q. Maguire Jr.</p><p class="dp-vf">15th USENIX Symposium on Networked Systems Design and Implementation (NSDI), April 2018.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/metron-nsdi18.pdf">PDF</a></div></div></article><article class="dp-pub" id="p-kuzniar2018switches" data-id="kuzniar2018switches"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">Computer Networks</span><span class="dp-dot">·</span><span class="dp-year">2018</span><span class="dp-dot">·</span><span class="dp-type">Journal</span></div><h3><a href="documents/publications/switches-elsevier18-author-copy.pdf">Methodology, Measurement and Analysis of Flow Table Update Characteristics in Hardware OpenFlow Switches</a></h3><p class="dp-authors">Maciej Kuźniar, Peter Perešíni, <b>Dejan Kostić</b>, Marco Canini</p><p class="dp-vf">Computer Networks (Elsevier) 2018.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/switches-elsevier18-author-copy.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1016/j.comnet.2018.02.014">DOI</a></div></div></article><article class="dp-pub" id="p-peresini2018monocle" data-id="peresini2018monocle"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">IEEE/ACM ToN</span><span class="dp-dot">·</span><span class="dp-year">2018</span><span class="dp-dot">·</span><span class="dp-type">Journal</span></div><h3><a href="documents/publications/monocle-ton18-author-copy.pdf">Dynamic, Fine-Grained Data Plane Monitoring with Monocle</a></h3><p class="dp-authors">Peter Perešíni, Maciej Kuźniar, <b>Dejan Kostić</b></p><p class="dp-vf">IEEE/ACM Transactions on Networking 2018.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/monocle-ton18-author-copy.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1109/tnet.2018.2793765">DOI</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2017">2017<span class="dp-gn">2 papers</span></h2><article class="dp-pub" id="p-reda2017rein" data-id="reda2017rein"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">EuroSys</span><span class="dp-dot">·</span><span class="dp-year">2017</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/rein-eurosys17.pdf">Rein: Taming Tail Latency in Key-Value Stores via Multiget Scheduling</a></h3><p class="dp-authors">Waleed Reda, Marco Canini, Lalith Suresh, <b>Dejan Kostić</b>, Sean Braithwaite</p><p class="dp-vf">12th European Conference on Computer Systems (EuroSys), April 2017.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/rein-eurosys17.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/3064176.3064209">DOI</a></div></div></article><article class="dp-pub" id="p-katsikas2017scc" data-id="katsikas2017scc"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">JSS</span><span class="dp-dot">·</span><span class="dp-year">2017</span><span class="dp-dot">·</span><span class="dp-type">Journal</span></div><h3><a href="documents/publications/scc-jss17.pdf">Profiling and Accelerating Commodity NFV Service Chains with SCC</a></h3><p class="dp-authors">Georgios P. Katsikas, Gerald Q. Maguire Jr., <b>Dejan Kostić</b></p><p class="dp-vf">The Journal of Systems &amp; Software (Elsevier) 2017.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/scc-jss17.pdf">PDF</a><a class="dp-btn" href="https://authors.elsevier.com/tracking/article/details.do?aid=9909&amp;jid=JSS&amp;surname=Katsikas">Elsevier</a><a class="dp-btn" href="https://doi.org/10.1016/j.jss.2017.01.005">DOI</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2016">2016<span class="dp-gn">1 paper</span></h2><article class="dp-pub" id="p-katsikas2016snf" data-id="katsikas2016snf"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">PeerJ CS</span><span class="dp-dot">·</span><span class="dp-year">2016</span><span class="dp-dot">·</span><span class="dp-type">Journal</span></div><h3><a href="documents/publications/snf-peerj16.pdf">SNF: Synthesizing high performance NFV service chains</a></h3><p class="dp-authors">Georgios P. Katsikas, Marcel Enguehard, Maciej Kuźniar, Gerald Q. Maguire Jr., <b>Dejan Kostić</b></p><p class="dp-vf">PeerJ Computer Science 2016.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/snf-peerj16.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.7717/peerj-cs.98">DOI</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2015">2015<span class="dp-gn">4 papers</span></h2><article class="dp-pub" id="p-peresini2015monocle" data-id="peresini2015monocle"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">CoNEXT</span><span class="dp-dot">·</span><span class="dp-year">2015</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/monocle-conext15.pdf">Monocle: Dynamic, Fine-Grained Data Plane Monitoring</a></h3><p class="dp-authors">Peter Perešíni, Maciej Kuźniar, <b>Dejan Kostić</b></p><p class="dp-vf">11th International Conference on emerging Networking EXperiments and Technologies (ACM CoNEXT), December 2015.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/monocle-conext15.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/2716281.2836117">DOI</a></div></div></article><article class="dp-pub" id="p-bogdanov2015geoperf" data-id="bogdanov2015geoperf"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">SoCC</span><span class="dp-dot">·</span><span class="dp-year">2015</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/geoperf-socc15.pdf">The Nearest Replica Can Be Farther Than You Think</a></h3><p class="dp-authors">Kirill Bogdanov, Miguel Peón-Quirós, Gerald Q. Maguire Jr., <b>Dejan Kostić</b></p><p class="dp-vf">ACM Symposium on Cloud Computing (SoCC), August 2015.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/geoperf-socc15.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/2806777.2806939">DOI</a></div></div></article><article class="dp-pub" id="p-kuzniar2015pam" data-id="kuzniar2015pam"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">PAM</span><span class="dp-dot">·</span><span class="dp-year">2015</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/switches-pam15.pdf">What You Need to Know About SDN Flow Tables</a></h3><p class="dp-authors">Maciej Kuźniar, Peter Perešíni, <b>Dejan Kostić</b></p><p class="dp-vf">Passive and Active Measurement Conference (PAM), March 2015.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/switches-pam15.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1007/978-3-319-15509-8_26">DOI</a></div></div></article><article class="dp-pub" id="p-peresini2015nice" data-id="peresini2015nice"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">Computer Networks</span><span class="dp-dot">·</span><span class="dp-year">2015</span><span class="dp-dot">·</span><span class="dp-type">Journal</span></div><h3><a href="documents/publications/nice-comnet15-preprint.pdf">Systematically Testing OpenFlow Controller Applications</a></h3><p class="dp-authors">Peter Perešíni, Maciej Kuźniar, Marco Canini, Daniele Venzano, <b>Dejan Kostić</b>, Jennifer Rexford</p><p class="dp-vf">Computer Networks (Elsevier) 2015.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/nice-comnet15-preprint.pdf">PDF</a><a class="dp-btn" href="http://kth.diva-portal.org/smash/record.jsf?pid=diva2%3A867620">DiVA</a><a class="dp-btn" href="https://doi.org/10.1016/j.comnet.2015.03.019">DOI</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2014">2014<span class="dp-gn">3 papers</span></h2><article class="dp-pub" id="p-kuzniar2014rum" data-id="kuzniar2014rum"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">CoNEXT</span><span class="dp-dot">·</span><span class="dp-year">2014</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/rum-conext14.pdf">Providing Reliable FIB Update Acknowledgments in SDN</a></h3><p class="dp-authors">Maciej Kuźniar, Peter Perešíni, <b>Dejan Kostić</b></p><p class="dp-vf">10th International Conference on emerging Networking EXperiments and Technologies (ACM CoNEXT), December 2014.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/rum-conext14.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/2674005.2675006">DOI</a></div></div></article><article class="dp-pub" id="p-peresini2014espres" data-id="peresini2014espres"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">HotSDN</span><span class="dp-dot">·</span><span class="dp-year">2014</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/espres-hotsdn14.pdf">ESPRES: Transparent SDN Update Scheduling</a></h3><p class="dp-authors">Peter Perešíni, Maciej Kuźniar, Marco Canini, <b>Dejan Kostić</b></p><p class="dp-vf">ACM SIGCOMM Workshop on Hot Topics in Software Defined Networking (HotSDN), August 2014.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/espres-hotsdn14.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/2620728.2620747">DOI</a></div></div></article><article class="dp-pub" id="p-peresini2014espresons" data-id="peresini2014espresons"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">ONS</span><span class="dp-dot">·</span><span class="dp-year">2014</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/espres-ons14.pdf">ESPRES: Easy Scheduling and Prioritization for SDN</a></h3><p class="dp-authors">Peter Perešíni, Maciej Kuźniar, Marco Canini, <b>Dejan Kostić</b></p><p class="dp-vf">Open Networking Summit (ONS), Research Track, March 2014.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/espres-ons14.pdf">PDF</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2013">2013<span class="dp-gn">6 papers</span></h2><article class="dp-pub" id="p-peresini2013api" data-id="peresini2013api"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">EWSDN</span><span class="dp-dot">·</span><span class="dp-year">2013</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/api-ewsdn13.pdf">OpenFlow Needs You! A Call for a Discussion About a Cleaner OpenFlow API</a></h3><p class="dp-authors">Peter Perešíni, Maciej Kuźniar, <b>Dejan Kostić</b></p><p class="dp-vf">2nd European Workshop on Software Defined Networks (EWSDN), October 2013.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/api-ewsdn13.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1109/ewsdn.2013.14">DOI</a></div></div></article><article class="dp-pub" id="p-facca2013netide" data-id="facca2013netide"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">EWSDN</span><span class="dp-dot">·</span><span class="dp-year">2013</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/netide-ewsdn13.pdf">NetIDE: First steps towards an integrated development environment for portable network apps</a></h3><p class="dp-authors">Federico M. Facca, Elio Salvadori, Holger Karl, Diego R. López, Pedro Andrés Aranda Gutiérrez, <b>Dejan Kostić</b>, Roberto Riggio</p><p class="dp-vf">2nd European Workshop on Software Defined Networks (EWSDN), October 2013.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/netide-ewsdn13.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1109/ewsdn.2013.24">DOI</a></div></div></article><article class="dp-pub" id="p-peresini2013compute" data-id="peresini2013compute"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">WRiPE</span><span class="dp-dot">·</span><span class="dp-year">2013</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/compute-wripe13.pdf">Is the Network Capable of Computation?</a></h3><p class="dp-authors">Peter Perešíni, <b>Dejan Kostić</b></p><p class="dp-vf">3rd International Workshop on Rigorous Protocol Engineering (WRiPE), October 2013.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/compute-wripe13.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1109/icnp.2013.6733669">DOI</a></div></div></article><article class="dp-pub" id="p-peresini2013ofcpp" data-id="peresini2013ofcpp"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">HotSDN</span><span class="dp-dot">·</span><span class="dp-year">2013</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/ofcpp-hotsdn13.pdf">OF.CPP: Consistent Packet Processing for OpenFlow</a></h3><p class="dp-authors">Peter Perešíni, Maciej Kuźniar, Nedeljko Vasić, Marco Canini, <b>Dejan Kostić</b></p><p class="dp-vf">ACM SIGCOMM Workshop on Hot Topics in Software Defined Networking (HotSDN), August 2013.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/ofcpp-hotsdn13.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/2491185.2491205">DOI</a></div></div></article><article class="dp-pub" id="p-kuzniar2013afro" data-id="kuzniar2013afro"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">HotSDN</span><span class="dp-dot">·</span><span class="dp-year">2013</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span> <span class="dp-badge dp-note">Short paper</span></div><h3><a href="documents/publications/afro-hotsdn13-poster.pdf">Automatic Failure Recovery for Software-Defined Networks</a></h3><p class="dp-authors">Maciej Kuźniar, Peter Perešíni, Nedeljko Vasić, Marco Canini, <b>Dejan Kostić</b></p><p class="dp-vf">ACM SIGCOMM Workshop on Hot Topics in Software Defined Networking (HotSDN), August 2013.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/afro-hotsdn13-poster.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/2491185.2491218">DOI</a></div></div></article><article class="dp-pub" id="p-novakovic2013deepdive" data-id="novakovic2013deepdive"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">ATC</span><span class="dp-dot">·</span><span class="dp-year">2013</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/deepdive-usenix13.pdf">DeepDive: Transparently Identifying and Managing Performance Interference in Virtualized Environments</a></h3><p class="dp-authors">Dejan Novaković, Nedeljko Vasić, Stanko Novaković, <b>Dejan Kostić</b>, Ricardo Bianchini</p><p class="dp-vf">USENIX Annual Technical Conference (USENIX ATC), June 2013.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/deepdive-usenix13.pdf">PDF</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2012">2012<span class="dp-gn">5 papers</span></h2><article class="dp-pub" id="p-kuzniar2012soft" data-id="kuzniar2012soft"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">CoNEXT</span><span class="dp-dot">·</span><span class="dp-year">2012</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/soft-conext12.pdf">A SOFT Way for OpenFlow Switch Interoperability Testing</a></h3><p class="dp-authors">Maciej Kuźniar, Peter Perešíni, Marco Canini, Daniele Venzano, <b>Dejan Kostić</b></p><p class="dp-vf">8th International Conference on emerging Networking EXperiments and Technologies (ACM CoNEXT), December 2012.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/soft-conext12.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/2413176.2413207">DOI</a></div></div></article><article class="dp-pub" id="p-schubert2012eprof" data-id="schubert2012eprof"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">GreenCom</span><span class="dp-dot">·</span><span class="dp-year">2012</span><span class="dp-dot">·</span><span class="dp-type">Conference</span></div><h3><a href="documents/publications/eprof-greencom12.pdf">Profiling Software for Energy Consumption</a></h3><p class="dp-authors">Simon Schubert, <b>Dejan Kostić</b>, Willy Zwaenepoel, Kang G. Shin</p><p class="dp-vf">IEEE International Conference on Green Computing and Communications (GreenCom), November 2012.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/eprof-greencom12.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1109/greencom.2012.86">DOI</a></div></div></article><article class="dp-pub" id="p-kuzniar2012often" data-id="kuzniar2012often"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">EWSDN</span><span class="dp-dot">·</span><span class="dp-year">2012</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/often-ewsdn12.pdf">OFTEN Testing OpenFlow Networks</a></h3><p class="dp-authors">Maciej Kuźniar, Marco Canini, <b>Dejan Kostić</b></p><p class="dp-vf">1st European Workshop on Software Defined Networks (EWSDN), October 2012.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/often-ewsdn12.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1109/ewsdn.2012.21">DOI</a></div></div></article><article class="dp-pub" id="p-canini2012nice" data-id="canini2012nice"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">NSDI</span><span class="dp-dot">·</span><span class="dp-year">2012</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/nice-nsdi12.pdf">A NICE Way to Test OpenFlow Applications</a></h3><p class="dp-authors">Marco Canini, Daniele Venzano, Peter Perešíni, <b>Dejan Kostić</b>, Jennifer Rexford</p><p class="dp-vf">9th USENIX Symposium on Networked Systems Design and Implementation (NSDI), April 2012.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/nice-nsdi12.pdf">PDF</a></div></div></article><article class="dp-pub" id="p-vasic2012dejavu" data-id="vasic2012dejavu"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">ASPLOS</span><span class="dp-dot">·</span><span class="dp-year">2012</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/dejavu-asplos12.pdf">DejaVu: Accelerating Resource Allocation in Virtualized Environments</a></h3><p class="dp-authors">Nedeljko Vasić, Dejan Novaković, Svetozar Miučin, <b>Dejan Kostić</b>, Ricardo Bianchini</p><p class="dp-vf">17th International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), March 2012.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/dejavu-asplos12.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/2150976.2151021">DOI</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2011">2011<span class="dp-gn">6 papers</span></h2><article class="dp-pub" id="p-vasic2011response" data-id="vasic2011response"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">CoNEXT</span><span class="dp-dot">·</span><span class="dp-year">2011</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/response-conext11.pdf">Identifying and Using Energy-Critical Paths</a></h3><p class="dp-authors">Nedeljko Vasić, Dejan Novaković, Satyam Shekhar, Prateek Bhurat, Marco Canini, <b>Dejan Kostić</b></p><p class="dp-vf">7th International Conference on emerging Networking EXperiments and Technologies (ACM CoNEXT), December 2011.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/response-conext11.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/2079296.2079314">DOI</a></div></div></article><article class="dp-pub" id="p-yabandeh2011avenger" data-id="yabandeh2011avenger"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">SRDS</span><span class="dp-dot">·</span><span class="dp-year">2011</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-note">Short paper</span></div><h3><a href="documents/publications/avenger-srds11.pdf">Finding Almost-Invariants in Distributed Systems</a></h3><p class="dp-authors">Maysam Yabandeh, Abhishek Anand, Marco Canini, <b>Dejan Kostić</b></p><p class="dp-vf">30th IEEE Symposium on Reliable Distributed Systems (SRDS), October 2011.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/avenger-srds11.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1109/srds.2011.29">DOI</a></div></div></article><article class="dp-pub" id="p-canini2011nice" data-id="canini2011nice"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">WRiPE</span><span class="dp-dot">·</span><span class="dp-year">2011</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/nice-wripe11.pdf">Automating the Testing of OpenFlow Applications</a></h3><p class="dp-authors">Marco Canini, <b>Dejan Kostić</b>, Jennifer Rexford, Daniele Venzano</p><p class="dp-vf">1st International Workshop on Rigorous Protocol Engineering (WRiPE), October 2011.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/nice-wripe11.pdf">PDF</a></div></div></article><article class="dp-pub" id="p-bachwani2011sahara" data-id="bachwani2011sahara"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">ICSM</span><span class="dp-dot">·</span><span class="dp-year">2011</span><span class="dp-dot">·</span><span class="dp-type">Conference</span></div><h3><a href="documents/publications/sahara-icsm11.pdf">Sahara: Guiding the Debugging of Failed Software Upgrades</a></h3><p class="dp-authors">Rekha Bachwani, Olivier Crameri, Ricardo Bianchini, <b>Dejan Kostić</b>, Willy Zwaenepoel</p><p class="dp-vf">27th IEEE International Conference on Software Maintenance (ICSM), September 2011.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/sahara-icsm11.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1109/icsm.2011.6080793">DOI</a></div></div></article><article class="dp-pub" id="p-goma2011insomnia" data-id="goma2011insomnia"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">SIGCOMM</span><span class="dp-dot">·</span><span class="dp-year">2011</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/bh2-sigcomm11.pdf">Insomnia in the Access (or How to Curb Access Network Related Energy Consumption)</a></h3><p class="dp-authors">Eduard Goma, Marco Canini, Alberto López Toledo, Nikolaos Laoutaris, <b>Dejan Kostić</b>, Pablo Rodriguez, Rade Stanojević, Pablo Yagüe Valentín</p><p class="dp-vf">ACM SIGCOMM Conference, August 2011.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/bh2-sigcomm11.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/2018436.2018475">DOI</a></div></div></article><article class="dp-pub" id="p-canini2011dice" data-id="canini2011dice"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">ATC</span><span class="dp-dot">·</span><span class="dp-year">2011</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-note">Short paper</span></div><h3><a href="documents/publications/dice-usenix11.pdf">Toward Online Testing of Federated and Heterogeneous Distributed Systems</a></h3><p class="dp-authors">Marco Canini, Vojin Jovanović, Daniele Venzano, Boris Spasojević, Olivier Crameri, <b>Dejan Kostić</b></p><p class="dp-vf">USENIX Annual Technical Conference (USENIX ATC), June 2011.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/dice-usenix11.pdf">PDF</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2010">2010<span class="dp-gn">5 papers</span></h2><article class="dp-pub" id="p-canini2010dice" data-id="canini2010dice"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">LADIS</span><span class="dp-dot">·</span><span class="dp-year">2010</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/dice-ladis10.pdf">Fault Prediction in Distributed Systems Gone Wild</a></h3><p class="dp-authors">Marco Canini, Dejan Novaković, Vojin Jovanović, <b>Dejan Kostić</b></p><p class="dp-vf">4th ACM SIGOPS/SIGACT Workshop on Large Scale Distributed Systems and Middleware (LADIS), July 2010.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/dice-ladis10.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/1859184.1859187">DOI</a></div></div></article><article class="dp-pub" id="p-vasic2010eate" data-id="vasic2010eate"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">e-Energy</span><span class="dp-dot">·</span><span class="dp-year">2010</span><span class="dp-dot">·</span><span class="dp-type">Conference</span></div><h3><a href="documents/publications/eate-eenergy10.pdf">Energy-Aware Traffic Engineering</a></h3><p class="dp-authors">Nedeljko Vasić, <b>Dejan Kostić</b></p><p class="dp-vf">1st International Conference on Energy-Efficient Computing and Networking (e-Energy), April 2010.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/eate-eenergy10.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/1791314.1791341">DOI</a></div></div></article><article class="dp-pub" id="p-yabandeh2010crystalball" data-id="yabandeh2010crystalball"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">ACM TOCS</span><span class="dp-dot">·</span><span class="dp-year">2010</span><span class="dp-dot">·</span><span class="dp-type">Journal</span></div><h3><a href="documents/publications/crystalball-tocs10.pdf">Predicting and Preventing Inconsistencies in Deployed Distributed Systems</a></h3><p class="dp-authors">Maysam Yabandeh, Nikola Knežević, <b>Dejan Kostić</b>, Viktor Kuncak</p><p class="dp-vf">ACM Transactions on Computer Systems (TOCS), 28(1):2–49, March 2010.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/crystalball-tocs10.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/1731060.1731062">DOI</a></div></div></article><article class="dp-pub" id="p-knezevic2010mx" data-id="knezevic2010mx"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">ACM OSR</span><span class="dp-dot">·</span><span class="dp-year">2010</span><span class="dp-dot">·</span><span class="dp-type">Journal</span></div><h3><a href="documents/publications/mx-roads09.pdf">Towards a Cost-Effective Networking Testbed</a></h3><p class="dp-authors">Nikola Knežević, Simon Schubert, <b>Dejan Kostić</b></p><p class="dp-vf">ACM SIGOPS Operating Systems Review, 43(4):66–71, January 2010.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/mx-roads09.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/1713254.1713269">DOI</a></div></div></article><article class="dp-pub" id="p-schubert2010gatekeeper" data-id="schubert2010gatekeeper"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">COMSNETS</span><span class="dp-dot">·</span><span class="dp-year">2010</span><span class="dp-dot">·</span><span class="dp-type">Conference</span></div><h3><a href="documents/publications/gatekeeper-comsnets10.pdf">Bandwidth Adaptation in Streaming Overlays</a></h3><p class="dp-authors">Simon Schubert, Frank Uyeda, Nedeljko Vasić, Naveen Cherukuri, <b>Dejan Kostić</b></p><p class="dp-vf">2nd International Conference on COMmunication Systems and NETworkS (COMSNETS), January 2010.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/gatekeeper-comsnets10.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1109/comsnets.2010.5432020">DOI</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2009">2009<span class="dp-gn">7 papers</span></h2><article class="dp-pub" id="p-knezevic2009roads" data-id="knezevic2009roads"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">ROADS</span><span class="dp-dot">·</span><span class="dp-year">2009</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/mx-roads09.pdf">Towards a Cost-Effective Networking Testbed</a></h3><p class="dp-authors">Nikola Knežević, Simon Schubert, <b>Dejan Kostić</b></p><p class="dp-vf">4th Workshop on Real Overlays and Distributed Systems (ROADS), October 2009.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/mx-roads09.pdf">PDF</a></div></div></article><article class="dp-pub" id="p-vasic2009clusters" data-id="vasic2009clusters"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">ACDC</span><span class="dp-dot">·</span><span class="dp-year">2009</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/clusters-acdc07.pdf">Making Cluster Applications Energy-Aware</a></h3><p class="dp-authors">Nedeljko Vasić, Martin Barisits, Vincent Salzgeber, <b>Dejan Kostić</b></p><p class="dp-vf">1st Workshop on Automated Control for Datacenters and Clouds (ACDC), June 2009.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/clusters-acdc07.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/1555271.1555281">DOI</a></div></div></article><article class="dp-pub" id="p-yabandeh2009prophet" data-id="yabandeh2009prophet"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">HotOS</span><span class="dp-dot">·</span><span class="dp-year">2009</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/prophet-hotos09.pdf">Simplifying Distributed System Development</a></h3><p class="dp-authors">Maysam Yabandeh, Nedeljko Vasić, <b>Dejan Kostić</b>, Viktor Kuncak</p><p class="dp-vf">12th Workshop on Hot Topics in Operating Systems (HotOS XII), May 2009.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/prophet-hotos09.pdf">PDF</a></div></div></article><article class="dp-pub" id="p-yabandeh2009crystalball" data-id="yabandeh2009crystalball"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">NSDI</span><span class="dp-dot">·</span><span class="dp-year">2009</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/crystalball-nsdi09.pdf">CrystalBall: Predicting and Preventing Inconsistencies in Deployed Distributed Systems</a></h3><p class="dp-authors">Maysam Yabandeh, Nikola Knežević, <b>Dejan Kostić</b>, Viktor Kuncak</p><p class="dp-vf">6th USENIX Symposium on Networked Systems Design and Implementation (NSDI), April 2009.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/crystalball-nsdi09.pdf">PDF</a></div></div></article><article class="dp-pub" id="p-vasic2009uno" data-id="vasic2009uno"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">COMSNETS</span><span class="dp-dot">·</span><span class="dp-year">2009</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-award">★ Best Student Paper Award</span></div><h3><a href="documents/publications/uno-comsnets09.pdf">One Bit Is Enough: a Framework for Deploying Explicit Feedback Congestion Control Protocols</a></h3><p class="dp-authors">Nedeljko Vasić, Srinidhi Kuntimaddi, <b>Dejan Kostić</b></p><p class="dp-vf">1st International Conference on COMmunication Systems and NETworkS (COMSNETS), January 2009.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/uno-comsnets09.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1109/comsnets.2009.4808893">DOI</a></div></div></article><article class="dp-pub" id="p-dagand2009opis" data-id="dagand2009opis"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">TLDI</span><span class="dp-dot">·</span><span class="dp-year">2009</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/opis-tldi09.pdf">Opis: Reliable Distributed Systems in OCaml</a></h3><p class="dp-authors">Pierre-Évariste Dagand, <b>Dejan Kostić</b>, Viktor Kuncak</p><p class="dp-vf">ACM SIGPLAN Workshop on Types in Language Design and Implementation (TLDI), January 2009.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/opis-tldi09.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/1481861.1481870">DOI</a></div></div></article><article class="dp-pub" id="p-klemm2009ccdht" data-id="klemm2009ccdht"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">COMSNETS</span><span class="dp-dot">·</span><span class="dp-year">2009</span><span class="dp-dot">·</span><span class="dp-type">Conference</span></div><h3><a href="documents/publications/ccdht-comsnets09.pdf">Handling Very Large Numbers of Messages in Distributed Hash Tables</a></h3><p class="dp-authors">Fabius Klemm, Jean-Yves Le Boudec, <b>Dejan Kostić</b>, Karl Aberer</p><p class="dp-vf">1st International Conference on COMmunication Systems and NETworkS (COMSNETS), January 2009.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/ccdht-comsnets09.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1109/comsnets.2009.4808887">DOI</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2008">2008<span class="dp-gn">1 paper</span></h2><article class="dp-pub" id="p-kostic2008bullet" data-id="kostic2008bullet"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">ACM TOCS</span><span class="dp-dot">·</span><span class="dp-year">2008</span><span class="dp-dot">·</span><span class="dp-type">Journal</span></div><h3><a href="documents/publications/bullet-tocs08.pdf">High-Bandwidth Data Dissemination for Large-Scale Distributed Systems</a></h3><p class="dp-authors"><b>Dejan Kostić</b>, Alex C. Snoeren, Amin Vahdat, Ryan Braud, Charles Killian, James W. Anderson, Jeannie Albrecht, Adolfo Rodriguez, Erik Vandekieft</p><p class="dp-vf">ACM Transactions on Computer Systems (TOCS), 26(1):3–61, February 2008.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/bullet-tocs08.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/1328671.1328674">DOI</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2007">2007<span class="dp-gn">4 papers</span></h2><article class="dp-pub" id="p-crameri2007mirage" data-id="crameri2007mirage"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">SOSP</span><span class="dp-dot">·</span><span class="dp-year">2007</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/mirage-sosp07.pdf">Staged Deployment in Mirage, an Integrated Software Upgrade Testing and Distribution System</a></h3><p class="dp-authors">Olivier Crameri, Nikola Knežević, <b>Dejan Kostić</b>, Ricardo Bianchini, Willy Zwaenepoel</p><p class="dp-vf">21st ACM Symposium on Operating Systems Principles (SOSP), October 2007.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/mirage-sosp07.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/1294261.1294283">DOI</a></div></div></article><article class="dp-pub" id="p-vratonjic2007bulletmedia" data-id="vratonjic2007bulletmedia"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">P2P-TV</span><span class="dp-dot">·</span><span class="dp-year">2007</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/bulletmedia-p2ptv07.pdf">Enabling DVD-like Features in P2P Video-on-demand Systems</a></h3><p class="dp-authors">Nevena Vratonjić, Priya Gupta, Nikola Knežević, <b>Dejan Kostić</b>, Antony Rowstron</p><p class="dp-vf">ACM SIGCOMM Peer-to-Peer Streaming and IP-TV Workshop (P2P-TV), August 2007.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/bulletmedia-p2ptv07.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/1326320.1326326">DOI</a></div></div></article><article class="dp-pub" id="p-guerraoui2007htas" data-id="guerraoui2007htas"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">ICDCS</span><span class="dp-dot">·</span><span class="dp-year">2007</span><span class="dp-dot">·</span><span class="dp-type">Conference</span></div><h3><a href="documents/publications/htas-icdcs07.pdf">A High Throughput Atomic Storage Algorithm</a></h3><p class="dp-authors">Rachid Guerraoui, <b>Dejan Kostić</b>, Ron R. Levy, Vivien Quéma</p><p class="dp-vf">27th International Conference on Distributed Computing Systems (ICDCS), June 2007.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/htas-icdcs07.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1109/icdcs.2007.80">DOI</a></div></div></article><article class="dp-pub" id="p-klemm2007car" data-id="klemm2007car"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">IPTPS</span><span class="dp-dot">·</span><span class="dp-year">2007</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/car-iptps07.pdf">Improving the Throughput of Distributed Hash Tables Using Congestion-Aware Routing</a></h3><p class="dp-authors">Fabius Klemm, Jean-Yves Le Boudec, <b>Dejan Kostić</b>, Karl Aberer</p><p class="dp-vf">6th International Workshop on Peer-to-Peer Systems (IPTPS), February 2007.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/car-iptps07.pdf">PDF</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2005">2005<span class="dp-gn">1 paper</span></h2><article class="dp-pub" id="p-kostic2005bullet" data-id="kostic2005bullet"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">ATC</span><span class="dp-dot">·</span><span class="dp-year">2005</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/bullet-usenix05.pdf">Maintaining High Bandwidth under Dynamic Network Conditions</a></h3><p class="dp-authors"><b>Dejan Kostić</b>, Ryan Braud, Charles Killian, Erik Vandekieft, James W. Anderson, Alex C. Snoeren, Amin Vahdat</p><p class="dp-vf">USENIX Annual Technical Conference (USENIX ATC), April 2005.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/bullet-usenix05.pdf">PDF</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2004">2004<span class="dp-gn">3 papers</span></h2><article class="dp-pub" id="p-dunagan2004fuse" data-id="dunagan2004fuse"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">OSDI</span><span class="dp-dot">·</span><span class="dp-year">2004</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/fuse-osdi04.pdf">FUSE: Lightweight Guaranteed Distributed Failure Notification</a></h3><p class="dp-authors">John Dunagan, Nicholas J. A. Harvey, Michael B. Jones, <b>Dejan Kostić</b>, Marvin Theimer, Alec Wolman</p><p class="dp-vf">6th Symposium on Operating Systems Design and Implementation (OSDI), December 2004.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/fuse-osdi04.pdf">PDF</a></div></div></article><article class="dp-pub" id="p-rodriguez2004macedon" data-id="rodriguez2004macedon"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">NSDI</span><span class="dp-dot">·</span><span class="dp-year">2004</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/macedon-nsdi04.pdf">MACEDON: Methodology for Automatically Creating, Evaluating, and Designing Overlay Networks</a></h3><p class="dp-authors">Adolfo Rodriguez, Charles Killian, Sooraj Bhat, <b>Dejan Kostić</b>, Amin Vahdat</p><p class="dp-vf">1st USENIX/ACM Symposium on Networked Systems Design and Implementation (NSDI), March 2004.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/macedon-nsdi04.pdf">PDF</a></div></div></article><article class="dp-pub" id="p-rodriguez2004ammo" data-id="rodriguez2004ammo"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">ICDCS</span><span class="dp-dot">·</span><span class="dp-year">2004</span><span class="dp-dot">·</span><span class="dp-type">Conference</span></div><h3><a href="documents/publications/ammo-icdcs04.pdf">Scalability in Adaptive Multi-Metric Overlays</a></h3><p class="dp-authors">Adolfo Rodriguez, <b>Dejan Kostić</b>, Amin Vahdat</p><p class="dp-vf">24th International Conference on Distributed Computing Systems (ICDCS), March 2004.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/ammo-icdcs04.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1109/icdcs.2004.1281574">DOI</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2003">2003<span class="dp-gn">2 papers</span></h2><article class="dp-pub" id="p-kostic2003bullet" data-id="kostic2003bullet"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">SOSP</span><span class="dp-dot">·</span><span class="dp-year">2003</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/bullet-sosp03.pdf">Bullet: High Bandwidth Data Dissemination Using an Overlay Mesh</a></h3><p class="dp-authors"><b>Dejan Kostić</b>, Adolfo Rodriguez, Jeannie Albrecht, Amin Vahdat</p><p class="dp-vf">19th ACM Symposium on Operating Systems Principles (SOSP), October 2003.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/bullet-sosp03.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/945445.945473">DOI</a></div></div></article><article class="dp-pub" id="p-kostic2003ransub" data-id="kostic2003ransub"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">USITS</span><span class="dp-dot">·</span><span class="dp-year">2003</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/ransub-usits03.pdf">Using Random Subsets to Build Scalable Network Services</a></h3><p class="dp-authors"><b>Dejan Kostić</b>, Adolfo Rodriguez, Jeannie Albrecht, Abhijeet Bhirud, Amin Vahdat</p><p class="dp-vf">4th USENIX Symposium on Internet Technologies and Systems (USITS), March 2003.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/ransub-usits03.pdf">PDF</a></div></div></article></section>
+<section class="dp-group"><h2 id="dp-year-2002">2002<span class="dp-gn">3 papers</span></h2><article class="dp-pub" id="p-vahdat2002modelnet" data-id="vahdat2002modelnet"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">OSDI</span><span class="dp-dot">·</span><span class="dp-year">2002</span><span class="dp-dot">·</span><span class="dp-type">Conference</span> <span class="dp-badge dp-sel">Selected</span></div><h3><a href="documents/publications/modelnet-osdi02.pdf">Scalability and Accuracy in a Large-Scale Network Emulator</a></h3><p class="dp-authors">Amin Vahdat, Ken Yocum, Kevin Walsh, Priya Mahadevan, <b>Dejan Kostić</b>, Jeff Chase, David Becker</p><p class="dp-vf">5th Symposium on Operating Systems Design and Implementation (OSDI), December 2002.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/modelnet-osdi02.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1145/1060289.1060315">DOI</a></div></div></article><article class="dp-pub" id="p-braynard2002opus" data-id="braynard2002opus"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">OPENARCH</span><span class="dp-dot">·</span><span class="dp-year">2002</span><span class="dp-dot">·</span><span class="dp-type">Conference</span></div><h3><a href="documents/publications/opus-openarch02.pdf">Opus: an Overlay Peer Utility Service</a></h3><p class="dp-authors">Rebecca Braynard, <b>Dejan Kostić</b>, Adolfo Rodriguez, Jeffrey Chase, Amin Vahdat</p><p class="dp-vf">5th International Conference on Open Architectures and Network Programming (OPENARCH), June 2002.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/opus-openarch02.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1109/opnarc.2002.1019237">DOI</a></div></div></article><article class="dp-pub" id="p-vahdat2002self" data-id="vahdat2002self"><div class="dp-main"><div class="dp-meta"><span class="dp-venue">IPTPS</span><span class="dp-dot">·</span><span class="dp-year">2002</span><span class="dp-dot">·</span><span class="dp-type">Workshop</span></div><h3><a href="documents/publications/self-iptps02.pdf">Self-Organizing Subsets: From Each According to His Abilities, To Each According to His Needs</a></h3><p class="dp-authors">Amin Vahdat, Jeffrey Chase, Rebecca Braynard, <b>Dejan Kostić</b>, Patrick Reynolds, Adolfo Rodriguez</p><p class="dp-vf">1st International Workshop on Peer-to-Peer Systems (IPTPS), March 2002.</p><div class="dp-links"><a class="dp-btn dp-pdf" href="documents/publications/self-iptps02.pdf">PDF</a><a class="dp-btn" href="https://doi.org/10.1007/3-540-45748-8_7">DOI</a></div></div></article></section>
+</div>
     </div>
+<script src="publications-list.js?v=ad16950fd8" defer></script>
+<!-- PUBLIST:END -->
   </div>
 </section>
 
