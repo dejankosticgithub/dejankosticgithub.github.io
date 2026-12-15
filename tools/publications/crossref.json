@@ -1,0 +1,519 @@
+{
+ "perezramirez2025tmlcn": {
+  "status": "verified against Crossref",
+  "doi": "10.1109/tmlcn.2025.3638711",
+  "volume": "4",
+  "pages": "76-97",
+  "container": "IEEE Transactions on Machine Learning in Communications and Networking"
+ },
+ "verardo2025ecgi": {
+  "status": "verified against Crossref",
+  "doi": "10.1007/978-3-031-87756-8_30",
+  "pages": "301-312",
+  "container": "Lecture Notes in Computer Science"
+ },
+ "verardo2025fmmhead": {
+  "status": "verified against Crossref",
+  "doi": "10.1007/978-981-97-8702-9_2",
+  "pages": "18-32",
+  "container": "Lecture Notes in Computer Science"
+ },
+ "farshin2023iotlb": {
+  "status": "verified against Crossref",
+  "doi": "10.7717/peerj-cs.1385",
+  "volume": "9",
+  "pages": "e1385",
+  "container": "PeerJ Computer Science"
+ },
+ "verardo2023cfd": {
+  "status": "verified against Crossref",
+  "doi": "10.1007/978-3-031-28996-5_7",
+  "pages": "84-99",
+  "container": "Lecture Notes in Computer Science"
+ },
+ "barbette2021cheetah": {
+  "status": "verified against Crossref",
+  "doi": "10.1109/tnet.2021.3113370",
+  "volume": "30",
+  "issue": "1",
+  "pages": "354-367",
+  "container": "IEEE/ACM Transactions on Networking"
+ },
+ "katsikas2021metron": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/3465628",
+  "volume": "38",
+  "issue": "1-2",
+  "pages": "1-45",
+  "container": "ACM Transactions on Computer Systems"
+ },
+ "reda2020portranger": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/3402413.3402416",
+  "volume": "50",
+  "issue": "2",
+  "pages": "11-23",
+  "container": "ACM SIGCOMM Computer Communication Review"
+ },
+ "liu2020access": {
+  "status": "verified against Crossref",
+  "doi": "10.1109/access.2020.2984500",
+  "volume": "8",
+  "pages": "70125-70149",
+  "container": "IEEE Access"
+ },
+ "roozbeh2018sdhi": {
+  "status": "verified against Crossref",
+  "doi": "10.1109/comst.2018.2834731",
+  "volume": "20",
+  "issue": "3",
+  "pages": "2454-2485",
+  "container": "IEEE Communications Surveys &amp; Tutorials"
+ },
+ "kuzniar2018switches": {
+  "status": "verified against Crossref",
+  "doi": "10.1016/j.comnet.2018.02.014",
+  "volume": "136",
+  "pages": "22-36",
+  "container": "Computer Networks"
+ },
+ "peresini2018monocle": {
+  "status": "verified against Crossref",
+  "doi": "10.1109/tnet.2018.2793765",
+  "volume": "26",
+  "issue": "1",
+  "pages": "534-547",
+  "container": "IEEE/ACM Transactions on Networking"
+ },
+ "katsikas2017scc": {
+  "status": "verified against Crossref",
+  "doi": "10.1016/j.jss.2017.01.005",
+  "volume": "127",
+  "pages": "12-27",
+  "container": "Journal of Systems and Software"
+ },
+ "katsikas2016snf": {
+  "status": "verified against Crossref",
+  "doi": "10.7717/peerj-cs.98",
+  "volume": "2",
+  "pages": "e98",
+  "container": "PeerJ Computer Science"
+ },
+ "peresini2015nice": {
+  "status": "verified against Crossref",
+  "doi": "10.1016/j.comnet.2015.03.019",
+  "volume": "92",
+  "pages": "270-286",
+  "container": "Computer Networks"
+ },
+ "yabandeh2010crystalball": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/1731060.1731062",
+  "volume": "28",
+  "issue": "1",
+  "pages": "1-49",
+  "container": "ACM Transactions on Computer Systems"
+ },
+ "knezevic2010mx": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/1713254.1713269",
+  "volume": "43",
+  "issue": "4",
+  "pages": "66-71",
+  "container": "ACM SIGOPS Operating Systems Review"
+ },
+ "kostic2008bullet": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/1328671.1328674",
+  "volume": "26",
+  "issue": "1",
+  "pages": "1-61",
+  "container": "ACM Transactions on Computer Systems"
+ },
+ "salomonsson2026smt": {
+  "status": "no DOI found (not verified)"
+ },
+ "siavashi2026hopper": {
+  "status": "verified against Crossref",
+  "doi": "10.1109/iiswc71020.2026.00020",
+  "pages": "100-111",
+  "container": "2026 IEEE International Symposium on Workload Characterization (IISWC)"
+ },
+ "scazzariello2026queuemem": {
+  "status": "no DOI found (not verified)"
+ },
+ "shi2026kvcomm": {
+  "status": "no DOI found (not verified)"
+ },
+ "wang2026dafny": {
+  "status": "no DOI found (not verified)"
+ },
+ "canini2025apsys": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/3725783.3764395",
+  "pages": "98-105",
+  "container": "Proceedings of the 16th ACM SIGOPS Asia-Pacific Workshop on Systems"
+ },
+ "puccioni2025pruning": {
+  "status": "verified against Crossref",
+  "doi": "10.1109/llm4code66737.2025.00028",
+  "pages": "185-192",
+  "container": "2025 IEEE/ACM International Workshop on Large Language Models for Code (LLM4Code)"
+ },
+ "cipollone2025vuln": {
+  "status": "verified against Crossref",
+  "doi": "10.1109/llm4code66737.2025.00010",
+  "pages": "41-48",
+  "container": "2025 IEEE/ACM International Workshop on Large Language Models for Code (LLM4Code)"
+ },
+ "siavashi2025qllm": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/3721146.3721956",
+  "pages": "132-138",
+  "container": "Proceedings of the 5th Workshop on Machine Learning and Systems"
+ },
+ "ghasemirahni2024fajita": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/3676861",
+  "volume": "2",
+  "issue": "CoNEXT3",
+  "pages": "1-22",
+  "container": "Proceedings of the ACM on Networking",
+  "journal": "Proceedings of the ACM on Networking",
+  "month": 8
+ },
+ "wang2024netconfeval": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/3656296",
+  "volume": "2",
+  "issue": "CoNEXT2",
+  "pages": "1-25",
+  "container": "Proceedings of the ACM on Networking",
+  "journal": "Proceedings of the ACM on Networking",
+  "month": 6
+ },
+ "verardo2024stacom": {
+  "status": "not verified: DOI belongs to its LNCS chapter twin (verardo2025ecgi)"
+ },
+ "verardo2024icprai": {
+  "status": "not verified: DOI belongs to its LNCS chapter twin (verardo2025fmmhead)"
+ },
+ "girondi2024gpu": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/3642968.3654820",
+  "pages": "43-48",
+  "container": "Proceedings of the 7th International Workshop on Edge Systems, Analytics and Networking"
+ },
+ "ghasemirahni2024flowmage": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/3642970.3655836",
+  "pages": "28-38",
+  "container": "Proceedings of the 4th Workshop on Machine Learning and Systems"
+ },
+ "perezramirez2023deepgantt": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/3583120.3586957",
+  "pages": "163-176",
+  "container": "The 22nd International Conference on Information Processing in Sensor Networks"
+ },
+ "scazzariello2023ribosome": {
+  "status": "no DOI found (not verified)"
+ },
+ "verardo2022cfd": {
+  "status": "not verified: DOI belongs to its LNAI chapter twin (verardo2023cfd)"
+ },
+ "ghasemirahni2022ordermatters": {
+  "status": "no DOI found (not verified)"
+ },
+ "reda2022redn": {
+  "status": "no DOI found (not verified)"
+ },
+ "kim2021linefs": {
+  "status": "no DOI found (not verified)"
+ },
+ "farshin2021packetmill": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/3445814.3446724",
+  "pages": "1-17",
+  "container": "Proceedings of the 26th ACM International Conference on Architectural Support for Programming Languages and Operating Systems"
+ },
+ "katsikas2021nicbench": {
+  "status": "verified against Crossref",
+  "doi": "10.1007/978-3-030-72582-2_19",
+  "pages": "319-336",
+  "container": "Lecture Notes in Computer Science"
+ },
+ "anderson2020assise": {
+  "status": "no DOI found (not verified)"
+ },
+ "farshin2020ddio": {
+  "status": "no DOI found (not verified)"
+ },
+ "barbette2020cheetah": {
+  "status": "no DOI found (not verified)"
+ },
+ "barbette2019rsspp": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/3359989.3365412",
+  "pages": "318-333",
+  "container": "Proceedings of the 15th International Conference on Emerging Networking Experiments And Technologies"
+ },
+ "farshin2019cachedirector": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/3302424.3303977",
+  "pages": "1-17",
+  "container": "Proceedings of the Fourteenth EuroSys Conference 2019"
+ },
+ "bogdanov2018kurma": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/3267809.3267820",
+  "pages": "386-400",
+  "container": "Proceedings of the ACM Symposium on Cloud Computing"
+ },
+ "katsikas2018metron": {
+  "status": "no DOI found (not verified)"
+ },
+ "reda2017rein": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/3064176.3064209",
+  "pages": "95-110",
+  "container": "Proceedings of the Twelfth European Conference on Computer Systems"
+ },
+ "peresini2015monocle": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/2716281.2836117",
+  "pages": "1-13",
+  "container": "Proceedings of the 11th ACM Conference on Emerging Networking Experiments and Technologies"
+ },
+ "bogdanov2015geoperf": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/2806777.2806939",
+  "pages": "16-29",
+  "container": "Proceedings of the Sixth ACM Symposium on Cloud Computing"
+ },
+ "kuzniar2015pam": {
+  "status": "verified against Crossref",
+  "doi": "10.1007/978-3-319-15509-8_26",
+  "pages": "347-359",
+  "container": "Lecture Notes in Computer Science"
+ },
+ "kuzniar2014rum": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/2674005.2675006",
+  "pages": "415-422",
+  "container": "Proceedings of the 10th ACM International on Conference on emerging Networking Experiments and Technologies"
+ },
+ "peresini2014espres": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/2620728.2620747",
+  "pages": "73-78",
+  "container": "Proceedings of the third workshop on Hot topics in software defined networking"
+ },
+ "peresini2014espresons": {
+  "status": "no DOI found (not verified)"
+ },
+ "peresini2013api": {
+  "status": "verified against Crossref",
+  "doi": "10.1109/ewsdn.2013.14",
+  "pages": "44-49",
+  "container": "2013 Second European Workshop on Software Defined Networks"
+ },
+ "facca2013netide": {
+  "status": "verified against Crossref",
+  "doi": "10.1109/ewsdn.2013.24",
+  "pages": "105-110",
+  "container": "2013 Second European Workshop on Software Defined Networks"
+ },
+ "peresini2013compute": {
+  "status": "verified against Crossref",
+  "doi": "10.1109/icnp.2013.6733669",
+  "pages": "1-6",
+  "container": "2013 21st IEEE International Conference on Network Protocols (ICNP)"
+ },
+ "peresini2013ofcpp": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/2491185.2491205",
+  "pages": "97-102",
+  "container": "Proceedings of the second ACM SIGCOMM workshop on Hot topics in software defined networking"
+ },
+ "kuzniar2013afro": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/2491185.2491218",
+  "pages": "159-160",
+  "container": "Proceedings of the second ACM SIGCOMM workshop on Hot topics in software defined networking"
+ },
+ "novakovic2013deepdive": {
+  "status": "no DOI found (not verified)"
+ },
+ "kuzniar2012soft": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/2413176.2413207",
+  "pages": "265-276",
+  "container": "Proceedings of the 8th international conference on Emerging networking experiments and technologies"
+ },
+ "schubert2012eprof": {
+  "status": "verified against Crossref",
+  "doi": "10.1109/greencom.2012.86",
+  "pages": "515-522",
+  "container": "2012 IEEE International Conference on Green Computing and Communications"
+ },
+ "kuzniar2012often": {
+  "status": "verified against Crossref",
+  "doi": "10.1109/ewsdn.2012.21",
+  "pages": "54-60",
+  "container": "2012 European Workshop on Software Defined Networking"
+ },
+ "canini2012nice": {
+  "status": "no DOI found (not verified)"
+ },
+ "vasic2012dejavu": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/2150976.2151021",
+  "pages": "423-436",
+  "container": "Proceedings of the seventeenth international conference on Architectural Support for Programming Languages and Operating Systems"
+ },
+ "vasic2011response": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/2079296.2079314",
+  "pages": "1-12",
+  "container": "Proceedings of the Seventh COnference on emerging Networking EXperiments and Technologies"
+ },
+ "yabandeh2011avenger": {
+  "status": "verified against Crossref",
+  "doi": "10.1109/srds.2011.29",
+  "pages": "177-182",
+  "container": "2011 IEEE 30th International Symposium on Reliable Distributed Systems"
+ },
+ "canini2011nice": {
+  "status": "no DOI found (not verified)"
+ },
+ "bachwani2011sahara": {
+  "status": "verified against Crossref",
+  "doi": "10.1109/icsm.2011.6080793",
+  "pages": "263-272",
+  "container": "2011 27th IEEE International Conference on Software Maintenance (ICSM)"
+ },
+ "goma2011insomnia": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/2018436.2018475",
+  "pages": "338-349",
+  "container": "Proceedings of the ACM SIGCOMM 2011 conference"
+ },
+ "canini2011dice": {
+  "status": "not verified: matched a different SIGCOMM 2011 item"
+ },
+ "canini2010dice": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/1859184.1859187",
+  "pages": "7-11",
+  "container": "Proceedings of the 4th International Workshop on Large Scale Distributed Systems and Middleware"
+ },
+ "vasic2010eate": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/1791314.1791341",
+  "pages": "169-178",
+  "container": "Proceedings of the 1st International Conference on Energy-Efficient Computing and Networking"
+ },
+ "schubert2010gatekeeper": {
+  "status": "verified against Crossref",
+  "doi": "10.1109/comsnets.2010.5432020",
+  "pages": "1-10",
+  "container": "2010 Second International Conference on COMmunication Systems and NETworks (COMSNETS 2010)"
+ },
+ "knezevic2009roads": {
+  "status": "not verified: DOI belongs to its SIGOPS OSR twin (knezevic2010mx)"
+ },
+ "vasic2009clusters": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/1555271.1555281",
+  "pages": "37-42",
+  "container": "Proceedings of the 1st workshop on Automated control for datacenters and clouds"
+ },
+ "yabandeh2009prophet": {
+  "status": "no DOI found (not verified)"
+ },
+ "yabandeh2009crystalball": {
+  "status": "not verified: matched the later TOCS article, not the NSDI paper"
+ },
+ "vasic2009uno": {
+  "status": "verified against Crossref",
+  "doi": "10.1109/comsnets.2009.4808893",
+  "pages": "1-9",
+  "container": "2009 First International Communication Systems and Networks and Workshops"
+ },
+ "dagand2009opis": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/1481861.1481870",
+  "pages": "65-78",
+  "container": "Proceedings of the 4th international workshop on Types in language design and implementation"
+ },
+ "klemm2009ccdht": {
+  "status": "verified against Crossref",
+  "doi": "10.1109/comsnets.2009.4808887",
+  "pages": "1-9",
+  "container": "2009 First International Communication Systems and Networks and Workshops"
+ },
+ "crameri2007mirage": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/1294261.1294283",
+  "pages": "221-236",
+  "container": "Proceedings of twenty-first ACM SIGOPS symposium on Operating systems principles"
+ },
+ "vratonjic2007bulletmedia": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/1326320.1326326",
+  "pages": "329",
+  "container": "Proceedings of the 2007 workshop on Peer-to-peer streaming and IP-TV  - P2P-TV '07"
+ },
+ "guerraoui2007htas": {
+  "status": "verified against Crossref",
+  "doi": "10.1109/icdcs.2007.80",
+  "pages": "19-19",
+  "container": "27th International Conference on Distributed Computing Systems (ICDCS '07)"
+ },
+ "klemm2007car": {
+  "status": "no DOI found (not verified)"
+ },
+ "kostic2005bullet": {
+  "status": "no DOI found (not verified)"
+ },
+ "dunagan2004fuse": {
+  "status": "no DOI found (not verified)"
+ },
+ "rodriguez2004macedon": {
+  "status": "no DOI found (not verified)"
+ },
+ "rodriguez2004ammo": {
+  "status": "verified against Crossref",
+  "doi": "10.1109/icdcs.2004.1281574",
+  "pages": "112-121",
+  "container": "24th International Conference on Distributed Computing Systems, 2004. Proceedings."
+ },
+ "kostic2003bullet": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/945445.945473",
+  "pages": "282-297",
+  "container": "Proceedings of the nineteenth ACM symposium on Operating systems principles"
+ },
+ "kostic2003ransub": {
+  "status": "no DOI found (not verified)"
+ },
+ "vahdat2002modelnet": {
+  "status": "verified against Crossref",
+  "doi": "10.1145/1060289.1060315",
+  "pages": "271",
+  "container": "Proceedings of the 5th symposium on Operating systems design and implementation - OSDI '02"
+ },
+ "braynard2002opus": {
+  "status": "verified against Crossref",
+  "doi": "10.1109/opnarc.2002.1019237",
+  "pages": "167-178",
+  "container": "2002 IEEE Open Architectures and Network Programming Proceedings. OPENARCH 2002 (Cat. No.02EX571)"
+ },
+ "vahdat2002self": {
+  "status": "verified against Crossref",
+  "doi": "10.1007/3-540-45748-8_7",
+  "pages": "76-84",
+  "container": "Lecture Notes in Computer Science"
+ }
+}
